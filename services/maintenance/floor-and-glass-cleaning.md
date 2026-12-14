@@ -11,7 +11,7 @@ activities: [433045, 812100, 812901, 812902, 433091]
 customers: [homes, businesses, facilities]
 delivery: [one-time, package, contract]
 last_verified: 2026-12-14
-description: Marble and porcelain polishing, floor cleaning, stain care, window and glass-façade cleaning.
+description: "Marble and porcelain polishing, floor cleaning, stain care, window and glass-façade cleaning."
 ---
 
 # Floor & Glass Cleaning / تنظيف الأرضيات والزجاج
@@ -31,6 +31,10 @@ Homes and apartments; facilities, commercial spaces and shops [WEB /floor-glass-
 - Indoor and outdoor floor cleaning [PDF p.12] [WEB /floor-glass-cleaning/]
 - Window and glass façade cleaning [PDF p.12] [WEB /floor-glass-cleaning/]
 - Light dust and sand removal [PDF p.12] [WEB /floor-glass-cleaning/]
+
+## Needs confirmation
+
+None.
 
 ## Conditions and exclusions
 
@@ -78,4 +82,5 @@ Names are in [registration/activities.md](../../registration/activities.md). A c
 
 ## Conflicts and gaps
 
-- None found between sources. Height and access limits for façades are not quantified.
+- No conflicts between sources. Height and access limits for façades are not quantified.
+- Homepage gallery cites 300+ m² of Italian-marble polishing at a palace in Hittin; unverified (W-17 in [website-claims.md](../../company/website-claims.md)).

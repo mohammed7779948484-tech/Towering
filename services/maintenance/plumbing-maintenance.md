@@ -11,7 +11,7 @@ activities: [432230, 432210]
 customers: [homes, businesses, facilities]
 delivery: [one-time, package, contract]
 last_verified: 2026-12-14
-description: Leak detection, valve and mixer checks, pressure testing and water-heater checks.
+description: "Leak detection, valve and mixer checks, pressure testing and water-heater checks."
 ---
 
 # Plumbing Maintenance / صيانة السباكة
@@ -32,6 +32,10 @@ Homes and facilities in Riyadh, with separate home and facility scopes [WEB /plu
 - Water heater and safety valve checks [PDF p.9] [WEB /plumbing-services/]
 - Parts or extra repairs explained before any work [PDF p.9]
 - Facilities: inspection of covered plumbing items and repair coordination around operations [WEB /plumbing-services/]
+
+## Needs confirmation
+
+None.
 
 ## Conditions and exclusions
 

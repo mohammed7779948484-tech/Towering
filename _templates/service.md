@@ -11,7 +11,7 @@ activities: []
 customers: []
 delivery: []
 last_verified: YYYY-MM-DD
-description: One line, shown in services/_index.md.
+description: "One line, shown in services/_index.md."
 ---
 
 # Service name in English / اسم الخدمة
@@ -19,7 +19,8 @@ description: One line, shown in services/_index.md.
 <!-- Copy this file to services/<service_line>/<kebab-slug>.md, fill every section, then run
      `python _tools/services.py check` and `python _tools/services.py index`.
      Keep every ## heading below, in this order. Write "None found in sources." rather than deleting a section.
-     Field rules and citation keys: _meta/schema.md. Delete this comment in the copy. -->
+     Quote the description (it is YAML). "Included scope" takes only brochure or service-page facts;
+     blog-only details go under "Needs confirmation". Field rules and citation keys: _meta/schema.md. Delete this comment in the copy. -->
 
 ## Summary
 
@@ -32,6 +33,10 @@ Who it is for (homes, businesses, facility types) and where (city, property type
 ## Included scope
 
 - Item the company says is included. [PDF p.N] [WEB /path/]
+
+## Needs confirmation
+
+- Detail stated only in a blog post, not in the brochure or on a service page, with its citation. [WEB /blog-path/] Write "None." if there are none.
 
 ## Conditions and exclusions
 

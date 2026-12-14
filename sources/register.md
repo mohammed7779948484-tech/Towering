@@ -1,3 +1,9 @@
+---
+type: register
+description: "Citation keys, original file names and SHA-256 hashes, where to reopen the brochure, brochure page map."
+last_verified: 2026-12-14
+---
+
 # Source register - citation keys and durable references
 
 Every citation key used in this workspace, what it points to, and how to re-find or verify it. Originals are **not** in Git (see `.gitignore`); this file is their durable reference. Format rules: [../_meta/schema.md](../_meta/schema.md).
@@ -22,6 +28,24 @@ Delivered as an encrypted archive `Towering_Structure_ICM_References.zip.enc` (O
 
 Verify a local copy with `sha256sum <file>` and compare. Reading order of the CR screenshots: [../registration/commercial-registration.md](../registration/commercial-registration.md).
 
+## Reopening the brochure PDF
+
+The PDF stays outside Git. Cloud sessions start from a fresh clone, so a future agent usually has no local copy.
+
+| Item | Value |
+|---|---|
+| Permanent location | Private Google Drive link: **not yet supplied; the owner adds it here.** |
+| Access needed | The link is private. Only Google accounts the owner has shared the file with can open it. An agent without that permission, or without a Google Drive connector signed in to such an account, cannot open it. Ask the owner for access; do not ask for the file to be made public. |
+| File to expect | `Towering_Structure.pdf`, 21 pages; SHA-256 above. Check the hash after downloading; a different hash means a different version of the brochure. |
+| Text kept in the workspace | [brochure-extract.md](brochure-extract.md): the brochure's text, page by page, under the same `PDF p.N` numbers. |
+
+Rules for `PDF p.N` facts:
+
+1. Keep citing `[PDF p.N]`. Page numbers are the PDF's own and match [brochure-extract.md](brochure-extract.md).
+2. To check a brochure fact, read [brochure-extract.md](brochure-extract.md) first. Open the PDF only when wording, layout, images or Arabic detail matter.
+3. If the PDF cannot be opened (no link, no permission, file moved), write in the record or the log that **the source could not be reopened for verification**, and leave `last_verified` unchanged for the facts that depend on it. Do not treat the extract as a fresh check of the PDF.
+4. If the owner supplies a new brochure version, give it a new row in the table above with its own hash, and update the extract and the records from it.
+
 ## Brochure page map (`PDF p.N`)
 
 | Page | Content |
@@ -39,6 +63,8 @@ Verify a local copy with `sha256sum <file>` and compare. Reading order of the CR
 | 19 | How we work (four steps) |
 | 20 | Quality & safety |
 | 21 | Contact page |
+
+Text of every page: [brochure-extract.md](brochure-extract.md).
 
 ## Website (`WEB /path/`)
 

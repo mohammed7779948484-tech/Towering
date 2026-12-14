@@ -1,3 +1,9 @@
+---
+type: knowledge
+description: "Who Towering Structure is, what it offers, for whom and where; start here."
+last_verified: 2026-12-14
+---
+
 # Company profile - Towering Structure in one read
 
 Who Towering Structure is, what it does, for whom and where. Start here; every section links to its detail. Citation keys: [../sources/register.md](../sources/register.md).
@@ -11,7 +17,7 @@ Who Towering Structure is, what it does, for whom and where. Start here; every s
 | Arabic descriptor | للصيانة والمقاولات العامة, "for Maintenance and General Contracting" [LOGO] [PDF p.1]; the website footer instead uses للمقاولات العامة والتشطيبات, "for General Contracting and Finishing" [WEB /] (C-01) |
 | Registered legal name, CR number | Not in evidence (G-01) |
 | Country / city | Saudi Arabia, Riyadh [PDF p.1] [PDF p.21] |
-| Service area | All districts of Riyadh [WEB /about/]; "across the Kingdom" appears only as vision (C-03) |
+| Service area | All districts of Riyadh [WEB /about/]; a blog post (needs confirmation) names 46 districts across north, east, centre, west and south Riyadh, including KAFD [WEB /waterproofing-roof/]; "across the Kingdom" appears only as vision (C-03) |
 | Website | https://towering.sa/ (Arabic only) |
 | Contact | [contact-and-channels.md](contact-and-channels.md) |
 
@@ -50,5 +56,5 @@ Four-step service flow, scope-first policy, extra-cost approval and visit report
 ## Treat with care
 
 - Website claims such as warranties, 24/7 emergency service and "15,000+ villas served" are unverified: [website-claims.md](website-claims.md).
-- No verifiable project portfolio or client list exists (G-05).
+- The website names three example projects with Riyadh locations, but no client names, dates or independent evidence back them, and no client list exists (G-05).
 - Open questions for the owner: [../sources/conflicts-and-gaps.md](../sources/conflicts-and-gaps.md).

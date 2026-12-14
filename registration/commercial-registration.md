@@ -1,3 +1,9 @@
+---
+type: knowledge
+description: "What the CR evidence shows, its reading order and its gaps."
+last_verified: 2026-12-14
+---
+
 # Commercial registration - what the CR evidence shows and does not show
 
 What is known about Towering Structure's commercial registration (السجل التجاري), how the activity list was read, and its limits. The activity rows themselves live in [activities.md](activities.md).

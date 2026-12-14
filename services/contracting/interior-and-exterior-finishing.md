@@ -11,7 +11,7 @@ activities: [433010, 433072, 433071, 433041, 433042, 433043, 433044, 433051, 433
 customers: [homes, businesses]
 delivery: [project]
 last_verified: 2026-12-14
-description: New and renewed finishes: painting, flooring, gypsum and ceilings, façades, doors and windows.
+description: "New and renewed finishes: painting, flooring, gypsum and ceilings, façades, doors and windows."
 ---
 
 # Interior & Exterior Finishing / التشطيبات الداخلية والخارجية
@@ -32,6 +32,10 @@ Apartments, villas, offices, shops and administrative spaces across all Riyadh d
 - Façades, doors and windows [PDF p.14]; exterior façade finishing; door and window maintenance and renewal [WEB /interior-and-exterior-finishing/]
 - Finishes to the approved style and materials [PDF p.14]
 - Website hub adds marble and tile flooring, carpentry and doors [WEB /services/]
+
+## Needs confirmation
+
+None.
 
 ## Conditions and exclusions
 

@@ -5,7 +5,9 @@
     python _tools/services.py index   # rewrite services/_index.md and registration/_activity-coverage.md
 
 Run from anywhere; paths resolve from the workspace root (the folder that holds _tools/).
-The template (_templates/service.md) is the single source of the required frontmatter keys and the
+Also checks that knowledge files in company/, registration/, sources/ and _meta/ carry type,
+description and last_verified frontmatter; that frontmatter values YAML would misread are quoted;
+and that "Included scope" cites no blog post alone (blog-only details go under "Needs confirmation"). The template (_templates/service.md) is the single source of the required frontmatter keys and the
 required ## headings and their order. Standard library only.
 """
 import re
@@ -26,6 +28,7 @@ COVERAGE = ROOT / "registration" / "_activity-coverage.md"
 LINES = {"maintenance": "MNT", "contracting": "GC"}
 STATUSES = {"active", "needs-review", "retired"}
 EVIDENCE = {"brochure+website", "brochure", "website"}
+INVENTORY = ROOT / "sources" / "website-inventory.md"
 CODE_ROW = re.compile(r"^\|\s*(\d{6})\s*\|\s*([^|]+?)\s*\|\s*([^|]+?)\s*\|")
 
 
@@ -42,8 +45,39 @@ def front(text):
     for line in split(text)[0].splitlines():
         m = re.match(r"^([a-z_]+):\s*(.*)$", line)
         if m:
-            data[m.group(1)] = m.group(2).strip()
+            value = m.group(2).strip()
+            if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
+                value = value[1:-1]
+            data[m.group(1)] = value
     return data
+
+
+def yaml_problems(text):
+    """Unquoted frontmatter values that YAML would misread or reject."""
+    bad = []
+    for line in split(text)[0].splitlines():
+        m = re.match(r"^([a-z_]+):\s*(.*)$", line)
+        if not m:
+            continue
+        key, value = m.group(1), m.group(2).strip()
+        quoted = len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'"
+        if key == "description" and not quoted:
+            bad.append(f"description must be in double quotes")
+        elif not quoted and not value.startswith("[") and (
+                ": " in value or " #" in value or value.endswith(":") or value[:1] in "&*!|>%@`{"):
+            bad.append(f"{key}: value needs quotes")
+    return bad
+
+
+def blog_paths():
+    """Paths in the Blog table of sources/website-inventory.md."""
+    body = INVENTORY.read_text(encoding="utf-8").split("\n## Blog", 1)[-1].split("\n## ", 1)[0]
+    return set(re.findall(r"^\|\s*`(/[^`]+/)`", body, re.M))
+
+
+def section(text, name):
+    m = re.search(rf"^## {re.escape(name)}\n(.*?)(?=^## |\Z)", split(text)[1], re.M | re.S)
+    return m.group(1) if m else ""
 
 
 def headings(text):
@@ -127,6 +161,7 @@ def main():
         return
 
     problems, seen = [], {}
+    blogs = blog_paths()
     for path, fm in recs:
         rel = path.relative_to(ROOT).as_posix()
         text = path.read_text(encoding="utf-8")
@@ -153,8 +188,25 @@ def main():
         for code in as_list(fm.get("activities", "")):
             if code not in acts:
                 problems.append(f"{rel}: CR code {code} not in registration/activities.md")
+        for item in re.findall(r"^\s*[-|].*$", section(text, "Included scope"), re.M):
+            cites = re.findall(r"\[(PDF p\.\d+|CR-\d|LOGO|WEB [^\]]+)\]", item)
+            if cites and all(c.startswith("WEB ") and c[4:] in blogs for c in cites):
+                problems.append(f"{rel}: Included scope cites only blog posts; move to Needs confirmation:\n    {item.strip()[:120]}")
         if not re.search(r"^# .+", split(text)[1], re.M):
             problems.append(f"{rel}: no '# ' title heading")
+    for folder in ("company", "registration", "sources", "_meta"):
+        for path in sorted((ROOT / folder).glob("*.md")):
+            if path.name.startswith("_"):
+                continue
+            fm = front(path.read_text(encoding="utf-8"))
+            missing = [k for k in ("type", "description", "last_verified") if k not in fm]
+            if missing:
+                problems.append(f"{path.relative_to(ROOT).as_posix()}: missing frontmatter {missing}")
+    framed = [ROOT / "AGENTS.md", ROOT / "CONTEXT.md", TEMPLATE] + sorted(
+        p for d in ("company", "registration", "sources", "services", "_meta") for p in (ROOT / d).rglob("*.md"))
+    for path in framed:
+        for bad in yaml_problems(path.read_text(encoding="utf-8")):
+            problems.append(f"{path.relative_to(ROOT).as_posix()}: frontmatter {bad}")
     for target, built in ((SERVICE_INDEX, build_index(recs)), (COVERAGE, build_coverage(recs, acts))):
         if not target.is_file() or target.read_text(encoding="utf-8") != built:
             problems.append(f"{target.relative_to(ROOT)}: stale; run `python _tools/services.py index`")

@@ -31,12 +31,6 @@ Never load every service record to answer a one-service question; the index has 
 - `python -I _tools/links.py`: every relative link and Inputs path resolves.
 - A person approves any change to `registration/activities.md` against the original screenshots (kept outside Git; see `sources/register.md`).
 
-## Extending (later phases)
+## Extending
 
-Add capability without disturbing the knowledge shelves:
-
-- **Workflows / pipelines** (quotes, proposals, content, CR comparisons): `pipelines/NN_name/` with numbered stage folders, each with a `CONTEXT.md` contract (inputs, process, outputs, check). They read `company/` and `services/` as reference and write only to their own `output/`.
-- **Skills**: agent-specific skill folders (e.g. `.claude/skills/<name>/SKILL.md`) whose instructions point at the shelves here instead of copying facts.
-- **New shelves** (clients, projects, team, suppliers): a new top-level folder with its own `CONTEXT.md` and a template in `_templates/`; add one routing row to `AGENTS.md`.
-
-Create a folder only when its first real file exists. Log structural changes in [_meta/log.md](_meta/log.md).
+Workflows, pipelines, skills and new shelves: [_meta/extending.md](_meta/extending.md).

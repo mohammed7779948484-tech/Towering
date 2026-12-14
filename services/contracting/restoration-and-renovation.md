@@ -11,7 +11,7 @@ activities: [410040, 433010, 433072, 433041, 432230]
 customers: [homes, businesses]
 delivery: [project]
 last_verified: 2026-12-14
-description: Renewing existing spaces: paint and flooring, kitchens and bathrooms, damaged elements, rehabilitation.
+description: "Renewing existing spaces: paint and flooring, kitchens and bathrooms, damaged elements, rehabilitation."
 ---
 
 # Restoration & Renovation / الترميم والتجديد
@@ -32,6 +32,10 @@ Apartments and villas; commercial spaces; interior and exterior areas [WEB /reno
 - Replacing damaged elements within scope [PDF p.15] [WEB /renovation-services/]
 - Rehabilitating interior and exterior spaces [PDF p.15] [WEB /renovation-services/]
 - Website hub adds wall, ceiling and floor restoration; façade painting and maintenance [WEB /services/]
+
+## Needs confirmation
+
+None.
 
 ## Conditions and exclusions
 

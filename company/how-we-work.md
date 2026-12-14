@@ -1,3 +1,9 @@
+---
+type: knowledge
+description: "Company-wide service flow, scope and approval policy, quality, safety, reporting."
+last_verified: 2026-12-14
+---
+
 # How we work - service flow, scope policy, quality and safety
 
 The company-wide way of delivering work and the policies that apply to every service. Service records link here instead of repeating it.

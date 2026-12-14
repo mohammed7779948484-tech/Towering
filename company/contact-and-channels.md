@@ -1,3 +1,9 @@
+---
+type: knowledge
+description: "Phone, WhatsApp, email, social accounts and booking paths."
+last_verified: 2026-12-14
+---
+
 # Contact and channels - how customers reach Towering Structure
 
 Every published way to contact or book, with sources. Last verified 2026-12-14.
