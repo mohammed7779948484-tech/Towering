@@ -5,7 +5,8 @@
     python _tools/services.py index   # rewrite services/_index.md and registration/_activity-coverage.md
 
 Run from anywhere; paths resolve from the workspace root (the folder that holds _tools/).
-The template (_templates/service.md) is the single source of the required frontmatter keys and the
+Also checks that knowledge files in company/, registration/, sources/ and _meta/ carry type,
+description and last_verified frontmatter. The template (_templates/service.md) is the single source of the required frontmatter keys and the
 required ## headings and their order. Standard library only.
 """
 import re
@@ -155,6 +156,14 @@ def main():
                 problems.append(f"{rel}: CR code {code} not in registration/activities.md")
         if not re.search(r"^# .+", split(text)[1], re.M):
             problems.append(f"{rel}: no '# ' title heading")
+    for folder in ("company", "registration", "sources", "_meta"):
+        for path in sorted((ROOT / folder).glob("*.md")):
+            if path.name.startswith("_"):
+                continue
+            fm = front(path.read_text(encoding="utf-8"))
+            missing = [k for k in ("type", "description", "last_verified") if k not in fm]
+            if missing:
+                problems.append(f"{path.relative_to(ROOT).as_posix()}: missing frontmatter {missing}")
     for target, built in ((SERVICE_INDEX, build_index(recs)), (COVERAGE, build_coverage(recs, acts))):
         if not target.is_file() or target.read_text(encoding="utf-8") != built:
             problems.append(f"{target.relative_to(ROOT)}: stale; run `python _tools/services.py index`")

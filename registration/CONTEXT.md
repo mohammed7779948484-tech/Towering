@@ -1,3 +1,9 @@
+---
+type: contract
+description: Contract for the CR activities shelf.
+last_verified: 2026-12-14
+---
+
 # registration - commercial-registration activities shelf
 
 One job: hold the company's registered CR activities verbatim and show which ones map to confirmed services.

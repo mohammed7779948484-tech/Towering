@@ -31,6 +31,7 @@ Villas, homes and residential buildings; commercial buildings, warehouses and an
 - Thermal insulation to cut heat gain to upper floors [WEB /roof-insulation/]
 - Spray foam (polyurethane): combined water and thermal insulation as one seamless layer [WEB /roof-insulation/]
 - Foam insulation of sandwich-panel roofs on warehouses and annexes [WEB /roof-insulation/]
+- Blog: "we install all four" waterproofing types: bitumen membrane rolls, liquid polyurethane and acrylic, cementitious coatings, bitumen paints; drainage slopes corrected before insulating where needed [WEB /waterproofing-roof/]
 
 ## Conditions and exclusions
 
@@ -71,6 +72,7 @@ Names are in [registration/activities.md](../../registration/activities.md). A c
 - `[WEB /roof-insulation/]` scope, comparison table, FAQ
 - `[WEB /services/]` hub card
 - `[WEB /contact-us/]` absent from the form's service list
+- `[WEB /waterproofing-roof/]` systems installed, districts served, package add-on (blog)
 
 ## Conflicts and gaps
 

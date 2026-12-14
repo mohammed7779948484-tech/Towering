@@ -1,3 +1,9 @@
+---
+type: contract
+description: Contract for the evidence shelf.
+last_verified: 2026-12-14
+---
+
 # sources - evidence shelf
 
 One job: say where every fact comes from, how to re-find it, and what the sources disagree on.

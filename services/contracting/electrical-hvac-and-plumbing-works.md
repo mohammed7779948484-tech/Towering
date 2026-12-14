@@ -32,6 +32,7 @@ Residential and commercial buildings in Riyadh (FAQ) [WEB /electrical-ac-plumbin
 - AC system installation and maintenance [PDF p.16] [WEB /electrical-ac-plumbing/]
 - AC unit and duct inspection [PDF p.16] [WEB /electrical-ac-plumbing/]
 - Fault and water leak repair [PDF p.16] [WEB /electrical-ac-plumbing/]
+- Blog only: electrical first-fix (تأسيس) for new homes and rewiring during renovation, from plan review and load sizing to wiring, testing and handover, coordinated with plumbing and AC [WEB /home-electrical-wiring/]; first-fix plumbing for new bathrooms [WEB /bathroom-plumbing/]
 
 ## Conditions and exclusions
 
@@ -79,6 +80,7 @@ Names are in [registration/activities.md](../../registration/activities.md). A c
 - `[PDF p.16]` scope list
 - `[PDF p.2]` project-related MEP works
 - `[WEB /electrical-ac-plumbing/]` scope, notes, FAQ
+- `[WEB /home-electrical-wiring/]`, `[WEB /bathroom-plumbing/]` first-fix statements (blog)
 
 ## Conflicts and gaps
 

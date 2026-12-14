@@ -32,6 +32,7 @@ Homes, villas, offices and commercial facilities in Riyadh [WEB /ac-maintenance-
 - Concealed and ducted unit inspection [PDF p.8]
 - Duct and return-air filter inspection [PDF p.8]
 - Drain line cleaning, as needed [PDF p.8]
+- Blog only: central (ducted) AC maintenance for villas and companies [WEB /central-ac-maintenance/]; repairs across brands (Gree, LG, Midea, Zamil, Carrier, Samsung, TCL named) with diagnosis by refrigerant pressure, electrical circuit and error-code reading, a quote before work, protective covers during washing and a test run before leaving [WEB /gree-split-air-conditioning-repair/]
 
 ## Conditions and exclusions
 
@@ -79,5 +80,5 @@ Names are in [registration/activities.md](../../registration/activities.md). A c
 
 ## Conflicts and gaps
 
-- Freon charging and a works warranty appear only on the website (C-10, W-09 in [sources/conflicts-and-gaps.md](../../sources/conflicts-and-gaps.md)).
+- Freon charging, central AC and multi-brand repair, and a works warranty appear only on the website or blog (C-10, W-09, W-18 in [sources/conflicts-and-gaps.md](../../sources/conflicts-and-gaps.md)).
 - AC installation is listed under contracting (GC-04), not here.

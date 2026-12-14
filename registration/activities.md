@@ -1,3 +1,9 @@
+---
+type: register
+description: All 68 registered CR activity codes with verbatim Arabic names.
+last_verified: 2026-12-14
+---
+
 # Registered CR activities - verbatim codes and names
 
 The home of every commercial-registration activity seen in the evidence: 68 unique codes, transcribed from seven phone screenshots of the "قائمة أنشطة السجل التجاري" (commercial registration activities list) view on qr.saudibusiness.gov.sa [CR-1]..[CR-7].

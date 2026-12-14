@@ -1,3 +1,9 @@
+---
+type: register
+description: Citation keys, original file names and SHA-256 hashes, brochure page map.
+last_verified: 2026-12-14
+---
+
 # Source register - citation keys and durable references
 
 Every citation key used in this workspace, what it points to, and how to re-find or verify it. Originals are **not** in Git (see `.gitignore`); this file is their durable reference. Format rules: [../_meta/schema.md](../_meta/schema.md).

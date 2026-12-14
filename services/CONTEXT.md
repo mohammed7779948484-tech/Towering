@@ -1,3 +1,9 @@
+---
+type: contract
+description: Contract for the services shelf: find, update, add or retire a service.
+last_verified: 2026-12-14
+---
+
 # services - one record per offered service
 
 One job: hold every service Towering Structure offers, one file each, all stamped from the same template so any agent can find, compare, update or add one.
@@ -36,4 +42,4 @@ Do NOT load: all records at once; company-wide policies (link to `../company/how
 - The edited or new record; regenerated `_index.md` and `../registration/_activity-coverage.md`.
 
 ## Check
-`python _tools/services.py check` prints PASS (template shape, IDs, CR codes, fresh indexes), then a person confirms each new or changed fact against its cited source.
+`python _tools/services.py check` prints PASS (template shape, IDs, CR codes, fresh indexes, knowledge-file frontmatter), then a person confirms each new or changed fact against its cited source.

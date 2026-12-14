@@ -49,6 +49,7 @@ Sources for the table: [WEB /maintenance-packages/] [WEB /product/basic-package/
 - Prices exclude spare parts, installation and extra repairs, quoted and approved first [PDF p.17] [WEB /]; but see C-04 below.
 - Cleaning excludes moving heavy furniture, large debris, construction waste, and high glass not safely reachable [WEB /].
 - Comprehensive excludes major construction works and building waste [WEB /].
+- A roof check "can be added" to annual packages, per the blog only; not in any package description [WEB /waterproofing-roof/].
 
 ## Delivery and process
 

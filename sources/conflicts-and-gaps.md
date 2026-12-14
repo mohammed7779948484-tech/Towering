@@ -1,3 +1,9 @@
+---
+type: register
+description: Source conflicts (C-NN), gaps (G-NN) and questions for the owner.
+last_verified: 2026-12-14
+---
+
 # Conflicts and gaps - what the sources disagree on or do not say
 
 Read before stating any fact as settled. Each item has a stable ID that records link to. When an item is resolved, mark it **Resolved (date, how)** and keep it; do not delete. Owner questions to ask are collected at the end.
@@ -10,7 +16,7 @@ Read before stating any fact as settled. Each item has a stable ID that records 
 
 **C-03 Vision, mission and geography wording differ.** Brochure vision: "a trusted name in home and facility maintenance across the Kingdom" [PDF p.3]; website vision: "a trusted choice for home care" with no geography [WEB /about/]. Website mission names Riyadh [WEB /about/]; the brochure mission does not [PDF p.4]. Confirmed service area is Riyadh ("all districts of Riyadh") [WEB /about/]; "across the Kingdom" is an aspiration, not a confirmed coverage area.
 
-**C-04 Spare-part installation fees.** Brochure: package prices "exclude spare parts, installation and extra repairs" [PDF p.17]; website home: prices exclude spare parts "or their installation fees" [WEB /]. Packages-page FAQ: replacement parts are supplied at a discounted price "without any additional installation fees" [WEB /maintenance-packages/]. Directly contradictory for package subscribers. Affects [MNT-07](../services/maintenance/scheduled-maintenance-packages.md).
+**C-04 Spare-part installation fees.** Brochure: package prices "exclude spare parts, installation and extra repairs" [PDF p.17]; website home: prices exclude spare parts "or their installation fees" [WEB /]. Packages-page FAQ: replacement parts are supplied at a discounted price "without any additional installation fees" [WEB /maintenance-packages/]. The blog repeats the exclusion of installation fees [WEB /annual-maintenance-contract/]. Directly contradictory for package subscribers. Affects [MNT-07](../services/maintenance/scheduled-maintenance-packages.md).
 
 **C-05 Where packages sit.** The brochure overview lists "Scheduled Maintenance Packages" in the 02 Contracting column [PDF p.6], but the package page describes home maintenance visits [PDF p.17] and the website files packages with maintenance [WEB /maintenance-packages/]. This workspace files them under maintenance as [MNT-07](../services/maintenance/scheduled-maintenance-packages.md).
 
@@ -22,7 +28,7 @@ Read before stating any fact as settled. Each item has a stable ID that records 
 
 **C-09 Payment methods.** Home FAQ: payment methods are explained when the order is confirmed [WEB /]. Packages FAQ: one-off payment with discount, or instalments via Tabby and Tamara and credit cards with no fees [WEB /maintenance-packages/]. Not contradictory, but the provider list is stated only once and is unverified.
 
-**C-10 Website scope beyond the brochure.** Items the website offers that the brochure does not mention: AC freon (refrigerant) charging and a works warranty [WEB /services/]; water-heater and lighting installation [WEB /services/]; tank inspection and drain unclogging [WEB /services/]; acoustic leak-detection devices [WEB /]; demolition, annexes, fences, entrances, concrete and insulation within general contracting [WEB /services/]. Recorded in each service's "Conditions and exclusions" or "Conflicts and gaps".
+**C-10 Website scope beyond the brochure.** Items the website offers that the brochure does not mention: AC freon (refrigerant) charging and a works warranty [WEB /services/]; water-heater and lighting installation [WEB /services/]; tank inspection and drain unclogging [WEB /services/]; acoustic leak-detection devices [WEB /]; demolition, annexes, fences, entrances, concrete and insulation within general contracting [WEB /services/]. Blog-only statements: electrical first-fix for new homes and rewiring during renovation [WEB /home-electrical-wiring/]; first-fix plumbing for new bathrooms [WEB /bathroom-plumbing/]; central AC maintenance for villas and companies [WEB /central-ac-maintenance/]; multi-brand AC repair with refrigerant-pressure and error-code diagnosis [WEB /gree-split-air-conditioning-repair/]; four waterproofing systems installed and a roof check that "can be added" to annual packages [WEB /waterproofing-roof/]. Recorded in each service's "Conditions and exclusions" or "Conflicts and gaps".
 
 **C-11 Tagline wording.** Brochure: "صيانة تثق بها… وراحة تدوم" [PDF p.1]; website: "صيانة تثق فيها وراحة تدوم" [WEB /]. Same meaning, different preposition.
 
@@ -38,7 +44,7 @@ Read before stating any fact as settled. Each item has a stable ID that records 
 
 **G-04 Civil & Structural Works has no web page.** The services hub's "General Contracting" card links to the interior and exterior finishing page [WEB /services/]. See [GC-01](../services/contracting/civil-and-structural-works.md).
 
-**G-05 No verifiable project portfolio.** The projects page shows six generic examples whose "view project details" links go to service pages, and "view all completed projects" links to `#` [WEB /projects/]. The renovation page states its before/after images are illustrative and not Towering projects [WEB /renovation-services/]. No client names, dates, locations or references exist in any source.
+**G-05 No verifiable project portfolio.** The projects page shows six generic examples whose "view project details" links go to service pages [WEB /projects/]. The homepage gallery ("جودة أعمالنا تتحدث عنا") names three examples with Riyadh locations: AC upkeep of 6 split/concealed units at a private villa (Al-Sahafa), an annual corporate O&M contract for an office tower (KAFD), and crystal polishing of 300+ m² of Italian marble at a residential palace (Hittin); its "view all completed projects" link goes to `#` [WEB /]. None is verifiable (W-17 in [../company/website-claims.md](../company/website-claims.md)). The renovation page states its before/after images are illustrative and not Towering projects [WEB /renovation-services/]. No client names, dates, locations or references exist in any source.
 
 **G-06 Missing company facts.** Founding date, size, team and qualifications, certifications, insurance, office street address, working hours, response-time commitments in writing, contract templates, and coverage outside Riyadh.
 

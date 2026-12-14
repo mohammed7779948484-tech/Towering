@@ -78,4 +78,5 @@ Names are in [registration/activities.md](../../registration/activities.md). A c
 
 ## Conflicts and gaps
 
-- None found between sources. Height and access limits for façades are not quantified.
+- No conflicts between sources. Height and access limits for façades are not quantified.
+- Homepage gallery cites 300+ m² of Italian-marble polishing at a palace in Hittin; unverified (W-17 in [website-claims.md](../../company/website-claims.md)).

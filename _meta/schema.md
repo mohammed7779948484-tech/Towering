@@ -1,3 +1,9 @@
+---
+type: schema
+description: Fields, IDs, statuses, citation keys and naming rules for every file.
+last_verified: 2026-12-14
+---
+
 # Schema - fields, IDs, statuses, citations, naming
 
 The rules every file in this workspace follows. The service template itself is [../_templates/service.md](../_templates/service.md); this file explains its fields.
@@ -18,6 +24,18 @@ The rules every file in this workspace follows. The service template itself is [
 | `delivery` | list | `one-time`, `package`, `contract`, `project`. |
 | `last_verified` | `YYYY-MM-DD` | Date the record was last checked against its sources. |
 | `description` | one line | Shown in `services/_index.md`. |
+
+## Knowledge file frontmatter
+
+Every non-record file in `company/`, `registration/`, `sources/` and `_meta/` starts with:
+
+| Field | Values | Meaning |
+|---|---|---|
+| `type` | `knowledge` \| `register` \| `contract` \| `schema` \| `guide` \| `log` | what kind of file it is |
+| `description` | one line | what it holds |
+| `last_verified` | `YYYY-MM-DD` | last checked against sources |
+
+Exempt: entry files (`AGENTS.md`, `CLAUDE.md`, `README.md`, root `CONTEXT.md`) and generated files (leading `_`).
 
 ## IDs
 

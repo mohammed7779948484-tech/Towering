@@ -85,4 +85,5 @@ Names are in [registration/activities.md](../../registration/activities.md). A c
 ## Conflicts and gaps
 
 - Home card promises standby emergency teams; unverified (W-14 in [website-claims.md](../../company/website-claims.md)).
+- Homepage gallery cites an annual O&M contract for an office tower in KAFD; unverified (W-17).
 - No contract template, SLA or rates published (G-08 in [sources/conflicts-and-gaps.md](../../sources/conflicts-and-gaps.md)).

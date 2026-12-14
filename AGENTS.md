@@ -11,7 +11,7 @@ Reference knowledge about Towering Structure (تاورينج ستراكشر), a 
 | `registration/` | commercial-registration (CR) activities, verbatim codes and names, coverage map |
 | `sources/` | source register, citation keys, website inventory, conflicts and gaps |
 | `_templates/` | `service.md`: the one template every service record is copied from |
-| `_meta/` | schema (fields, IDs, statuses, citations) and the change log |
+| `_meta/` | schema (fields, IDs, statuses, citations), extension guide, change log |
 | `_tools/` | `services.py` (check + rebuild indexes), `links.py` (link check) |
 
 ## Route by task
@@ -25,7 +25,7 @@ Reference knowledge about Towering Structure (تاورينج ستراكشر), a 
 | see registered vs offered | [registration/_activity-coverage.md](registration/_activity-coverage.md) | the code row |
 | cite or verify a fact | [sources/register.md](sources/register.md) | the source key |
 | know what is uncertain | [sources/conflicts-and-gaps.md](sources/conflicts-and-gaps.md) | the item |
-| add a skill, workflow or pipeline | [CONTEXT.md](CONTEXT.md), "Extending" | the new folder's own `CONTEXT.md` |
+| add a skill, workflow or pipeline | [_meta/extending.md](_meta/extending.md) | the new folder's own `CONTEXT.md` |
 
 ## The rules
 

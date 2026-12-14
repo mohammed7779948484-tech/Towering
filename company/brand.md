@@ -1,3 +1,9 @@
+---
+type: knowledge
+description: Logo, approximate colours, name forms, taglines and voice.
+last_verified: 2026-12-14
+---
+
 # Brand - logo, colours, names and taglines
 
 How Towering Structure presents itself visually and verbally. Originals are outside Git; see [../sources/register.md](../sources/register.md) for the logo file and hash.
