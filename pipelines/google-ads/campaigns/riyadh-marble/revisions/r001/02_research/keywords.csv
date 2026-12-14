@@ -1,0 +1,6 @@
+group,keyword,match,intent,source,observed_on,location,monthly_volume,low_bid_sar,high_bid_sar,decision,reason
+marble,جلي رخام بالرياض,exact,طلب خدمة,seed,2026-12-15,الرياض,,,,keep,مطابقة نطاق الخدمة
+marble,شركة تلميع رخام,phrase,مقارنة مقدمي خدمة,seed,2026-12-15,الرياض,,,,keep,بحث تجاري
+marble,سعر جلي الرخام,phrase,بحث عن عرض سعر,seed,2026-12-15,الرياض,,,,keep,فرصة طلب تسعير
+marble,شراء ماكينة جلي,exact,شراء معدات,seed,2026-12-15,الرياض,,,,exclude,شراء منتج
+marble,تنظيف رخام,phrase,نية غير محددة,seed,2026-12-15,الرياض,,,,hold,قد يكون تنظيفًا سطحيًا

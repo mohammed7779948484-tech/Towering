@@ -1,0 +1,41 @@
+name: "Riyadh | Search | Marble"
+location: الرياض
+languages: [ar]
+currency: SAR
+timezone: Asia/Riyadh
+network: google-search
+geo: presence
+ai_max: false
+schedule: ""
+daily_budget: null
+monthly_limit: null
+allowable_cac: null
+qualified_rate: null
+close_rate: null
+bidding: maximize-clicks
+max_cpc: null
+primary_goal: accepted_enquiry
+secondary_goals: [tel_click, whatsapp_click]
+protected: [تاورينج, سعر جلي الرخام]
+negatives: []
+call_asset: {enabled: false, hours: ""}
+message_asset: false
+sitelinks: []
+callouts: [تقييم حسب نوع السطح, توضيح التكلفة قبل العمل]
+groups:
+  - id: marble
+    url: https://towering.sa/floor-glass-cleaning/
+    keywords:
+      - {text: جلي رخام بالرياض, match: exact}
+      - {text: شركة تلميع رخام, match: phrase}
+      - {text: سعر جلي الرخام, match: phrase}
+    negatives: ["[شراء ماكينة جلي]"]
+    headlines:
+      - جلي وتلميع الرخام بالرياض
+      - اطلب تقييم أرضية الرخام
+      - تلميع رخام المنازل والمنشآت
+      - تاورينج ستراكشر
+      - اعرف تكلفة جلي الرخام
+    descriptions:
+      - نقيّم نوع الرخام وحالته لتحديد أسلوب العناية المناسب. تواصل لطلب عرض سعر.
+      - وضّح مساحة الأرضية وموقعها في الرياض. نشرح لك نطاق العمل والتكلفة قبل البدء.

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تدقيق الحملة · {slug}</title>
+<style>
+*{{box-sizing:border-box}}body{{background:#f3f5f6;color:#14385c;font:16px/1.65 Tahoma,Arial,sans-serif;margin:0}}
+main{{margin:auto;max-width:970px;padding:clamp(14px,4vw,46px)}}header,section{{background:white;padding:20px 26px;border-radius:14px;margin:0 0 14px}}
+header{{background:#14385c;color:white;border-top:5px solid #db5224}}h1,h2,p{{margin:6px 0}}h1{{font-size:1.65rem;overflow-wrap:anywhere}}h2{{font-size:1.12rem}}
+.grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:16px}}strong{{display:block;font:600 1.6rem/1.4 Arial;direction:ltr;text-align:right}}
+table{{width:100%;border-collapse:collapse}}td,th{{text-align:right;border-bottom:1px solid #dce4ea;padding:8px 3px}}td{{direction:ltr;font-variant-numeric:tabular-nums}}
+small{{display:block;color:#445e75}}svg{{width:100%;max-height:210px;direction:ltr}}text{{fill:#38516b;font:12px Arial}}
+em{{color:#a33414;font-style:normal;font-weight:bold}}section{{overflow:auto}}li{{overflow-wrap:anywhere}}
+@media(max-width:520px){{body{{font-size:14px}}section,header{{padding:16px}}}}
+@media print{{body{{background:white}}main{{padding:0}}section{{break-inside:avoid}}}}
+</style>
+<main>
+<header><b dir="ltr">TOWERING STRUCTURE / SEARCH</b><h1>تدقيق الحملة · <bdi>{slug}</bdi></h1>حتى نهاية يوم <bdi>{day}</bdi> بتوقيت الحساب</header>
+<section><div class="grid"><div>آخر يوم مكتمل<strong>{yesterday}</strong></div><div>من بداية الشهر<strong>{spend}</strong></div><div>توقع نهاية الشهر<strong>{forecast}</strong></div><div>خطة الشهر<strong>{budget}</strong></div></div>
+<small>بالريال السعودي. التوقع خطي على أساس متوسط الأيام المكتملة. <em>{pacing}</em></small></section>
+<section><h2>الإنفاق خلال آخر ١٤ يومًا</h2><svg role="img" aria-label="الإنفاق اليومي بالريال من الأقدم يسارًا إلى الأحدث يمينًا" viewBox="0 0 588 130">{graph}</svg>
+<small>البرتقالي لأيام انتظار التحويلات، والرمادي للبيانات الناقصة. مرّر المؤشر فوق العمود لقراءة قيمته.</small></section>
+<section><h2>الأداء حتى <bdi>{end}</bdi></h2>
+<p>استُبعد آخر {lag} يوم من المقارنة لإتاحة وقت وصول التحويلات.</p>
+<table><thead><tr><th>المؤشر</th><th>آخر ٧ أيام</th><th>السابقة</th><th>التغير</th></tr></thead><tbody>{table}</tbody></table>
+<small>الشرطة تعني نقص بيانات الفترة أو تعذّر حساب النسبة.</small></section>
+<section><h2>أثر الاستبعادات المقترحة</h2><p>عدد صفوف عبارات البحث المتاحة للمحاكاة <b>{terms}</b></p>
+<small>النطاق · الاستبعاد · الصفوف المتأثرة · تكلفتها التاريخية · نتيجة الفحص</small><ul>{review}</ul>
+<small>راجع ملاحظات التشغيل ونتيجة الفحص قبل اتخاذ أي قرار.</small></section>
+</main></html>

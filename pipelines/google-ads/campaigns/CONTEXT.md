@@ -1,0 +1,18 @@
+# Campaign records — one folder per stable slug
+
+## Inputs
+- Reference: `../_templates/record.md` and `../_templates/revision/`
+- Working: one slug in [_index.md](_index.md), its linked service card and selected revision.
+
+## Process
+1. From the repository root run `python pipelines/google-ads/_tools/ads.py new SLUG SERVICE-ID` once, then `python -I pipelines/google-ads/_tools/index.py pipelines/google-ads/campaigns`. Use kebab-case slugs. The first revision is r001.
+2. A record is `pipelines/google-ads/campaigns/SLUG/`. Resolve template `record.md` to its CONTEXT.md, `revision/STEP/FILE` to `revisions/REV/STEP/FILE`, and deployment.md to the record root. Copy the deployment template on first authorized handoff.
+3. For a new proposal use `python pipelines/google-ads/_tools/ads.py revise SLUG REV`. Use the most recent revision as source, reconcile it against the observed live build first. The command resets the review and check files. Preserve prior revisions. Use one writer per record.
+4. Resolve observation, daily, terms, proposals, report and audit check to `audits/YYYY-MM-DD/` by last complete account day. Resolve change.md to `changes/YYYY-MM-DD-short-slug.md`. These and the deployment ledger are private to this checkout. Store raw account exports and any lead reconciliation outside Git in the channel's `_local/` folder. Keep a private backup of operating history. Commit only sanitized decisions.
+5. Read current local readiness with `python pipelines/google-ads/_tools/ads.py status SLUG REV`. First missing, failed or stale check identifies where to resume. Each pass binds earlier inputs, service, contact and claim sources. Never edit a check by hand. Automation verifies shape and consistency. The reviewer owns factual accuracy and authorization.
+
+## Outputs
+A revision, its checks, local observed deployment entries and dated evidence. Campaign ID lives in the private ledger. Use one record for each distinct campaign even with a shared objective.
+
+## Check
+Read the recorded fingerprint and latest verified account observation separately. If unavailable report remote state as unknown. A failed audit blocks a proposed change, never the next observation.

@@ -1,6 +1,6 @@
 # Towering Structure - how this workspace is organized
 
-Form: a Record library (one record per service, all stamped from one template) beside four small knowledge shelves. Nothing here "runs" yet; records are created, updated and looked up. This phase is company knowledge only.
+Form: a Record library (one record per service, all stamped from one template) beside four small knowledge shelves. The [Google Ads pipeline](pipelines/google-ads/CONTEXT.md) consumes these records and owns its campaign history.
 
 | Shelf | Unit | Home of |
 |---|---|---|
@@ -10,6 +10,8 @@ Form: a Record library (one record per service, all stamped from one template) b
 | `sources/` | one file per concern | source keys, website inventory, conflicts and gaps |
 
 Service lines follow the company's own two-column split in the brochure [PDF p.6]: `services/maintenance/` (01 Maintenance) and `services/contracting/` (02 General Contracting). Fields, IDs, statuses and citation format: [_meta/schema.md](_meta/schema.md).
+
+The Google Ads channel uses a stable slug with ordering inside the pipeline. To isolate concurrent work, each campaign has its own versioned outputs.
 
 ## Reading protocol (load only what the task needs)
 
