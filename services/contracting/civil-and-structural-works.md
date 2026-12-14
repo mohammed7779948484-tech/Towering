@@ -11,7 +11,7 @@ activities: [410010, 410021, 410023, 410030, 431210, 431220, 431230, 433071, 433
 customers: [homes, businesses]
 delivery: [project]
 last_verified: 2026-12-14
-description: Site preparation, construction and shell works, partitions and plastering, built to approved drawings.
+description: "Site preparation, construction and shell works, partitions and plastering, built to approved drawings."
 ---
 
 # Civil & Structural Works / الأعمال المدنية والإنشائية
@@ -31,6 +31,10 @@ Residential and commercial projects [PDF p.13] [PDF p.2]; homes and facilities i
 - Partitions, plastering and related works [PDF p.13]
 - Coordination across phases and trades [PDF p.13]
 - Website list: building and demolition works and site preparation; annexes, fences and entrances; concrete and insulation works; site preparation before finishing [WEB /services/]
+
+## Needs confirmation
+
+None.
 
 ## Conditions and exclusions
 

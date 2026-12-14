@@ -11,7 +11,7 @@ activities: [432240, 432260, 331295]
 customers: [homes, businesses, facilities]
 delivery: [one-time, package, contract]
 last_verified: 2026-12-14
-description: Inspection, cleaning and servicing of split, concealed and ducted AC units, scope by unit type.
+description: "Inspection, cleaning and servicing of split, concealed and ducted AC units, scope by unit type."
 ---
 
 # AC Maintenance / صيانة التكييف
@@ -32,7 +32,14 @@ Homes, villas, offices and commercial facilities in Riyadh [WEB /ac-maintenance-
 - Concealed and ducted unit inspection [PDF p.8]
 - Duct and return-air filter inspection [PDF p.8]
 - Drain line cleaning, as needed [PDF p.8]
-- Blog only: central (ducted) AC maintenance for villas and companies [WEB /central-ac-maintenance/]; repairs across brands (Gree, LG, Midea, Zamil, Carrier, Samsung, TCL named) with diagnosis by refrigerant pressure, electrical circuit and error-code reading, a quote before work, protective covers during washing and a test run before leaving [WEB /gree-split-air-conditioning-repair/]
+
+## Needs confirmation
+
+Supported only by blog posts, not by the brochure or the AC service page. Do not quote these as offerings until the owner confirms them.
+
+- Central (ducted) AC maintenance for villas and companies as a service in its own right [WEB /central-ac-maintenance/]. The brochure covers only the inspection of concealed and ducted units [PDF p.8].
+- Repairs across brands (Gree, LG, Midea, Zamil, Carrier, Samsung and TCL are named), with diagnosis by refrigerant pressure, electrical circuit and error-code reading [WEB /gree-split-air-conditioning-repair/].
+- Working practice: a quote before work, protective covers during washing, and a test run before leaving [WEB /gree-split-air-conditioning-repair/].
 
 ## Conditions and exclusions
 

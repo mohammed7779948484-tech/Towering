@@ -1,6 +1,6 @@
 ---
 type: contract
-description: Contract for the CR activities shelf.
+description: "Contract for the CR activities shelf."
 last_verified: 2026-12-14
 ---
 

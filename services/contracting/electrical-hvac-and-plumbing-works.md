@@ -11,7 +11,7 @@ activities: [432111, 432112, 432113, 432131, 432210, 432230, 432240, 432260, 422
 customers: [homes, businesses]
 delivery: [project, one-time]
 last_verified: 2026-12-14
-description: Installation and maintenance of building systems: wiring and lighting, AC and ducts, water and drainage.
+description: "Installation and maintenance of building systems: wiring and lighting, AC and ducts, water and drainage."
 ---
 
 # Electrical, HVAC & Plumbing Works / أعمال الكهرباء والتكييف والسباكة
@@ -32,7 +32,13 @@ Residential and commercial buildings in Riyadh (FAQ) [WEB /electrical-ac-plumbin
 - AC system installation and maintenance [PDF p.16] [WEB /electrical-ac-plumbing/]
 - AC unit and duct inspection [PDF p.16] [WEB /electrical-ac-plumbing/]
 - Fault and water leak repair [PDF p.16] [WEB /electrical-ac-plumbing/]
-- Blog only: electrical first-fix (تأسيس) for new homes and rewiring during renovation, from plan review and load sizing to wiring, testing and handover, coordinated with plumbing and AC [WEB /home-electrical-wiring/]; first-fix plumbing for new bathrooms [WEB /bathroom-plumbing/]
+
+## Needs confirmation
+
+Supported only by blog posts, not by the brochure or the service page.
+
+- Electrical first-fix (تأسيس) for new homes, and rewiring during renovation, from plan review and load sizing to wiring, testing and handover, coordinated with plumbing and AC [WEB /home-electrical-wiring/].
+- First-fix plumbing for new bathrooms [WEB /bathroom-plumbing/].
 
 ## Conditions and exclusions
 

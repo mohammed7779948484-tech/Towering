@@ -11,7 +11,7 @@ activities: [432111, 432131]
 customers: [homes, businesses, facilities]
 delivery: [one-time, package, contract]
 last_verified: 2026-12-14
-description: Inspection of distribution boards, breakers, lighting circuits and exposed components.
+description: "Inspection of distribution boards, breakers, lighting circuits and exposed components."
 ---
 
 # Electrical Maintenance / صيانة الكهرباء
@@ -30,6 +30,10 @@ Homes and facilities in Riyadh, with separate home and facility scopes [WEB /ele
 - Lighting circuits [PDF p.10] [WEB /electrical-maintenance/]
 - Safety checks on exposed components [PDF p.10] [WEB /electrical-maintenance/]
 - Smart breaker inspection, where available [PDF p.10] [WEB /electrical-maintenance/]
+
+## Needs confirmation
+
+None.
 
 ## Conditions and exclusions
 

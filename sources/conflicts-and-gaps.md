@@ -1,6 +1,6 @@
 ---
 type: register
-description: Source conflicts (C-NN), gaps (G-NN) and questions for the owner.
+description: "Source conflicts (C-NN), gaps (G-NN) and questions for the owner."
 last_verified: 2026-12-14
 ---
 
@@ -44,7 +44,7 @@ Read before stating any fact as settled. Each item has a stable ID that records 
 
 **G-04 Civil & Structural Works has no web page.** The services hub's "General Contracting" card links to the interior and exterior finishing page [WEB /services/]. See [GC-01](../services/contracting/civil-and-structural-works.md).
 
-**G-05 No verifiable project portfolio.** The projects page shows six generic examples whose "view project details" links go to service pages [WEB /projects/]. The homepage gallery ("جودة أعمالنا تتحدث عنا") names three examples with Riyadh locations: AC upkeep of 6 split/concealed units at a private villa (Al-Sahafa), an annual corporate O&M contract for an office tower (KAFD), and crystal polishing of 300+ m² of Italian marble at a residential palace (Hittin); its "view all completed projects" link goes to `#` [WEB /]. None is verifiable (W-17 in [../company/website-claims.md](../company/website-claims.md)). The renovation page states its before/after images are illustrative and not Towering projects [WEB /renovation-services/]. No client names, dates, locations or references exist in any source.
+**G-05 Projects lack independent supporting evidence.** The website names project locations, but nothing outside the website backs the projects. The homepage gallery ("جودة أعمالنا تتحدث عنا") names three examples with Riyadh locations: AC upkeep of 6 split/concealed units at a private villa (Al-Sahafa), an annual corporate O&M contract for an office tower (KAFD), and crystal polishing of 300+ m² of Italian marble at a residential palace (Hittin) [WEB /] (W-17 in [../company/website-claims.md](../company/website-claims.md)). Its "view all completed projects" link goes to `#` [WEB /]. The projects page shows six generic examples, without locations, whose "view project details" links go to service pages [WEB /projects/]. The renovation page states its before/after images are illustrative and not Towering projects [WEB /renovation-services/]. The brochure has no project section. No source gives client names, dates, contract values, attributable photos, testimonials from named clients or third-party references, so the named projects are company statements that cannot be checked independently.
 
 **G-06 Missing company facts.** Founding date, size, team and qualifications, certifications, insurance, office street address, working hours, response-time commitments in writing, contract templates, and coverage outside Riyadh.
 
@@ -58,6 +58,8 @@ Read before stating any fact as settled. Each item has a stable ID that records 
 
 **G-11 Arabic-only regulatory sentence.** The Arabic quality-and-safety paragraph adds that works are carried out per the relevant technical and regulatory requirements in the Kingdom; the English paragraph omits it [PDF p.20] [WEB /services/].
 
+**G-12 Originals have no permanent location yet.** The brochure PDF is to be kept in a private Google Drive folder, but the link has not been supplied ([register.md](register.md#reopening-the-brochure-pdf)). Until it is, a cloud session cannot reopen the PDF and can check `PDF p.N` facts only against [brochure-extract.md](brochure-extract.md). The logo and the seven CR screenshots have no recorded permanent location either; `CR-N` facts are checkable only against [../registration/activities.md](../registration/activities.md).
+
 ## Questions for the owner
 
 1. Exact registered legal name, CR number, entity form and expiry date (G-01, C-01).
@@ -67,3 +69,6 @@ Read before stating any fact as settled. Each item has a stable ID that records 
 5. Is roof insulation an active, in-house service, and under which registration (G-03)?
 6. Official social handles (C-12) and approved brochure version (G-07).
 7. Are any registered-only activities planned offerings (G-09)?
+8. What is the private Google Drive link for the brochure PDF, and who should have access (G-12)? Is there one for the logo and CR screenshots?
+9. Can you supply evidence for the three named projects (Al-Sahafa villa, KAFD office tower, Hittin palace), such as client approval to name them, dates or photos (G-05)?
+10. Which details found only in blog posts are real offerings? Each service record lists them under "Needs confirmation".

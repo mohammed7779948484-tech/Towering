@@ -1,6 +1,6 @@
 ---
 type: knowledge
-description: What the CR evidence shows, its reading order and its gaps.
+description: "What the CR evidence shows, its reading order and its gaps."
 last_verified: 2026-12-14
 ---
 

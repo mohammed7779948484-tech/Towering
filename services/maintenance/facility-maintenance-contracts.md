@@ -11,7 +11,7 @@ activities: [811003, 811005, 432240, 432230, 432111, 433010]
 customers: [businesses, facilities, hotels, hospitals, compounds, property-managers]
 delivery: [contract]
 last_verified: 2026-12-14
-description: Tailored periodic and preventive maintenance contracts for hotels, hospitals, compounds and property managers.
+description: "Tailored periodic and preventive maintenance contracts for hotels, hospitals, compounds and property managers."
 ---
 
 # Facility Maintenance Contracts / الصيانة الدورية للمنشآت
@@ -35,6 +35,10 @@ Periodic and preventive maintenance contracts tailored to each facility, coverin
 - Work scheduled around the facility's operating hours [PDF p.7]; hospital work coordinated with the agreed health-environment requirements [WEB /facility-maintenance/].
 - Fault handling: receive report via agreed channel, assess, scope, prioritise, explain extra cost before work [WEB /facility-maintenance/].
 - Stated benefit: lower operating costs and longer asset life [PDF p.7].
+
+## Needs confirmation
+
+None.
 
 ## Conditions and exclusions
 

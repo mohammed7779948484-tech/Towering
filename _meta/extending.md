@@ -1,6 +1,6 @@
 ---
 type: guide
-description: Where future workflows, pipelines, skills and shelves go, and how they use the knowledge shelves.
+description: "Where future workflows, pipelines, skills and shelves go, and how they use the knowledge shelves."
 last_verified: 2026-12-14
 ---
 

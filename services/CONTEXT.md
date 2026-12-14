@@ -1,6 +1,6 @@
 ---
 type: contract
-description: Contract for the services shelf: find, update, add or retire a service.
+description: "Contract for the services shelf: find, update, add or retire a service."
 last_verified: 2026-12-14
 ---
 
@@ -25,9 +25,10 @@ Do NOT load: all records at once; company-wide policies (link to `../company/how
 
 **Update a service.**
 1. Edit only the sections whose facts changed; keep every `##` heading and its order.
-2. Cite each changed fact with a key from `../sources/register.md`; set `last_verified` to today.
-3. If CR codes change, edit `activities:` and the "Registered activities" table together.
-4. Run `python _tools/services.py index`, then `python _tools/services.py check`.
+2. Cite each changed fact with a key from `../sources/register.md`; set `last_verified` to today. If a source could not be reopened, say so in the log and leave `last_verified` as it was.
+3. A detail found only in a blog post goes under "Needs confirmation", not "Included scope". Move it up when the owner or a service page confirms it.
+4. If CR codes change, edit `activities:` and the "Registered activities" table together.
+5. Run `python _tools/services.py index`, then `python _tools/services.py check`.
 
 **Add a service.**
 1. Confirm it is offered in a company-published source (brochure or website). A CR code alone is not enough.

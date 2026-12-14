@@ -11,7 +11,7 @@ activities: [433010, 433072, 433071, 433021, 433022, 433023, 811003]
 customers: [homes, businesses]
 delivery: [one-time, package, contract]
 last_verified: 2026-12-14
-description: Touch-ups to visible finishing issues: surface cracks, touch-up paint, doors, minor snags.
+description: "Touch-ups to visible finishing issues: surface cracks, touch-up paint, doors, minor snags."
 ---
 
 # Finishing & Light Maintenance / التشطيبات والصيانة الخفيفة
@@ -30,6 +30,10 @@ Homes and apartments; commercial and administrative spaces [WEB /light-finishing
 - Touch-up painting matched to the existing colour [PDF p.11]
 - Door maintenance [PDF p.11] [WEB /light-finishing/]
 - Follow-up on minor finishing snags [PDF p.11] [WEB /light-finishing/]
+
+## Needs confirmation
+
+None.
 
 ## Conditions and exclusions
 

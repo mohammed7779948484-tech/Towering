@@ -1,6 +1,6 @@
 ---
 type: knowledge
-description: Company-wide service flow, scope and approval policy, quality, safety, reporting.
+description: "Company-wide service flow, scope and approval policy, quality, safety, reporting."
 last_verified: 2026-12-14
 ---
 

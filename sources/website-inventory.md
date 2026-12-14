@@ -1,6 +1,6 @@
 ---
 type: register
-description: Every public towering.sa page, its type, nav label and last-modified date.
+description: "Every public towering.sa page, its type, nav label and last-modified date."
 last_verified: 2026-12-14
 ---
 
@@ -64,7 +64,7 @@ Prices and tier contents live in the record, not here.
 
 ## Blog (category `/category/blog/`, 3 pages)
 
-Articles are marketing/educational content, not service definitions. All 15 were scanned for statements about Towering's own offerings, prices and guarantees; those found are cited in the records (MNT-02, MNT-07, GC-04, GC-05) and in C-04, C-10, W-09, W-18.
+Articles are marketing/educational content, not service definitions. All 15 were scanned for statements about Towering's own offerings, prices and guarantees; those found sit under "Needs confirmation" in the records (MNT-02, MNT-07, GC-04, GC-05), never under "Included scope", and in C-04, C-10, W-09, W-18. `_tools/services.py` reads this table to enforce that.
 
 | Path | Title (H1, Arabic) | Category | Last modified |
 |---|---|---|---|

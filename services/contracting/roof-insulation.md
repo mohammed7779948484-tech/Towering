@@ -11,7 +11,7 @@ activities: []
 customers: [homes, businesses, facilities]
 delivery: [project]
 last_verified: 2026-12-14
-description: Waterproofing, thermal and spray-foam roof insulation, type chosen after roof inspection (website only).
+description: "Waterproofing, thermal and spray-foam roof insulation, type chosen after roof inspection (website only)."
 ---
 
 # Roof Insulation / عزل الأسطح
@@ -31,7 +31,14 @@ Villas, homes and residential buildings; commercial buildings, warehouses and an
 - Thermal insulation to cut heat gain to upper floors [WEB /roof-insulation/]
 - Spray foam (polyurethane): combined water and thermal insulation as one seamless layer [WEB /roof-insulation/]
 - Foam insulation of sandwich-panel roofs on warehouses and annexes [WEB /roof-insulation/]
-- Blog: "we install all four" waterproofing types: bitumen membrane rolls, liquid polyurethane and acrylic, cementitious coatings, bitumen paints; drainage slopes corrected before insulating where needed [WEB /waterproofing-roof/]
+
+## Needs confirmation
+
+Supported only by blog posts, not by the roof-insulation service page. The whole service still needs owner confirmation (G-03 in [sources/conflicts-and-gaps.md](../../sources/conflicts-and-gaps.md)), and these details need it separately.
+
+- The four waterproofing systems, which the blog says "we install all four": bitumen membrane rolls, liquid polyurethane and acrylic, cementitious coatings, and bitumen paints [WEB /waterproofing-roof/]. The service page names waterproofing layers but no systems [WEB /roof-insulation/].
+- Correcting drainage slopes before insulating, where needed [WEB /waterproofing-roof/].
+- A roof check offered as an add-on to the annual packages [WEB /waterproofing-roof/]; see [Scheduled Maintenance Packages](../maintenance/scheduled-maintenance-packages.md).
 
 ## Conditions and exclusions
 

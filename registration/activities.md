@@ -1,6 +1,6 @@
 ---
 type: register
-description: All 68 registered CR activity codes with verbatim Arabic names.
+description: "All 68 registered CR activity codes with verbatim Arabic names."
 last_verified: 2026-12-14
 ---
 

@@ -1,6 +1,6 @@
 ---
 type: knowledge
-description: Phone, WhatsApp, email, social accounts and booking paths.
+description: "Phone, WhatsApp, email, social accounts and booking paths."
 last_verified: 2026-12-14
 ---
 

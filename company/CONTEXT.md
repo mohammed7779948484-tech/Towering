@@ -1,6 +1,6 @@
 ---
 type: contract
-description: Contract for the company shelf: inputs, update process, check.
+description: "Contract for the company shelf: inputs, update process, check."
 last_verified: 2026-12-14
 ---
 

@@ -1,6 +1,6 @@
 ---
 type: register
-description: Website marketing claims and their verification status.
+description: "Website marketing claims and their verification status."
 last_verified: 2026-12-14
 ---
 

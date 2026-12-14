@@ -9,7 +9,7 @@ Reference knowledge about Towering Structure (تاورينج ستراكشر), a 
 | `company/` | identity, brand, contact channels, how the company works, website claims |
 | `services/` | one record per offered service, grouped by service line; catalog in `services/_index.md` |
 | `registration/` | commercial-registration (CR) activities, verbatim codes and names, coverage map |
-| `sources/` | source register, citation keys, website inventory, conflicts and gaps |
+| `sources/` | source register, citation keys, brochure text (the PDF is not in Git), website inventory, conflicts and gaps |
 | `_templates/` | `service.md`: the one template every service record is copied from |
 | `_meta/` | schema (fields, IDs, statuses, citations), extension guide, change log |
 | `_tools/` | `services.py` (check + rebuild indexes), `links.py` (link check) |

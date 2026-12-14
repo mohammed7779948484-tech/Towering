@@ -11,7 +11,7 @@ activities: [811003, 432240, 432230, 812100]
 customers: [homes]
 delivery: [package]
 last_verified: 2026-12-14
-description: Annual home packages, four visits a year, three tiers at 1,400 / 1,900 / 2,499 SAR.
+description: "Annual home packages, four visits a year, three tiers at 1,400 / 1,900 / 2,499 SAR."
 ---
 
 # Scheduled Maintenance Packages / باقات الصيانة الدورية
@@ -43,13 +43,18 @@ Brochure (services "vary by package and may include") [PDF p.17]: flexible packa
 
 Sources for the table: [WEB /maintenance-packages/] [WEB /product/basic-package/] [WEB /product/advanced-package/] [WEB /product/comprehensive-package/] [WEB /].
 
+## Needs confirmation
+
+Supported only by blog posts, not by the brochure or the package pages.
+
+- A roof check that "can be added" to the annual packages [WEB /waterproofing-roof/]. No package description or price mentions it.
+
 ## Conditions and exclusions
 
 - Coverage follows each package's terms [PDF p.17].
 - Prices exclude spare parts, installation and extra repairs, quoted and approved first [PDF p.17] [WEB /]; but see C-04 below.
 - Cleaning excludes moving heavy furniture, large debris, construction waste, and high glass not safely reachable [WEB /].
 - Comprehensive excludes major construction works and building waste [WEB /].
-- A roof check "can be added" to annual packages, per the blog only; not in any package description [WEB /waterproofing-roof/].
 
 ## Delivery and process
 

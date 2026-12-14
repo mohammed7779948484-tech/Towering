@@ -1,6 +1,6 @@
 ---
 type: knowledge
-description: Logo, approximate colours, name forms, taglines and voice.
+description: "Logo, approximate colours, name forms, taglines and voice."
 last_verified: 2026-12-14
 ---
 
