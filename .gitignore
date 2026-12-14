@@ -1,0 +1,35 @@
+# Original reference bundle and its contents stay outside Git.
+# Durable references (file names, SHA-256 hashes, page/screenshot keys) live in sources/register.md.
+*.zip
+*.zip.enc
+*.enc
+*.pdf
+*.jpeg
+*.jpg
+*.png
+*.webp
+*.heic
+_originals/
+_private/
+# (A deliberately approved brand asset can be added later with `git add -f`.)
+
+# Secrets: never commit passphrases, keys or tokens
+*.key
+*.pem
+.env
+.env.*
+*passphrase*
+*secret*
+
+# Scratch and caches
+scratch/
+tmp/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+.claude/settings.local.json
