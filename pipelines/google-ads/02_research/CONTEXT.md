@@ -1,9 +1,10 @@
 # 02_research — Find and qualify search demand
 
 ## Inputs
-- Working (selected record, corresponding to these template paths): `../_templates/revision/01_brief/brief.md`
+- Working: `../campaigns/{slug}/revisions/{rev}/01_brief/brief.md`
 - Reference: `../references/search.md`
 - Reference: [competitor-messaging-analysis](../../../.claude/skills/towering-competitor-messaging-analysis/SKILL.md)
+
 Use the [record rules](../campaigns/CONTEXT.md). Skip unrelated service cards, full export dumps and other revisions.
 
 ## Process

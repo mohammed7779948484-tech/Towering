@@ -14,7 +14,7 @@ from validation import require, research, validate_build
 ROOT = Path(__file__).resolve().parents[1]
 REPO = ROOT.parents[1]
 TEMPLATES = ROOT / "_templates"
-STAGES = sorted((TEMPLATES / "revision").iterdir())
+STAGES = sorted(p for p in (TEMPLATES / "revision").glob("[0-9][0-9]_*") if p.is_dir())
 CAMPAIGNS = ROOT / "campaigns"
 
 
@@ -63,8 +63,9 @@ def revision(folder, name):
 
 
 def fork(source):
-    target = source.with_name(f"r{int(source.name[1:]) + 1:03d}")
-    require(not target.exists(), "next revision already exists")
+    numbers = [int(p.name[1:]) for p in source.parent.iterdir()
+               if p.is_dir() and re.fullmatch(r"r[0-9]{3,}", p.name)]
+    target = source.with_name(f"r{max(numbers) + 1:03d}")
     with tempfile.TemporaryDirectory(dir=source.parent) as temp:
         output = Path(temp) / "revision"
         for stage in STAGES:
@@ -82,7 +83,8 @@ def digest(rev, step):
     paths = [meta, service_file(service[1]), REPO / "company/website-claims.md",
              REPO / "company/contact-and-channels.md"]
     for stage in STAGES[:step]:
-        paths.extend(rev / stage.name / f.name for f in sorted(stage.iterdir()) if f.is_file())
+        paths.extend(rev / stage.name / f.name for f in sorted(stage.iterdir())
+                     if f.is_file() and not f.name.startswith("."))
     checksum = sha256()
     for path in paths:
         checksum.update(path.relative_to(REPO).as_posix().encode() + b"\0")
@@ -105,6 +107,8 @@ def validate(rev, number):
     folder = rev / stage.name
     status(rev, number - 1)
     for template in stage.iterdir():
+        if not template.is_file() or template.name.startswith("."):
+            continue
         data = text(folder / template.name).strip()
         require(data and "TODO" not in data and data != text(template).strip(),
                 f"complete {template.name}")

@@ -4,6 +4,7 @@ import calendar
 import csv
 from datetime import date, timedelta, datetime, timezone
 from decimal import Decimal, InvalidOperation
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 import re
@@ -179,11 +180,32 @@ def analyze(folder, slug, rev, day, campaign, lag, budget):
     return f"Campaign {campaign} · through {day} · lag {lag}d · reviewed {len(terms)} terms"
 
 
+def audit_fingerprint(folder, rev, campaign, summary):
+    identity = [rev.parents[1].name, rev.name, campaign, folder.name, summary]
+    digest = sha256("\0".join(identity).encode("utf-8"))
+    paths = [rev / "04_build/campaign.yaml"]
+    paths.extend(folder / name for name in ("daily.csv", "terms.csv", "observation.md",
+                                             "proposed.txt", "report.html"))
+    for path in paths:
+        digest.update(sha256(path.read_bytes()).digest())
+    return digest.hexdigest()
+
+
+def verify(folder, rev, campaign):
+    lines = text(folder / "check.md").splitlines()
+    require(len(lines) == 3 and lines[0] == "pass", "audit incomplete or failed")
+    fingerprint = audit_fingerprint(folder, rev, campaign, lines[1])
+    require(lines[2] == f"fingerprint: {fingerprint}", "stale audit or mismatched campaign")
+    print(lines[1])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("slug")
     parser.add_argument("day", type=date.fromisoformat, help="Last complete account day")
-    parser.add_argument("--init", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--init", action="store_true")
+    mode.add_argument("--verify", action="store_true", help="Check a saved audit without changing it")
     parser.add_argument("--revision")
     parser.add_argument("--campaign-id")
     parser.add_argument("--lag", type=int)
@@ -205,17 +227,24 @@ def main():
         print(folder)
         return
     require(folder.is_dir(), "initialize the audit first")
+    if a.verify:
+        require(a.revision and a.campaign_id, "provide --revision and --campaign-id")
+        require(a.lag is None and a.budget is None, "verification uses the recorded settings")
+        return verify(folder, revision(root, a.revision), a.campaign_id)
     check = folder / "check.md"
     check.write_text("fail: incomplete refresh\n", encoding="utf-8")
     (folder / "report.html").unlink(missing_ok=True)
     try:
         require(a.revision and a.campaign_id and a.lag is not None and a.budget,
                 "provide --revision --campaign-id --lag --budget")
-        summary = analyze(folder, a.slug, revision(root, a.revision), a.day, a.campaign_id, a.lag, a.budget)
+        rev = revision(root, a.revision)
+        summary = analyze(folder, a.slug, rev, a.day, a.campaign_id, a.lag, a.budget)
+        summary += f" · {a.revision} · monthly plan {a.budget} SAR"
+        fingerprint = audit_fingerprint(folder, rev, a.campaign_id, summary)
     except (OSError, KeyError, ValueError, TypeError, AttributeError, csv.Error, yaml.YAMLError, InvalidOperation) as error:
         check.write_text(f"fail: {error}\n", encoding="utf-8")
         raise
-    check.write_text(f"pass\n{summary} · {a.revision} · monthly plan {a.budget} SAR\n", encoding="utf-8")
+    check.write_text(f"pass\n{summary}\nfingerprint: {fingerprint}\n", encoding="utf-8")
     print(summary, folder / "report.html")
 
 

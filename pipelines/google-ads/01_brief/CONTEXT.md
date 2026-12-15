@@ -1,7 +1,7 @@
 # 01_brief — Qualify one service
 
 ## Inputs
-- Working (selected record, corresponding to these template paths): `../_templates/record.md`
+- Working: `../campaigns/{slug}/CONTEXT.md`
 - Reference: `../references/commercial.md`
 - Reference: `../../../services/_index.md` `../../../company/website-claims.md` `../../../sources/conflicts-and-gaps.md`
 

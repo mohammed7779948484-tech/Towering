@@ -1,9 +1,10 @@
 # 05_review — Verify readiness
 
 ## Inputs
-- Working (selected record, corresponding to these template paths): `../_templates/revision/04_build/campaign.yaml` `../_templates/revision/04_build/landing.md` `../_templates/revision/03_plan/plan.md`
+- Working: `../campaigns/{slug}/revisions/{rev}/03_plan/plan.md` `../campaigns/{slug}/revisions/{rev}/04_build/campaign.yaml` `../campaigns/{slug}/revisions/{rev}/04_build/landing.md`
 - Reference: `../references/measurement.md`
 - Reference: [landing-page-quick-audit](../../../.claude/skills/towering-landing-page-quick-audit/SKILL.md)
+
 Use the [record rules](../campaigns/CONTEXT.md). Skip unrelated service cards, full export dumps and other revisions.
 
 ## Process

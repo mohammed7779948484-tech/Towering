@@ -8,10 +8,10 @@
 
 ```sh
 python -m pip install -r pipelines/google-ads/requirements.txt
-claude --chrome
+claude --agent google-ads-specialist --chrome
 ```
 
-اطلب من Claude مراجعة حالة مسودة جلي الرخام باستخدام الوكيل `google-ads-specialist`. بإمكانك استدعاء مهارات المشروع بأسمائها، مثل `/towering-rsa-asset-writer`. استخدم `/chrome` للتحقق من اتصال الإضافة. إذا لم تتوفر أدوات Chrome للوكيل الفرعي، تتولى الجلسة الرئيسية خطوات المتصفح.
+يشغّل هذا الأمر الوكيل المتخصص للجلسة كاملة. تأكد من ظهوره في `/agents` واتصال الإضافة عبر `/chrome`. على ويندوز شغّله من PowerShell مباشرة. اطلب منه «راجع جاهزية riyadh-marble r001 من الملفات وحدد ما ينقصها». بإمكانك استدعاء مهارات المشروع بأسمائها، مثل `/towering-rsa-asset-writer`. إذا لم تتوفر أدوات Chrome للوكيل الفرعي، تتولى الجلسة الرئيسية خطوات المتصفح.
 
 ## العمل اليومي
 

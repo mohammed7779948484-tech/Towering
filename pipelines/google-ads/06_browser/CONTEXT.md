@@ -1,7 +1,9 @@
 # 06_browser — Stage or activate in Chrome
 
 ## Inputs
-- Working (selected record, corresponding to these template paths): `../_templates/revision/04_build/campaign.yaml` `../_templates/revision/05_review/review.md` `../_templates/deployment.md`
+- Working: `../campaigns/{slug}/revisions/{rev}/04_build/campaign.yaml` `../campaigns/{slug}/revisions/{rev}/05_review/review.md` `../campaigns/{slug}/revisions/{rev}/05_review/check.md`
+- Working on subsequent actions: `../campaigns/{slug}/deployment.md`
+- Reference for first handoff: `../_templates/deployment.md`
 - Reference: `../references/browser.md`
 
 Use the [record rules](../campaigns/CONTEXT.md). Skip unrelated service cards, full export dumps and other revisions.

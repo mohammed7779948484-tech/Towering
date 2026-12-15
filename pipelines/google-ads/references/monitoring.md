@@ -9,5 +9,9 @@ Run locally after midnight in account time for the last complete day. The schedu
 4. Inspect status, disapprovals, spend, device and geographic anomalies, broken pages, response channels, primary signals and unexpected changes. Record objective observations, including checks that could not be completed. Remove TODO only after reconciliation.
 5. Run `python pipelines/google-ads/_tools/monitor.py SLUG YYYY-MM-DD --revision REV --campaign-id ID --lag DAYS --budget SAR`. Use the approved monthly plan and the observed reporting delay in complete days. If unknown, label the window provisional in the observation, use a documented conservative assumption and defer performance changes. Open report.html locally and read check.md. A failed proposal stays blocked even if a report was generated.
 
+## Verify the handoff
+
+Finish the observation before the final report run. After any edit, regenerate the report. Before a weekly summary or change proposal run `python pipelines/google-ads/_tools/monitor.py SLUG YYYY-MM-DD --verify --revision REV --campaign-id ID`. This read-only check binds the observed campaign ID, revision, day, build, inputs and HTML. A changed or incomplete snapshot requires reconciliation and a fresh run. Check the latest deployment separately for changes since the observation.
+
 ## Decide
 Escalate delivery failures, tracking outages, unauthorized edits or budget risk immediately. Compare two complete seven-day windows, segment by intent and consider seasonality, small samples and [conversion lag](https://support.google.com/google-ads/answer/9347141). Missing periods show a dash. Month-end estimates assume a stable run rate. Compare the spend forecast against the plan and recent budget changes. Cut no keyword purely on a fixed click count. Review the most important hypothesis weekly. Document a hold when evidence is insufficient.

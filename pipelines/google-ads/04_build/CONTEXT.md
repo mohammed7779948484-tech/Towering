@@ -1,10 +1,11 @@
 # 04_build — Compose ads and landing page
 
 ## Inputs
-- Working (selected record, corresponding to these template paths): `../_templates/revision/03_plan/plan.md` `../_templates/revision/02_research/keywords.csv` `../_templates/revision/01_brief/brief.md`
+- Working: `../campaigns/{slug}/revisions/{rev}/01_brief/brief.md` `../campaigns/{slug}/revisions/{rev}/02_research/keywords.csv` `../campaigns/{slug}/revisions/{rev}/03_plan/plan.md`
 - Reference: `../references/search.md`
 - Reference: [rsa-asset-writer](../../../.claude/skills/towering-rsa-asset-writer/SKILL.md)
 - Reference: [postclick-message-match](../../../.claude/skills/towering-postclick-message-match/SKILL.md)
+
 Use the [record rules](../campaigns/CONTEXT.md). Skip unrelated service cards, full export dumps and other revisions.
 
 ## Process

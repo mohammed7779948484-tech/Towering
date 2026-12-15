@@ -1,6 +1,7 @@
 """Exercise the draft gates and private reporting in an isolated copy."""
 from datetime import date, timedelta
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -43,6 +44,18 @@ class WorkflowTest(unittest.TestCase):
         self.assertEqual(result.returncode == 0, success, result.stderr + result.stdout)
         return result.stdout + result.stderr
 
+    def check_inputs(self, first, last, day=None):
+        """Walk the actual paths that the agent sees, including generated artifacts."""
+        for number in range(first, last + 1):
+            contract, = ROOT.glob(f"{number:02}_*/CONTEXT.md")
+            inputs = contract.read_text(encoding="utf-8").split("## Inputs")[1].split("## Process")[0]
+            paths = re.findall(r"`(\.\./campaigns/[^ `]+)`", inputs)
+            self.assertTrue(paths, contract)
+            for path in paths:
+                relative = path.removeprefix("../campaigns/")
+                resolved = self.root / "campaigns" / relative.format(slug="demo", rev="r001", day=day)
+                self.assertTrue(resolved.is_file(), f"{contract.name} expects {resolved}")
+
     def test_release_and_invalidation(self):
         self.command("ads", "check", "demo", "r001", "1", "--review", "test", success=False)
         for path in self.rev.glob("*/*.md"):
@@ -53,8 +66,16 @@ class WorkflowTest(unittest.TestCase):
         for stage in range(1, 6):
             self.command("ads", "check", "demo", "r001", str(stage), "--review", "test")
         self.command("ads", "status", "demo", "r001")
+        shutil.copy(ROOT / "_templates/deployment.md", self.record)
+        self.check_inputs(1, 6)
         self.command("ads", "revise", "demo", "r001")
         self.assertFalse(list((self.record / "revisions/r002").glob("*/check.md")))
+        draft = self.record / "revisions/r002/03_plan/plan.md"
+        draft.write_text("pending alternative", encoding="utf-8")
+        self.command("ads", "revise", "demo", "r001")
+        self.assertEqual(draft.read_text(encoding="utf-8"), "pending alternative")
+        self.assertEqual((self.record / "revisions/r003/03_plan/plan.md").read_bytes(),
+                         (self.rev / "03_plan/plan.md").read_bytes())
         build = self.rev / "04_build/campaign.yaml"
         build.write_text(build.read_text(encoding="utf-8").replace("max_cpc: 18", "max_cpc: 19"), encoding="utf-8")
         self.assertIn("stale 04", self.command("ads", "status", "demo", "r001", success=False))
@@ -75,12 +96,20 @@ class WorkflowTest(unittest.TestCase):
         args = ["monitor", "demo", day, "--revision", "r001", "--lag", "1", "--budget", "300", "--campaign-id"]
         self.command(*args, "123")
         report = (audit / "report.html").read_text(encoding="utf-8")
+        verify = ["monitor", "demo", day, "--verify", "--revision", "r001", "--campaign-id"]
+        self.command(*verify, "123")
+        shutil.copy(ROOT / "_templates/deployment.md", self.record)
+        self.check_inputs(7, 8, day)
+        self.assertIn("mismatched", self.command(*verify, "987", success=False))
         self.assertIn("-50.0%", report)
         self.assertIn("2024-10-14", report)
+        (audit / "observation.md").write_text("updated review", encoding="utf-8")
+        self.assertIn("stale", self.command(*verify, "123", success=False))
         for proposed in ['marble | "تلميع"', '* | "سعر جلي الرخام اليوم"', '* | [جلي رخام]']:
             (audit / "proposed.txt").write_text(proposed, encoding="utf-8")
             self.assertIn("conflict", self.command(*args, "123", success=False))
             self.assertTrue((audit / "check.md").read_text().startswith("fail:"))
+            self.assertIn("failed", self.command(*verify, "123", success=False))
         self.command(*args, "456", success=False)
         self.assertFalse((audit / "report.html").exists())
         self.assertTrue(blocks('"جلي رخام"', "جَلي رخـام بالرياض"))
