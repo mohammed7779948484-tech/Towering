@@ -14,7 +14,7 @@ import tempfile
 
 import yaml
 
-from ads import TEMPLATES, record, revision, text
+from layout import TEMPLATES, record, revision, text
 from validation import blocks, contains, read_yaml, require, words
 
 ALIASES = {
@@ -196,10 +196,12 @@ def verify(folder, rev, campaign):
     require(len(lines) == 3 and lines[0] == "pass", "audit incomplete or failed")
     fingerprint = audit_fingerprint(folder, rev, campaign, lines[1])
     require(lines[2] == f"fingerprint: {fingerprint}", "stale audit or mismatched campaign")
-    print(lines[1])
+    return lines[1], fingerprint
 
 
 def main():
+    from archive import archived
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("slug")
     parser.add_argument("day", type=date.fromisoformat, help="Last complete account day")
@@ -213,6 +215,7 @@ def main():
     a = parser.parse_args()
     root = record(a.slug)
     require((root / "CONTEXT.md").is_file(), "unknown campaign")
+    require(a.verify or not archived(root), "archived campaign, reconcile and restore before new audits")
     folder = root / "post-launch/audits" / a.day.isoformat()
     if a.init:
         if not folder.exists():
@@ -230,7 +233,9 @@ def main():
     if a.verify:
         require(a.revision and a.campaign_id, "provide --revision and --campaign-id")
         require(a.lag is None and a.budget is None, "verification uses the recorded settings")
-        return verify(folder, revision(root, a.revision), a.campaign_id)
+        summary, _ = verify(folder, revision(root, a.revision), a.campaign_id)
+        print(summary)
+        return
     check = folder / "check.md"
     check.write_text("fail: incomplete refresh\n", encoding="utf-8")
     (folder / "report.html").unlink(missing_ok=True)

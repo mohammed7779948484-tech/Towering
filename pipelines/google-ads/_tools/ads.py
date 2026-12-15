@@ -1,5 +1,7 @@
 """File-backed Search workflow. No network, credentials or remote mutations."""
 import argparse
+import csv
+from decimal import InvalidOperation
 from hashlib import sha256
 from pathlib import Path
 import re
@@ -12,23 +14,11 @@ import yaml
 from validation import require, research, validate_build, read_yaml
 from export_editor import approval, preview, release, write_file
 from index import build_catalog
-from layout import STAGES, stage_output
+from archive import archive, archived, closeout, restore
+from learnings import learn
+from layout import ROOT, REPO, CAMPAIGNS, TEMPLATES, STAGES, record, revision, stage_output, text
 
-ROOT = Path(__file__).resolve().parents[1]
-REPO = ROOT.parents[1]
-TEMPLATES = ROOT / "_templates"
 REVISION_TEMPLATE = TEMPLATES / "revision"
-CAMPAIGNS = ROOT / "campaigns"
-
-
-def text(path):
-    return path.read_text(encoding="utf-8-sig")
-
-
-def record(slug):
-    require(re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug), "use a kebab-case slug")
-    require(not re.fullmatch(r"con|prn|aux|nul|com[1-9]|lpt[1-9]", slug), "reserved Windows name")
-    return CAMPAIGNS / slug
 
 
 def service_file(service):
@@ -56,13 +46,6 @@ def create(folder, service):
         (draft / "CONTEXT.md").write_text(contents, encoding="utf-8")
         draft.rename(folder)
     print(folder, "r001")
-
-
-def revision(folder, name):
-    require(re.fullmatch(r"r[0-9]{3,}", name), "use r001, r002, ...")
-    target = folder / "revisions" / name
-    require(target.is_dir(), f"unknown revision {name}")
-    return target
 
 
 def fork(source):
@@ -163,6 +146,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="action", required=True)
     commands.add_parser("index")
+    close = commands.add_parser("closeout", help="Prepare a private review for the final deployed revision")
+    close.add_argument("slug")
+    close.add_argument("revision")
+    for field in ("start", "end", "audit", "budget"):
+        close.add_argument("--" + field, required=True)
+    for action in ("archive", "restore", "learn"):
+        sub = commands.add_parser(action)
+        sub.add_argument("slug")
+        if action == "learn":
+            sub.add_argument("cycle", help="Approved closure cycle such as c001")
     for action in ("new", "revise", "status", "check", "preview", "export", "verify-export"):
         sub = commands.add_parser(action)
         sub.add_argument("slug")
@@ -177,6 +170,26 @@ def main():
     if args.action == "new":
         create(folder, args.service)
         return build_catalog(ROOT, status)
+    require((folder / "CONTEXT.md").is_file(), "unknown campaign")
+    if args.action in ("restore", "learn"):
+        if args.action == "restore":
+            restore(folder)
+            print("Restored locally. Account delivery remains unverified.")
+        else:
+            learn(folder, args.cycle)
+        return build_catalog(ROOT, status)
+    if archived(folder):
+        if args.action == "status":
+            revision(folder, args.revision)
+            print("Archived locally. Read closure.md. Restore before resuming work.")
+            return
+        raise ValueError("archived campaign, restore before resuming work")
+    if args.action == "archive":
+        archive(folder)
+        print("Archived locally.", folder / "closure.md")
+        return build_catalog(ROOT, status)
+    if args.action == "closeout":
+        return closeout(folder, args)
     rev = revision(folder, args.revision)
     if args.action == "revise":
         fork(rev)
@@ -210,5 +223,5 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except (ValueError, OSError, KeyError, TypeError, AttributeError, yaml.YAMLError) as error:
+    except (ValueError, OSError, KeyError, TypeError, AttributeError, yaml.YAMLError, csv.Error, InvalidOperation) as error:
         sys.exit(str(error))

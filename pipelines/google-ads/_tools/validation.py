@@ -8,12 +8,7 @@ from urllib.parse import urlsplit
 
 import yaml
 
-from layout import stage_output
-
-
-def require(condition, message):
-    if not condition:
-        raise ValueError(message)
+from layout import require, stage_output
 
 
 class CampaignLoader(yaml.SafeLoader):

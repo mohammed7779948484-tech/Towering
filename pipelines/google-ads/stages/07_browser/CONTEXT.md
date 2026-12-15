@@ -10,7 +10,7 @@
 Use the [record rules](../../campaigns/CONTEXT.md). Skip unrelated service cards, full export dumps and other revisions.
 
 ## Process
-1. Run `python pipelines/google-ads/_tools/ads.py verify-export SLUG REV` before any account write. Stop on failure. Obtain explicit authorization for the precise action, account, fingerprint and budget. Reconcile any earlier attempt against the account.
+1. Confirm the campaign is open locally. An archived campaign blocks all account writes. Run `python pipelines/google-ads/_tools/ads.py verify-export SLUG REV` before any account write. Stop on failure. Obtain explicit authorization for the precise action, account, fingerprint and budget. Reconcile any earlier attempt against the account.
 2. Follow the Chrome procedure. Stage as paused only when safe. Verify status independently after saving. Stop on uncertainty and append the unresolved observation.
 3. For activation recheck the fingerprint, account and live settings against the staged record. Act only on separate enable authorization and re-read delivery and review status.
 

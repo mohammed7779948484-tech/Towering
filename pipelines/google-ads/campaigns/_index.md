@@ -3,6 +3,8 @@
 
 Run ads.py index after manual edits. Verify delivery separately in each private ledger.
 
+[Archive](../_archive/_index.md) · [Learnings](../learnings/_index.md)
+
 | Campaign | Service | Groups | Latest | Latest state | Last valid approval | Latest outputs |
 |---|---|---|---|---|---|---|
 | [riyadh-marble](riyadh-marble/CONTEXT.md) | MNT-06 | — | [r001](riyadh-marble/revisions/r001/campaign.yaml) | draft / 01_brief | — | [01](riyadh-marble/revisions/r001/01_brief/output/) · [02](riyadh-marble/revisions/r001/02_keyword-research/output/) · [03](riyadh-marble/revisions/r001/03_campaign-design/output/) · [04](riyadh-marble/revisions/r001/04_ads-and-landing-page/output/) · [05](riyadh-marble/revisions/r001/05_review/output/) · [06](riyadh-marble/revisions/r001/06_export/output/) |

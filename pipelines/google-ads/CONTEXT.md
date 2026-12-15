@@ -2,6 +2,8 @@
 
 Start at the [Arabic quick start](README.md) or select one contract. Open the [campaign catalog](campaigns/_index.md) to resume a record. Use the [record rules](campaigns/CONTEXT.md) for paths, status and checks.
 
+For retirement or restoration open [archive rules](_archive/CONTEXT.md) and [closed campaigns](_archive/_index.md). To reuse evidence, select a relevant [reviewed lesson](learnings/_index.md) by service and topic. Only work from the open catalog for new revisions.
+
 | Stage | Task |
 |---|---|
 | [01_brief](stages/01_brief/CONTEXT.md) | Qualify one service |
