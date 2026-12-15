@@ -98,8 +98,8 @@ def positive(data, key):
     return value
 
 
-def validate_build(revision):
-    config = read_yaml(revision / "04_build/campaign.yaml")
+def validate_build(revision, *, include_copy=True):
+    config = read_yaml(revision / "campaign.yaml")
     for key in ("name", "location", "schedule", "primary_goal"):
         require(isinstance(config[key], str) and config[key].strip(), f"missing {key}")
     require(config["network"] == "google-search" and config["geo"] == "presence"
@@ -122,23 +122,18 @@ def validate_build(revision):
     else:
         require(config["bidding"] == "maximize-conversions" and config["max_cpc"] is None,
                 "check strategy and remove CPC cap for conversion bidding")
-    call = config["call_asset"]
-    require(type(call["enabled"]) is bool and type(config["message_asset"]) is bool,
-            "asset flags must be boolean")
-    require(not call["enabled"] or call["hours"].strip(), "call hours missing")
-    unique_strings(config["callouts"], "callouts", limit=25)
-    unique_strings([link["text"] for link in config["sitelinks"]], "sitelinks", limit=25)
-    for link in config["sitelinks"]:
-        destination(link["url"])
+    if include_copy:
+        validate_assets(config)
     unique_strings(config["protected"], "protected", 1)
     unique_strings(config["negatives"], "negatives")
     unique_strings([g["id"] for g in config["groups"]], "groups", 1)
-    expected = research(revision / "02_research")
+    expected = research(revision / "02_keyword-research")
     actual = set()
     for group in config["groups"]:
         destination(group["url"])
-        unique_strings(group["headlines"], "headlines", 3, 15, 30)
-        unique_strings(group["descriptions"], "descriptions", 2, 4, 90)
+        if include_copy:
+            unique_strings(group["headlines"], "headlines", 3, 15, 30)
+            unique_strings(group["descriptions"], "descriptions", 2, 4, 90)
         unique_strings(group["negatives"], "group negatives")
         require(group["keywords"], f"no keywords for {group['id']}")
         for item in group["keywords"]:
@@ -152,3 +147,14 @@ def validate_build(revision):
                     f"protected phrase in negative: {neg}")
     require(actual == expected, "selected research keywords missing from build")
     return f"Planning CPC ceiling {ceiling:.2f} SAR"
+
+
+def validate_assets(config):
+    call = config["call_asset"]
+    require(type(call["enabled"]) is bool and type(config["message_asset"]) is bool,
+            "asset flags must be boolean")
+    require(not call["enabled"] or call["hours"].strip(), "call hours missing")
+    unique_strings(config["callouts"], "callouts", limit=25)
+    unique_strings([link["text"] for link in config["sitelinks"]], "sitelinks", limit=25)
+    for link in config["sitelinks"]:
+        destination(link["url"])

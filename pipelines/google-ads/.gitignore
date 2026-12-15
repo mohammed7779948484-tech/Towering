@@ -4,4 +4,5 @@ _local/
 campaigns/*/audits/
 campaigns/*/changes/
 campaigns/*/deployment.md
-campaigns/*/revisions/*/06_browser/
+campaigns/*/post-launch/
+campaigns/*/revisions/*/07_browser/

@@ -1,11 +1,11 @@
 # 01_brief — Qualify one service
 
 ## Inputs
-- Working: `../campaigns/{slug}/CONTEXT.md`
-- Reference: `../references/commercial.md`
-- Reference: `../../../services/_index.md` `../../../company/website-claims.md` `../../../sources/conflicts-and-gaps.md`
+- Working: `../../campaigns/{slug}/CONTEXT.md`
+- Reference: `../../references/commercial.md`
+- Reference: `../../../../services/_index.md` `../../../../company/website-claims.md` `../../../../sources/conflicts-and-gaps.md`
 
-Use the [record rules](../campaigns/CONTEXT.md). Skip unrelated service cards, full export dumps and other revisions.
+Use the [record rules](../../campaigns/CONTEXT.md). Skip unrelated service cards, full export dumps and other revisions.
 
 ## Process
 1. Resolve the service ID in the chosen record against the service index. Open only its card, the relevant gaps and the claim rows for proposed offers.

@@ -163,7 +163,7 @@ def analyze(folder, slug, rev, day, campaign, lag, budget):
         ledger[d] = row
     require(day in ledger, "missing last complete day")
     terms = list(rows(folder / "terms.csv", campaign, ["term", "group"]))
-    config = read_yaml(rev / "04_build/campaign.yaml")
+    config = read_yaml(rev / "campaign.yaml")
     groups = {g["id"] for g in config["groups"]}
     require(all(t["group"] in groups and words(t["term"]) for t in terms), "unmapped group or empty term")
     additions = []
@@ -183,7 +183,7 @@ def analyze(folder, slug, rev, day, campaign, lag, budget):
 def audit_fingerprint(folder, rev, campaign, summary):
     identity = [rev.parents[1].name, rev.name, campaign, folder.name, summary]
     digest = sha256("\0".join(identity).encode("utf-8"))
-    paths = [rev / "04_build/campaign.yaml"]
+    paths = [rev / "campaign.yaml"]
     paths.extend(folder / name for name in ("daily.csv", "terms.csv", "observation.md",
                                              "proposed.txt", "report.html"))
     for path in paths:
@@ -213,10 +213,10 @@ def main():
     a = parser.parse_args()
     root = record(a.slug)
     require((root / "CONTEXT.md").is_file(), "unknown campaign")
-    folder = root / "audits" / a.day.isoformat()
+    folder = root / "post-launch/audits" / a.day.isoformat()
     if a.init:
         if not folder.exists():
-            folder.parent.mkdir(exist_ok=True)
+            folder.parent.mkdir(parents=True, exist_ok=True)
             with tempfile.TemporaryDirectory(dir=folder.parent) as temp:
                 draft = Path(temp) / "audit"
                 draft.mkdir()

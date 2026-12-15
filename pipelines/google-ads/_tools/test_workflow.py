@@ -1,4 +1,5 @@
 """Exercise the draft gates and private reporting in an isolated copy."""
+import csv
 from datetime import date, timedelta
 from pathlib import Path
 import re
@@ -28,7 +29,7 @@ class WorkflowTest(unittest.TestCase):
         self.rev = self.record / "revisions/r001"
         self.command("ads", "new", "demo", "MNT-06")
         self.command("ads", "new", "demo", "MNT-06", success=False)
-        path = self.rev / "04_build/campaign.yaml"
+        path = self.rev / "campaign.yaml"
         config = yaml.safe_load(path.read_text(encoding="utf-8"))
         config.update(name="test", location="الرياض", schedule="09-17", daily_budget=10,
                       monthly_limit=304, allowable_cac=400, qualified_rate=0.15, close_rate=0.3,
@@ -47,12 +48,12 @@ class WorkflowTest(unittest.TestCase):
     def check_inputs(self, first, last, day=None):
         """Walk the actual paths that the agent sees, including generated artifacts."""
         for number in range(first, last + 1):
-            contract, = ROOT.glob(f"{number:02}_*/CONTEXT.md")
+            contract, = (ROOT / "stages").glob(f"{number:02}_*/CONTEXT.md")
             inputs = contract.read_text(encoding="utf-8").split("## Inputs")[1].split("## Process")[0]
-            paths = re.findall(r"`(\.\./campaigns/[^ `]+)`", inputs)
+            paths = re.findall(r"`(\.\./\.\./campaigns/[^ `]+)`", inputs)
             self.assertTrue(paths, contract)
             for path in paths:
-                relative = path.removeprefix("../campaigns/")
+                relative = path.removeprefix("../../campaigns/")
                 resolved = self.root / "campaigns" / relative.format(slug="demo", rev="r001", day=day)
                 self.assertTrue(resolved.is_file(), f"{contract.name} expects {resolved}")
 
@@ -61,30 +62,82 @@ class WorkflowTest(unittest.TestCase):
         for path in self.rev.glob("*/*.md"):
             content = path.read_text(encoding="utf-8").replace("TODO", "reviewed").replace("[ ]", "[x]")
             path.write_text(content, encoding="utf-8")
-        with (self.rev / "02_research/keywords.csv").open("a", encoding="utf-8") as stream:
+        with (self.rev / "02_keyword-research/keywords.csv").open("a", encoding="utf-8") as stream:
             stream.write("marble,جلي رخام,exact,buy,seed,2026-01-01,Riyadh,,,,keep,fit\n")
         for stage in range(1, 6):
             self.command("ads", "check", "demo", "r001", str(stage), "--review", "test")
+        self.command("ads", "preview", "demo", "r001")
+        output = self.rev / "06_export"
+        self.assertFalse((output / "editor").exists())
+        self.assertIn("pending", self.command("ads", "status", "demo", "r001", success=False))
+        self.command("ads", "export", "demo", "r001", success=False)
+        fingerprint = (self.rev / "05_review/check.md").read_text(encoding="utf-8").splitlines()[1].split()[1]
+        decision = self.rev / "05_review/approval.md"
+        for token in ("stale", fingerprint):
+            header = dict(decision="approved", reviewer="owner-test", date="2024-10-15",
+                          evidence="sample", fingerprint=token)
+            decision.write_text("---\n" + yaml.safe_dump(header) + "---\n# Approval\n", encoding="utf-8")
+            self.command("ads", "export", "demo", "r001", success=token == fingerprint)
         self.command("ads", "status", "demo", "r001")
+        self.command("ads", "verify-export", "demo", "r001")
+        self.assertEqual(len(list((output / "editor").glob("*.csv"))), 4)
+        self.assertIn("export verified", (self.root / "campaigns/_index.md").read_text(encoding="utf-8"))
+        for path in (output / "editor").glob("*.csv"):
+            with path.open(encoding="utf-8") as stream:
+                row, = csv.DictReader(stream)
+            self.assertIn("Paused", row.values())
+            if path.name == "04-ads.csv":
+                self.assertEqual(row["Description 1"], "وصف أ")
+                self.assertEqual(row["Headline 3"], "الثالث")
+        (output / "editor/03-keywords.csv").write_text("changed", encoding="utf-8")
+        self.assertIn("stale export", self.command("ads", "verify-export", "demo", "r001", success=False))
+        self.command("ads", "export", "demo", "r001")
         shutil.copy(ROOT / "_templates/deployment.md", self.record)
-        self.check_inputs(1, 6)
+        self.check_inputs(1, 7)
         self.command("ads", "revise", "demo", "r001")
         self.assertFalse(list((self.record / "revisions/r002").glob("*/check.md")))
-        draft = self.record / "revisions/r002/03_plan/plan.md"
+        catalog = (self.root / "campaigns/_index.md").read_text(encoding="utf-8")
+        self.assertIn("[r002]", catalog)
+        self.assertIn("[r001]", catalog)
+        new = self.record / "revisions/r002"
+        self.assertFalse((new / "06_export").exists())
+        self.assertIn("decision: pending", (new / "05_review/approval.md").read_text(encoding="utf-8"))
+        self.assertEqual((new / "campaign.yaml").read_bytes(), (self.rev / "campaign.yaml").read_bytes())
+        draft = self.record / "revisions/r002/03_campaign-design/plan.md"
         draft.write_text("pending alternative", encoding="utf-8")
         self.command("ads", "revise", "demo", "r001")
         self.assertEqual(draft.read_text(encoding="utf-8"), "pending alternative")
-        self.assertEqual((self.record / "revisions/r003/03_plan/plan.md").read_bytes(),
-                         (self.rev / "03_plan/plan.md").read_bytes())
-        build = self.rev / "04_build/campaign.yaml"
+        self.assertEqual((self.record / "revisions/r003/03_campaign-design/plan.md").read_bytes(),
+                         (self.rev / "03_campaign-design/plan.md").read_bytes())
+        build = self.rev / "campaign.yaml"
         build.write_text(build.read_text(encoding="utf-8").replace("max_cpc: 18", "max_cpc: 19"), encoding="utf-8")
-        self.assertIn("stale 04", self.command("ads", "status", "demo", "r001", success=False))
-        self.assertIn("CPC", self.command("ads", "check", "demo", "r001", "4", "--review", "test", success=False))
+        self.assertIn("stale 03", self.command("ads", "status", "demo", "r001", success=False))
+        self.assertIn("CPC", self.command("ads", "check", "demo", "r001", "3", "--review", "test", success=False))
+
+    def test_copy_only_edit(self):
+        from ads import digest
+        import ads
+        original_repo = ads.REPO
+        self.addCleanup(setattr, ads, "REPO", original_repo)
+        ads.REPO = self.base
+        design, copy = digest(self.rev, 3), digest(self.rev, 4)
+        path = self.rev / "campaign.yaml"
+        path.write_text(path.read_text(encoding="utf-8").replace("الأول", "بديل"), encoding="utf-8")
+        self.assertEqual(design, digest(self.rev, 3))
+        self.assertNotEqual(copy, digest(self.rev, 4))
+
+    def test_portfolio(self):
+        groups = self.root / "campaign-groups"
+        groups.mkdir()
+        (groups / "test-group.md").write_text("---\nmembers: [demo, second]\n---\n", encoding="utf-8")
+        self.assertIn("unknown member", self.command("ads", "index", success=False))
+        self.command("ads", "new", "second", "MNT-06")
+        self.assertEqual((self.root / "campaigns/_index.md").read_text(encoding="utf-8").count("[test-group]"), 2)
 
     def test_localized_audit(self):
         day = "2024-10-15"
         self.command("monitor", "demo", day, "--init")
-        audit = self.record / "audits" / day
+        audit = self.record / "post-launch/audits" / day
         dates = [date(2024, 10, 1) + timedelta(days=i) for i in range(15)]
         daily = "اليوم,معرّف الحملة,التكلفة,النقرات,الإحالات الناجحة,العملاء المؤهلون,الصفقات\n"
         for i, d in enumerate(dates):
@@ -99,7 +152,7 @@ class WorkflowTest(unittest.TestCase):
         verify = ["monitor", "demo", day, "--verify", "--revision", "r001", "--campaign-id"]
         self.command(*verify, "123")
         shutil.copy(ROOT / "_templates/deployment.md", self.record)
-        self.check_inputs(7, 8, day)
+        self.check_inputs(8, 9, day)
         self.assertIn("mismatched", self.command(*verify, "987", success=False))
         self.assertIn("-50.0%", report)
         self.assertIn("2024-10-14", report)

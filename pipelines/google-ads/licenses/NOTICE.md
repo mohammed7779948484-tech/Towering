@@ -1,6 +1,6 @@
 # Attribution and scope
 
-[ICM Architect](https://github.com/RinDig/icm-architect/tree/8bc2f5610d3843b3ffa31a142effe6b6337fef3c) by Jake Van Clief provides the contract pattern and index.py. See [MIT](ICM-MIT.txt).
+[ICM Architect](https://github.com/RinDig/icm-architect/tree/8bc2f5610d3843b3ffa31a142effe6b6337fef3c) by Jake Van Clief inspired the stage contracts and original index. The campaign catalog is now project-specific. See [MIT](ICM-MIT.txt).
 
 The nine Towering project skills adapt the respective workflows in [PPC.io's Google Ads collection](https://github.com/agencystew/claude-skills-google-ads/tree/095107034f290ee0836c49a4f10f7fb2b49ba7d8/skills) on 2026-12-15. See [Apache 2.0](Apache-2.0.txt). Changes include Arabic search, local company evidence, first-party lead quality, campaign-specific checks and browser-only operation. Towering tools implement the checks locally. Upstream notices below refer to the original packages and their file paths.
 
