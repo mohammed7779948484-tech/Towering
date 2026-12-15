@@ -8,6 +8,7 @@ import tempfile
 
 import yaml
 
+from layout import approval_file, stage_output
 from validation import read_yaml, require
 
 
@@ -21,7 +22,7 @@ def frontmatter(path):
 
 
 def approval(rev, fingerprint):
-    data = frontmatter(rev / "05_review/approval.md")
+    data = frontmatter(approval_file(rev))
     require(data.get("decision") == "approved", "pending or rejected approval")
     require(data.get("fingerprint") == fingerprint, "stale approval")
     for field in ("reviewer", "evidence"):
@@ -126,7 +127,7 @@ def write_file(path, content):
 
 
 def release(rev, fingerprint, verify=False):
-    folder = rev / "06_export"
+    folder = stage_output(rev, 6)
     check = folder / "check.md"
     if not verify:
         write_file(check, "fail: incomplete export\n")
@@ -139,7 +140,7 @@ def release(rev, fingerprint, verify=False):
             require(path.read_text(encoding="utf-8") == content, f"stale export: {name}")
         require(set((folder / "editor").glob("*.csv")) == {folder / n for n in files if n.endswith(".csv")},
                 "unexpected Editor CSV")
-        decision = (rev / "05_review/approval.md").read_text(encoding="utf-8")
+        decision = approval_file(rev).read_text(encoding="utf-8")
         receipt = f"pass\nfingerprint: {fingerprint}\napproval: {sha256(decision.encode()).hexdigest()}\n"
         if verify:
             require(check.read_text(encoding="utf-8") == receipt, "missing or stale export check")

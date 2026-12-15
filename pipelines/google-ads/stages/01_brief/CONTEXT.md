@@ -13,7 +13,9 @@ Use the [record rules](../../campaigns/CONTEXT.md). Skip unrelated service cards
 3. Allow exploration with unknowns clearly marked. Hold a service with unclear availability or unapproved positioning at this step.
 
 ## Outputs
-`brief.md` in this revision's `01_brief/` directory.
+`brief.md` in this revision's `../../campaigns/{slug}/revisions/{rev}/01_brief/output/` directory.
 
 ## Check
+The command writes `check.md` beside the outputs. Continue only on `pass`.
+
 The operator checks the card, scope, availability and outcome against the request. Keep financial unknowns visible for stage 03. After review run `python pipelines/google-ads/_tools/ads.py check SLUG REV 1 --review "dated evidence and decision"`. A failure stops the handoff.

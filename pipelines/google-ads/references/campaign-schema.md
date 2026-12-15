@@ -1,11 +1,11 @@
 # Campaign records and decision states
 
-Each stable slug has a service link in its CONTEXT.md. Each numbered rNNN revision owns one campaign.yaml. See the [blank definition](../_templates/revision/campaign.yaml) for field types and [search rules](search.md) for keyword and copy conventions.
+Each stable slug has a service link in its CONTEXT.md. Each numbered rNNN revision owns one campaign.yaml. Stage artifacts and verdicts for 01–06 live in `revisions/{rev}/{stage}/output/` under the chosen campaign. Only stages 03 and 04 edit the shared definition during preparation. See the [blank definition](../_templates/revision/campaign.yaml) for field types and [search rules](search.md) for keyword and copy conventions.
 
 | Owned by | Fields and decisions |
 |---|---|
 | 01 brief | Customer, offered scope, sales qualification and evidence |
-| 02 research | keywords.csv and research.md with source, date, intent and shortlist |
+| 02 research | keywords.csv, research.md and competitors.md with source, date, intent and shortlist |
 | 03 design | Name, location, languages, currency, time zone, network, geo, AI Max, schedule, daily/monthly allocations, allowable CAC, fractional qualified and close rates, bidding, cap, primary/secondary goals, protected phrases, scoped negatives, group IDs, keywords and final URLs |
 | 04 copy | Group headlines and descriptions, sitelinks, callouts, call and message settings, landing-page-review.md |
 | 05 review | Checklist and local fingerprint. An owner signs approval.md for this revision only |

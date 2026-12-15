@@ -1,6 +1,6 @@
 # دليل تشغيل إعلانات البحث لشركة تاورينج
 
-ابدأ من [مسار التشغيل](CONTEXT.md) أو [مسودة جلي الرخام](campaigns/riyadh-marble/CONTEXT.md) و[معاينتها](campaigns/riyadh-marble/revisions/r001/06_export/campaign-preview.md). المقترح الأول يحتاج تأكيد الفريق والجدوى. للمسودة مرحلة مراجعة مستقلة عن تفعيل الإعلان.
+ابدأ من [مسار التشغيل](CONTEXT.md) أو [مسودة جلي الرخام](campaigns/riyadh-marble/CONTEXT.md) و[معاينتها](campaigns/riyadh-marble/revisions/r001/06_export/output/campaign-preview.md). المقترح الأول يحتاج تأكيد الفريق والجدوى. للمسودة مرحلة مراجعة مستقلة عن تفعيل الإعلان.
 
 ## التهيئة المحلية
 
@@ -31,14 +31,18 @@ python pipelines/google-ads/_tools/ads.py status riyadh-marble r001
 
 ## من المسودة إلى التسليم
 
-تعليمات المراحل التسع داخل `stages/`. لكل إصدار ملف `campaign.yaml` واحد في جذر الإصدار. احتفظ بالبحث والقرارات في مجلدات المراحل التابعة له. استخدم [الفهرس](campaigns/_index.md) للتمييز بين أحدث مسودة وآخر إصدار معتمد. احفظ هدف الحملات المشتركة في [مجموعات الحملات](campaign-groups/CONTEXT.md)، والمجموعات الإعلانية داخل تعريف الحملة.
+تعليمات المراحل التسع داخل `stages/`. لكل إصدار ملف `campaign.yaml` واحد في جذر الإصدار. تجد نتائج كل مرحلة من 01 إلى 06 في مجلد `output/` داخل مرحلة الإصدار، ويُحفظ `check.md` بجانبها عند الفحص. تفتح أرقام المراحل في الفهرس مجلدات أحدث إصدار. وجود الملفات وحده لا يعني اجتياز الفحص.
+
+مثال من [بحث حملة الرخام](campaigns/riyadh-marble/revisions/r001/02_keyword-research/output/) يجمع [مصادر الكلمات](campaigns/riyadh-marble/revisions/r001/02_keyword-research/output/research.md) و[جدول الكلمات](campaigns/riyadh-marble/revisions/r001/02_keyword-research/output/keywords.csv) و[دراسة المنافسين](campaigns/riyadh-marble/revisions/r001/02_keyword-research/output/competitors.md). تفتح مرحلة التصميم هذه الملفات مباشرة من الإصدار نفسه.
+
+استخدم [الفهرس](campaigns/_index.md) للتمييز بين أحدث مسودة وآخر إصدار معتمد. احفظ هدف الحملات المشتركة في [مجموعات الحملات](campaign-groups/CONTEXT.md)، والمجموعات الإعلانية داخل تعريف الحملة.
 
 ```sh
 python pipelines/google-ads/_tools/ads.py preview riyadh-marble r001
 python pipelines/google-ads/_tools/ads.py index
 ```
 
-تستطيع معاينة أي مسودة. بعد اجتياز المراجعة يسجّل المسؤول قرار الاعتماد وبصمة الإصدار في `05_review/approval.md`. عندها يمكن [توليد ملفات التسليم](stages/06_export/CONTEXT.md) والتحقق منها.
+تستطيع معاينة أي مسودة. بعد اجتياز المراجعة يسجّل المسؤول قرار الاعتماد وبصمة الإصدار في `05_review/output/approval.md`. عندها يمكن [توليد ملفات التسليم](stages/06_export/CONTEXT.md) والتحقق منها.
 
 ```sh
 python pipelines/google-ads/_tools/ads.py export SLUG REV

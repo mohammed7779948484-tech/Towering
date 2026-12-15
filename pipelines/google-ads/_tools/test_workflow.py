@@ -57,28 +57,58 @@ class WorkflowTest(unittest.TestCase):
                 resolved = self.root / "campaigns" / relative.format(slug="demo", rev="r001", day=day)
                 self.assertTrue(resolved.is_file(), f"{contract.name} expects {resolved}")
 
+    def test_output_layout_and_isolation(self):
+        contracts = sorted((ROOT / "stages").glob("0[1-6]_*/CONTEXT.md"))
+        self.assertEqual(len(contracts), 6)
+        for contract in contracts:
+            name = contract.parent.name
+            section = contract.read_text(encoding="utf-8").split("## Outputs")[1].split("## Check")[0]
+            self.assertIn("../../campaigns/{slug}/revisions/{rev}/" + name + "/output/", section)
+            self.assertFalse((contract.parent / "output").exists())
+            if name != "06_export":
+                self.assertEqual([p.name for p in (self.rev / name).iterdir()], ["output"])
+        self.command("ads", "new", "second", "MNT-06")
+        self.command("ads", "preview", "demo", "r001")
+        other = self.root / "campaigns/second/revisions/r001"
+        self.assertFalse((other / "06_export").exists())
+        self.assertTrue((self.rev / "06_export/output/campaign-preview.md").is_file())
+        catalog = (self.root / "campaigns/_index.md").read_text(encoding="utf-8")
+        self.assertIn("demo/revisions/r001/06_export/output/", catalog)
+        self.assertNotIn("second/revisions/r001/06_export/output/", catalog)
+        for link in re.findall(r"\]\(([^)]+)\)", catalog):
+            self.assertTrue((self.root / "campaigns" / link).exists(), link)
+        self.command("ads", "check", "demo", "r001", "1", "--review", "test", success=False)
+        self.assertTrue((self.rev / "01_brief/output/check.md").read_text(encoding="utf-8").startswith("fail:"))
+        self.assertFalse(list(other.rglob("check.md")))
+
     def test_release_and_invalidation(self):
         self.command("ads", "check", "demo", "r001", "1", "--review", "test", success=False)
-        for path in self.rev.glob("*/*.md"):
+        for path in self.rev.glob("*/output/*.md"):
             content = path.read_text(encoding="utf-8").replace("TODO", "reviewed").replace("[ ]", "[x]")
             path.write_text(content, encoding="utf-8")
-        with (self.rev / "02_keyword-research/keywords.csv").open("a", encoding="utf-8") as stream:
+        with (self.rev / "02_keyword-research/output/keywords.csv").open("a", encoding="utf-8") as stream:
             stream.write("marble,جلي رخام,exact,buy,seed,2026-01-01,Riyadh,,,,keep,fit\n")
         for stage in range(1, 6):
             self.command("ads", "check", "demo", "r001", str(stage), "--review", "test")
         self.command("ads", "preview", "demo", "r001")
-        output = self.rev / "06_export"
+        output = self.rev / "06_export/output"
         self.assertFalse((output / "editor").exists())
         self.assertIn("pending", self.command("ads", "status", "demo", "r001", success=False))
         self.command("ads", "export", "demo", "r001", success=False)
-        fingerprint = (self.rev / "05_review/check.md").read_text(encoding="utf-8").splitlines()[1].split()[1]
-        decision = self.rev / "05_review/approval.md"
+        fingerprint = (self.rev / "05_review/output/check.md").read_text(encoding="utf-8").splitlines()[1].split()[1]
+        decision = self.rev / "05_review/output/approval.md"
         for token in ("stale", fingerprint):
             header = dict(decision="approved", reviewer="owner-test", date="2024-10-15",
                           evidence="sample", fingerprint=token)
             decision.write_text("---\n" + yaml.safe_dump(header) + "---\n# Approval\n", encoding="utf-8")
             self.command("ads", "export", "demo", "r001", success=token == fingerprint)
         self.command("ads", "status", "demo", "r001")
+        self.command("ads", "verify-export", "demo", "r001")
+        evidence = self.rev / "02_keyword-research/output/competitors.md"
+        original = evidence.read_bytes()
+        evidence.write_bytes(original + b"updated evidence")
+        self.assertIn("stale 02", self.command("ads", "verify-export", "demo", "r001", success=False))
+        evidence.write_bytes(original)
         self.command("ads", "verify-export", "demo", "r001")
         self.assertEqual(len(list((output / "editor").glob("*.csv"))), 4)
         self.assertIn("export verified", (self.root / "campaigns/_index.md").read_text(encoding="utf-8"))
@@ -95,20 +125,20 @@ class WorkflowTest(unittest.TestCase):
         shutil.copy(ROOT / "_templates/deployment.md", self.record)
         self.check_inputs(1, 7)
         self.command("ads", "revise", "demo", "r001")
-        self.assertFalse(list((self.record / "revisions/r002").glob("*/check.md")))
+        self.assertFalse(list((self.record / "revisions/r002").rglob("check.md")))
         catalog = (self.root / "campaigns/_index.md").read_text(encoding="utf-8")
         self.assertIn("[r002]", catalog)
         self.assertIn("[r001]", catalog)
         new = self.record / "revisions/r002"
         self.assertFalse((new / "06_export").exists())
-        self.assertIn("decision: pending", (new / "05_review/approval.md").read_text(encoding="utf-8"))
+        self.assertIn("decision: pending", (new / "05_review/output/approval.md").read_text(encoding="utf-8"))
         self.assertEqual((new / "campaign.yaml").read_bytes(), (self.rev / "campaign.yaml").read_bytes())
-        draft = self.record / "revisions/r002/03_campaign-design/plan.md"
+        draft = self.record / "revisions/r002/03_campaign-design/output/plan.md"
         draft.write_text("pending alternative", encoding="utf-8")
         self.command("ads", "revise", "demo", "r001")
         self.assertEqual(draft.read_text(encoding="utf-8"), "pending alternative")
-        self.assertEqual((self.record / "revisions/r003/03_campaign-design/plan.md").read_bytes(),
-                         (self.rev / "03_campaign-design/plan.md").read_bytes())
+        self.assertEqual((self.record / "revisions/r003/03_campaign-design/output/plan.md").read_bytes(),
+                         (self.rev / "03_campaign-design/output/plan.md").read_bytes())
         build = self.rev / "campaign.yaml"
         build.write_text(build.read_text(encoding="utf-8").replace("max_cpc: 18", "max_cpc: 19"), encoding="utf-8")
         self.assertIn("stale 03", self.command("ads", "status", "demo", "r001", success=False))

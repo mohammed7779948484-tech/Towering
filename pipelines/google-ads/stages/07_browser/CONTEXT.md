@@ -1,8 +1,8 @@
 # 07_browser — Stage or activate in Chrome
 
 ## Inputs
-- Working: `../../campaigns/{slug}/revisions/{rev}/campaign.yaml` `../../campaigns/{slug}/revisions/{rev}/05_review/review.md` `../../campaigns/{slug}/revisions/{rev}/05_review/check.md`
-- Working: `../../campaigns/{slug}/revisions/{rev}/05_review/approval.md` `../../campaigns/{slug}/revisions/{rev}/06_export/check.md` `../../campaigns/{slug}/revisions/{rev}/06_export/release.md` `../../campaigns/{slug}/revisions/{rev}/06_export/campaign-preview.md`
+- Working: `../../campaigns/{slug}/revisions/{rev}/campaign.yaml` `../../campaigns/{slug}/revisions/{rev}/05_review/output/review.md` `../../campaigns/{slug}/revisions/{rev}/05_review/output/check.md`
+- Working: `../../campaigns/{slug}/revisions/{rev}/05_review/output/approval.md` `../../campaigns/{slug}/revisions/{rev}/06_export/output/check.md` `../../campaigns/{slug}/revisions/{rev}/06_export/output/release.md` `../../campaigns/{slug}/revisions/{rev}/06_export/output/campaign-preview.md`
 - Working on subsequent actions: `../../campaigns/{slug}/deployment.md`
 - Reference for first handoff: `../../_templates/deployment.md`
 - Reference: `../../references/browser.md`

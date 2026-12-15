@@ -1,6 +1,6 @@
 # Local exports and browser handoff
 
-From the project root use `python pipelines/google-ads/_tools/ads.py preview SLUG REV` to review draft copy at any time. The preview may contain provisional values. Edit the revision's campaign.yaml and regenerate it. Only the [export contract](../stages/06_export/CONTEXT.md) prepares the full release.
+From the project root use `python pipelines/google-ads/_tools/ads.py preview SLUG REV` to review draft copy at any time. The preview may contain provisional values. Read the preview and release files in `06_export/output/` under the selected revision. Edit the revision's campaign.yaml and regenerate it. Only the [export contract](../stages/06_export/CONTEXT.md) prepares the full release.
 
 The default path uses Chrome. When Editor is requested for a **new** Search campaign, review [Google's CSV columns](https://support.google.com/google-ads/editor/answer/57747) and [import guidance](https://support.google.com/google-ads/editor/answer/56368). Download the current account first. Confirm the exact customer and resolve any duplicate name. Import into a local working copy in order. Check the mapping, compare counts and inspect every warning before posting.
 

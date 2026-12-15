@@ -8,6 +8,8 @@ from urllib.parse import urlsplit
 
 import yaml
 
+from layout import stage_output
+
 
 def require(condition, message):
     if not condition:
@@ -127,7 +129,7 @@ def validate_build(revision, *, include_copy=True):
     unique_strings(config["protected"], "protected", 1)
     unique_strings(config["negatives"], "negatives")
     unique_strings([g["id"] for g in config["groups"]], "groups", 1)
-    expected = research(revision / "02_keyword-research")
+    expected = research(stage_output(revision, 2))
     actual = set()
     for group in config["groups"]:
         destination(group["url"])

@@ -12,11 +12,12 @@ import yaml
 from validation import require, research, validate_build, read_yaml
 from export_editor import approval, preview, release, write_file
 from index import build_catalog
+from layout import STAGES, stage_output
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = ROOT.parents[1]
 TEMPLATES = ROOT / "_templates"
-STAGES = sorted(p for p in (TEMPLATES / "revision").glob("[0-9][0-9]_*") if p.is_dir())
+REVISION_TEMPLATE = TEMPLATES / "revision"
 CAMPAIGNS = ROOT / "campaigns"
 
 
@@ -49,7 +50,7 @@ def create(folder, service):
     require(not folder.exists(), "campaign exists")
     with tempfile.TemporaryDirectory(dir=CAMPAIGNS) as tmp:
         draft = Path(tmp) / "new"
-        shutil.copytree(TEMPLATES / "revision", draft / "revisions/r001")
+        shutil.copytree(REVISION_TEMPLATE, draft / "revisions/r001")
         contents = text(TEMPLATES / "record.md").format(
             slug=folder.name, service=service, path="../../../../" + card.relative_to(REPO).as_posix())
         (draft / "CONTEXT.md").write_text(contents, encoding="utf-8")
@@ -72,11 +73,20 @@ def fork(source):
         output = Path(temp) / "revision"
         output.mkdir()
         shutil.copyfile(source / "campaign.yaml", output / "campaign.yaml")
-        for stage in STAGES:
-            template = stage if stage.name.startswith("05") else source / stage.name
-            shutil.copytree(template, output / stage.name, ignore=shutil.ignore_patterns("check.md"))
+        # Carry over the working artifacts only. Checks and releases belong to their original revision.
+        for number in range(1, 6):
+            origin = REVISION_TEMPLATE if number == 5 else source
+            shutil.copytree(stage_output(origin, number), stage_output(output, number),
+                            ignore=shutil.ignore_patterns("check.md"))
         output.rename(target)
     print(target)
+
+
+def required_outputs(number):
+    files = [f for f in sorted(stage_output(REVISION_TEMPLATE, number).iterdir())
+             if f.is_file() and not f.name.startswith(".") and f.name != "approval.md"]
+    require(files, f"missing output templates for {STAGES[number - 1]}")
+    return files
 
 
 def digest(rev, step):
@@ -86,9 +96,8 @@ def digest(rev, step):
     require(service, "service ID missing")
     paths = [meta, service_file(service[1]), REPO / "company/website-claims.md",
              REPO / "company/contact-and-channels.md"]
-    for stage in STAGES[:step]:
-        paths.extend(rev / stage.name / f.name for f in sorted(stage.iterdir())
-                     if f.is_file() and not f.name.startswith(".") and f.name != "approval.md")
+    for number in range(1, step + 1):
+        paths.extend(stage_output(rev, number) / f.name for f in required_outputs(number))
     checksum = sha256()
     if step == 3:
         design = read_yaml(rev / "campaign.yaml")
@@ -108,21 +117,18 @@ def digest(rev, step):
 
 def status(rev, end=5):
     for number, stage in enumerate(STAGES[:end], 1):
-        check = rev / stage.name / "check.md"
-        require(check.is_file(), f"pending {stage.name}")
+        check = stage_output(rev, number) / "check.md"
+        require(check.is_file(), f"pending {stage}")
         lines = text(check).splitlines()
-        require(lines and lines[0] == "pass", f"{stage.name} {lines[0] if lines else 'empty check'}")
-        require(f"fingerprint: {digest(rev, number)}" in lines, f"stale {stage.name}")
+        require(lines and lines[0] == "pass", f"{stage} {lines[0] if lines else 'empty check'}")
+        require(f"fingerprint: {digest(rev, number)}" in lines, f"stale {stage}")
     return digest(rev, end)
 
 
 def validate(rev, number):
-    stage = STAGES[number - 1]
-    folder = rev / stage.name
+    folder = stage_output(rev, number)
     status(rev, number - 1)
-    for template in stage.iterdir():
-        if not template.is_file() or template.name.startswith(".") or template.name == "approval.md":
-            continue
+    for template in required_outputs(number):
         data = text(folder / template.name).strip()
         require(data and "TODO" not in data and data != text(template).strip(),
                 f"complete {template.name}")
@@ -132,14 +138,15 @@ def validate(rev, number):
         print(validate_build(rev, include_copy=number == 4))
     if number == 5:
         review = text(folder / "review.md")
-        for item in text(stage / "review.md").splitlines():
+        for item in text(stage_output(REVISION_TEMPLATE, number) / "review.md").splitlines():
             if item.startswith("- [ ]"):
                 require(item.replace("[ ]", "[x]") in review.splitlines(), f"pending {item}")
     return digest(rev, number)
 
 
 def check(rev, number, verdict):
-    target = rev / STAGES[number - 1].name / "check.md"
+    target = stage_output(rev, number) / "check.md"
+    require(target.parent.is_dir(), f"missing output directory for {STAGES[number - 1]}")
     try:
         fingerprint = validate(rev, number)
         require(verdict.strip() and "\n" not in verdict and "\r" not in verdict,
@@ -181,8 +188,9 @@ def main():
             build_catalog(ROOT, status)
         return
     if args.action == "preview":
-        path = rev / "06_export/campaign-preview.md"
+        path = stage_output(rev, 6) / "campaign-preview.md"
         write_file(path, preview(read_yaml(rev / "campaign.yaml")))
+        build_catalog(ROOT, status)
         print(path)
         return
     fingerprint = status(rev)

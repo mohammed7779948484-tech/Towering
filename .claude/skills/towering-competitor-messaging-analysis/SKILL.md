@@ -10,6 +10,6 @@ Work from the accepted brief. Choose competitors offering the same service in th
 
 For each domain capture the date, region, page, audience, stated promise, evidence, terms and CTA. Label ad copy separately from page copy. Count each competitor once per theme. Separate common claims, credible differences, unsupported promises and unmet objections. Never adopt competitors' guarantees or infer their conversion rates.
 
-Write the matrix and up to three evidence-backed angles into research.md. Tie each candidate to a service fact or mark it for confirmation. Check that every recommended angle can be supported on the destination.
+Write the matrix and up to three evidence-backed angles into competitors.md in the selected revision’s stage 02 output folder. Summarize the decision in research.md and link to the matrix. Tie each candidate to a service fact or mark it for confirmation. Check that every recommended angle can be supported on the destination.
 
 Adapted for Towering from PPC.io’s competitor-messaging-analysis. See [changes and notices](../../../pipelines/google-ads/licenses/NOTICE.md).

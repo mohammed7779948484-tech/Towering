@@ -1,7 +1,7 @@
 # 03_campaign-design — Choose structure and economics
 
 ## Inputs
-- Working: `../../campaigns/{slug}/revisions/{rev}/campaign.yaml` `../../campaigns/{slug}/revisions/{rev}/01_brief/brief.md` `../../campaigns/{slug}/revisions/{rev}/02_keyword-research/keywords.csv` `../../campaigns/{slug}/revisions/{rev}/02_keyword-research/research.md`
+- Working: `../../campaigns/{slug}/revisions/{rev}/campaign.yaml` `../../campaigns/{slug}/revisions/{rev}/01_brief/output/brief.md` `../../campaigns/{slug}/revisions/{rev}/02_keyword-research/output/keywords.csv` `../../campaigns/{slug}/revisions/{rev}/02_keyword-research/output/research.md` `../../campaigns/{slug}/revisions/{rev}/02_keyword-research/output/competitors.md`
 - Reference: `../../references/commercial.md`
 - Reference: [budget-pacer](../../../../.claude/skills/towering-budget-pacer/SKILL.md)
 
@@ -14,7 +14,9 @@ Use the [record rules](../../campaigns/CONTEXT.md). Skip unrelated service cards
 4. Fill in the revision-root campaign.yaml with settings, economics, targeting, group IDs, destinations, selected keywords and scoped negatives. Leave creative fields to stage 04.
 
 ## Outputs
-`campaign.yaml` at the revision root and `plan.md` in this revision's `03_campaign-design/` directory.
+`campaign.yaml` at the revision root and `plan.md` in this revision's `../../campaigns/{slug}/revisions/{rev}/03_campaign-design/output/` directory.
 
 ## Check
+The command writes `check.md` beside the outputs. Continue only on `pass`.
+
 A person confirms the service scope, margin assumptions and spend proposal. Record the decision reference, including the allowed monthly allocation. After review run `python pipelines/google-ads/_tools/ads.py check SLUG REV 3 --review "dated evidence and decision"`. A failure stops the handoff.
