@@ -1,0 +1,8 @@
+_local/
+*.local.*
+.venv/
+campaigns/*/audits/
+campaigns/*/changes/
+campaigns/*/deployment.md
+campaigns/*/post-launch/
+campaigns/*/revisions/*/07_browser/

@@ -1,0 +1,31 @@
+name: ""
+location: ""
+languages: [ar]
+currency: SAR
+timezone: Asia/Riyadh
+network: google-search
+geo: presence
+ai_max: false
+schedule: ""
+daily_budget: null
+monthly_limit: null
+allowable_cac: null
+qualified_rate: null
+close_rate: null
+bidding: maximize-clicks
+max_cpc: null
+primary_goal: ""
+secondary_goals: [tel_click, whatsapp_click]
+protected: []
+negatives: []
+call_asset: {enabled: false, hours: ""}
+message_asset: false
+sitelinks: []
+callouts: []
+groups:
+  - id: ""
+    url: ""
+    keywords: []
+    negatives: []
+    headlines: []
+    descriptions: []

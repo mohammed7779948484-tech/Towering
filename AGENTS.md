@@ -6,6 +6,7 @@ Reference knowledge about Towering Structure (تاورينج ستراكشر), a 
 
 | Folder | What it holds |
 |---|---|
+| `pipelines/` | repeatable work that reads the knowledge shelves |
 | `company/` | identity, brand, contact channels, how the company works, website claims |
 | `services/` | one record per offered service, grouped by service line; catalog in `services/_index.md` |
 | `registration/` | commercial-registration (CR) activities, verbatim codes and names, coverage map |
@@ -19,6 +20,7 @@ Reference knowledge about Towering Structure (تاورينج ستراكشر), a 
 | If you need to | Go to | Then stop at |
 |---|---|---|
 | understand the company in one read | [company/profile.md](company/profile.md) | it plus one linked file |
+| plan, stage or monitor Google Search ads | [Google Ads](pipelines/google-ads/CONTEXT.md) | the named stage's check |
 | find a service | [services/_index.md](services/_index.md) | the one service record |
 | add or update a service | [services/CONTEXT.md](services/CONTEXT.md) | `python _tools/services.py check` passes |
 | check what the CR allows | [registration/activities.md](registration/activities.md) | the code row |
