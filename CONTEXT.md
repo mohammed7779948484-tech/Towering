@@ -1,6 +1,6 @@
 # Towering Structure - how this workspace is organized
 
-Form: a Record library (one record per service, all stamped from one template) beside four small knowledge shelves. Nothing here "runs" yet; records are created, updated and looked up. This phase is company knowledge only.
+Form: a Record library (one record per service, all stamped from one template) beside four small knowledge shelves. Company records are created, updated and looked up. The first business consulting pipeline is separate from the knowledge shelves.
 
 | Shelf | Unit | Home of |
 |---|---|---|
@@ -30,6 +30,10 @@ Never load every service record to answer a one-service question; the index has 
 - `python _tools/services.py check`: every service record has the template's frontmatter keys and the same `##` headings in the same order; IDs unique; every CR code it cites exists in `registration/activities.md`; indexes are current.
 - `python -I _tools/links.py`: every relative link and Inputs path resolves.
 - A person approves any change to `registration/activities.md` against the original screenshots (kept outside Git; see `sources/register.md`).
+
+## Business consulting
+
+The [consulting pipeline](pipelines/01_business-consulting/CONTEXT.md) implements Stage 01 discovery only. It reads the existing knowledge shelves and keeps source data and outputs under the stage's privacy policy. Skills are under .claude/skills; agents on other hosts can follow the pipeline's explicit routing. Later stages are not implemented.
 
 ## Extending (later phases)
 

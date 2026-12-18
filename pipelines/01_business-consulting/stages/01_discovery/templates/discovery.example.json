@@ -1,0 +1,66 @@
+{
+  "run_id": "synthetic-demo",
+  "as_of": "2026-12-18",
+  "evidence": [
+    {
+      "id": "E-001",
+      "kind": "record",
+      "source": "Synthetic redacted receipt register",
+      "locator": "fixture:receipt",
+      "period": "2026-12",
+      "verification": "checked"
+    },
+    {
+      "id": "E-002",
+      "kind": "management-statement",
+      "source": "Synthetic interview",
+      "locator": "fixture:interview",
+      "period": "2026-12",
+      "verification": "reported"
+    }
+  ],
+  "findings": [
+    {
+      "id": "F-001",
+      "classification": "verified-fact",
+      "claim": "Synthetic receipt exists.",
+      "evidence_ids": [
+        "E-001"
+      ]
+    },
+    {
+      "id": "F-002",
+      "classification": "hypothesis",
+      "claim": "Timing may constrain delivery.",
+      "evidence_ids": [
+        "E-002"
+      ],
+      "test": "Inspect synthetic schedule."
+    },
+    {
+      "id": "F-003",
+      "classification": "unknown",
+      "claim": "Actual opening cash is not known.",
+      "evidence_ids": []
+    }
+  ],
+  "gaps": [
+    {
+      "id": "G-001",
+      "priority": "P0",
+      "blocking": true,
+      "status": "open",
+      "description": "Opening cash missing",
+      "owner": "proposed finance lead",
+      "due": "TBD"
+    }
+  ],
+  "gate": {
+    "status": "blocked",
+    "review": {
+      "type": "self",
+      "status": "not-run"
+    }
+  },
+  "version": "v1"
+}

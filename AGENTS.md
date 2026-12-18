@@ -12,6 +12,8 @@ Reference knowledge about Towering Structure (تاورينج ستراكشر), a 
 | `sources/` | source register, citation keys, website inventory, conflicts and gaps |
 | `_templates/` | `service.md`: the one template every service record is copied from |
 | `_meta/` | schema (fields, IDs, statuses, citations) and the change log |
+| `pipelines/01_business-consulting/` | staged business feasibility and discovery workflow |
+| `.claude/skills/` | pinned and custom consulting skills; load by phase |
 | `_tools/` | `services.py` (check + rebuild indexes), `links.py` (link check) |
 
 ## Route by task
@@ -25,6 +27,7 @@ Reference knowledge about Towering Structure (تاورينج ستراكشر), a 
 | see registered vs offered | [registration/_activity-coverage.md](registration/_activity-coverage.md) | the code row |
 | cite or verify a fact | [sources/register.md](sources/register.md) | the source key |
 | know what is uncertain | [sources/conflicts-and-gaps.md](sources/conflicts-and-gaps.md) | the item |
+| start or resume business feasibility | [pipelines/01_business-consulting/CONTEXT.md](pipelines/01_business-consulting/CONTEXT.md) | active stage contract; review and gate |
 | add a skill, workflow or pipeline | [CONTEXT.md](CONTEXT.md), "Extending" | the new folder's own `CONTEXT.md` |
 
 ## The rules
