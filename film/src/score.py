@@ -116,9 +116,9 @@ def make():
     seg(m6,K.s9-.02)
     # 7 the same introduction, note for note. then nothing left to accompany.
     def m7(b):
-        t=K.s10; e=K.aopen+.75; b.note('harp',58,t-.0,1,.22,-.5,.4); b.note('harp',63,t+.08,1,.22,-.5,.4); k=max(1,round((e-t-.16)/3/bt)); bb=(e-t-.16)/(3*k); cycle(b,t+.16,e,bb,A,0,comp=.85)
-        b.note('harp',75,e,2,.18,-.5,.5,.6); b.note('harp',63,e,2,.18,-.5,.5,.6)
-    seg(m7)
+        t=K.s10; e=K.aopen+.55; b.note('harp',58,t-.0,1,.22,-.5,.4); b.note('harp',63,t+.08,1,.22,-.5,.4); k=max(1,round((e-t-.16)/3/bt)); bb=(e-t-.16)/(3*k); cycle(b,t+.16,e,bb,A,0,comp=.85)
+        b.note('harp',63,e,.7,.16,-.5,.3,.5)
+    seg(m7,K.awater+.25)
     # 8 the door is shut properly: the tune is finally allowed to end
     def m8(b):
         t=K.s11; e=K.end-1.55; k=max(2,round((e-t)/3/.52)); bb=(e-t)/(3*k); E=[A[0],('Ab',[(72,1),(75,1),(72,1)]),('Fm',[(68,2),(72,1)]),('Bbs',[(70,1.5),(68,.5),(65,1)])]
@@ -136,8 +136,8 @@ def make():
         y+=b.y; w+=b.w
     wet=np.stack([fftconvolve(w[:,c],IR[:,c])[:len(w)] for c in(0,1)],1)
     # the reverb is not allowed to talk over the silences
-    for a in (halt+.10,K.clunk+.10,K.s8+.02,K.s9+.02):
-        i=int(a*SR); j=int({halt+.10:K.click,K.clunk+.10:K.up}.get(a,a+.3)*SR)-200; n=int(.10*SR); 
+    for a in (halt+.10,K.clunk+.10,K.s8+.02,K.s9+.02,K.awater+.25):
+        i=int(a*SR); j=int({halt+.10:K.click,K.clunk+.10:K.up,K.awater+.25:K.s11}.get(a,a+.3)*SR)-200; n=int(.10*SR); 
         if j>i+n: wet[i:i+n]*=np.linspace(1,.12,n)[:,None]; wet[i+n:j]*=.12
     y=y+.9*wet; y=y[:int(K.end*SR)]; y/=np.abs(y).max(); return y*.8
 if __name__=='__main__':

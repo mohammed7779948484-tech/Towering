@@ -8,7 +8,7 @@ def C(h,a=1.0):
     h=h.lstrip('#'); return skia.Color(int(h[0:2],16),int(h[2:4],16),int(h[4:6],16),int(round(255*a)))
 NAVY='#14385C'; ORANGE='#DB5224'; ODARK='#AE3A14'; WHITE='#FFFFFF'; SHADE='#D3DFEA'
 MINT='#93CDB4'; MINTD='#72B498'; MINTL='#B9E2CF'; PINK='#F4A79D'; PINKD='#E48A80'; PINKL='#FBC7BE'
-WATER='#4CB9E6'; WATERL='#BFEBFA'; WATERD='#2A93C6'; RED='#C5303A'; SKIN='#B87955'; SKIND='#9A5F3F'; SKIN2='#D19A72'; SKIN2D='#B27C56'
+WATER='#4CB9E6'; WATERL='#BFEBFA'; WATERD='#2A93C6'; RED='#C5303A'; SKIN='#C98F66'; SKIND='#A66F4A'; SKIN2='#DBA67E'; SKIN2D='#BA8259'
 INKB='#0C2238'; YEL='#F3B63C'; NIGHT='#0E2A47'
 def clamp(x,a=0.,b=1.): return max(a,min(b,x))
 def lerp(a,b,t): return a+(b-a)*t

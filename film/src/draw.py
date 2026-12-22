@@ -6,13 +6,14 @@ try:
 except ImportError: s11=None
 def tm(x): return x if isinstance(x,(int,float)) else getattr(K,x)
 def paint(c,t):
+    NOW[0]=t
     for n,a,b,f in scenes.SC:
         if tm(a)<=t<tm(b)-1e-6: c.save(); f(c,t); c.restore(); (n=='s10' and s11 and closing(c,t)); return
     if s11: s11(c,t)
 _s=None; _acc=None
 def fast():
     """Moments that travel far in one frame get a real 180-degree shutter."""
-    return ((.07,.32),(K.up,K.up+.62),(K.open,K.open+.5),(K.s11-.42,K.s11),(K.sent,K.sent+.2),(K.aopen+.1,K.aopen+.6))
+    return ((getattr(K,'rip',.07),getattr(K,'rip',.07)+.25),(K.up,K.up+.62),(K.open,K.open+.5),(K.s11-.42,K.s11),(K.sent,K.sent+.2),(K.aopen+.1,K.aopen+.6))+tuple((K.burst+f*(K.s8-K.burst),K.burst+f*(K.s8-K.burst)+d) for f,d in((.18,.12),(.38,.12),(.76,.18)))
 def light(c):
     """One lamp for the whole house: warm-white from the upper left, ink gathering in the corners."""
     c.drawRect(skia.Rect.MakeWH(W,H),skia.Paint(Dither=True,BlendMode=skia.BlendMode.kSoftLight,Shader=skia.GradientShader.MakeRadial(skia.Point(330,520),1050,[C('#FFFFFF',.36),C('#FFFFFF',.08),C('#FFFFFF',0)],[0,.55,1])))

@@ -6,6 +6,12 @@ audio/gemini_log.jsonl
 out/segments/
 out/proof_*/
 out/*.mp4
-!out/معاينة_بدون_صوت_المضيف.mp4
+!out/معاينة_خفيفة.mp4
 # original brand images stay outside Git (AGENTS.md, rule 3)
 assets/logo.png
+out/*.png.tmp
+audio/voice/*.wav
+audio/voice/casting/
+audio/sfx_el/*.mp3
+!audio/voice/voice_track.wav
+out/ملفات_الصوت/

@@ -27,7 +27,7 @@ pip install skia-python uharfbuzz numpy scipy soundfile pyloudnorm pillow
 | `src/scenes.py`, `src/ending.py` | المشاهد والخاتمة |
 | `src/actors.py`, `src/props.py`, `src/sets.py` | الشخصيات والأغراض والغرف |
 | `src/kit.py` | الكاميرا والخط العربي (HarfBuzz) والطباعة |
-| `src/voice.py` | يحوّل التسجيل إلى توقيت الفيلم |
+| `src/voice.py` | يحوّل التسجيل إلى توقيت الفيلم (`audio/voice/takes.json` يحدد القراءة المختارة لكل جملة) |
 | `src/score.py`, `src/foley.py`, `src/mix.py` | الموسيقى والمؤثرات والمكساج |
 | `src/render.py` | الإخراج على أجزاء قابلة للاستئناف |
 
@@ -36,6 +36,8 @@ pip install skia-python uharfbuzz numpy scipy soundfile pyloudnorm pillow
 ```bash
 git clone --depth 1 https://github.com/sgossner/VSCO-2-CE audio/instruments
 ```
+
+**أسرع تغيير للسعر** يحتاج مجلد `out/segments` من آخر إخراج. إذا كان غير موجود، نفس الأمر يخرج الفيلم كاملًا تلقائيًا.
 
 **الشعار** غير محفوظ في Git حسب قواعد المستودع. نزّله قبل الإخراج:
 

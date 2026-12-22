@@ -18,3 +18,7 @@ _p=os.path.join(ROOT,'audio','voice_timing.json')
 if os.path.exists(_p): T.update(json.load(open(_p)))
 class K: pass
 for k,v in T.items(): setattr(K,k,v)
+
+def WD(n,default):
+    """Absolute onset of every spoken word of a line."""
+    return getattr(K,'w_'+n,default)

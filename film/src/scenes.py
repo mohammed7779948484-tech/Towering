@@ -1,5 +1,5 @@
 from props import *
-from cues import K
+from cues import K,WD
 from config import *
 SKY='#BFDDEE'; SKYD='#8FBCD8'; SKYL='#DDEEF6'; CARPET='#2B4F78'
 def spk(c,line,x,y,words,t,col=NAVY,dcol=ORANGE,align='r',fn=None,dfn=None,lag=.05):
@@ -17,24 +17,23 @@ def settle(t,a,d,over=.06):
     """Fast, decisive move with one small overshoot (used for objects with weight only)."""
     p=ph(t,a,a+d)
     return eo(p,4)+over*math.sin(math.pi*clamp((t-a-d*.45)/(d*1.1)))*(t<a+d*1.55) if t>a else 0
-def host(c,t,x,y,s,R=None,Lh=None,turn=0,mouth=0,breath=0,prop=None,feet=False,over=(),grip_only=False):
+def host(c,t,x,y,s,R=None,Lh=None,turn=0,mouth=0,L1=168,L2=156,face={},breath=0,prop=None,feet=False,over=(),grip_only=False):
     """R = viewer's-right arm (wrist x,y, kind, angle, elbow side); Lh = viewer's-left arm."""
     with at(c,x,y,0,s):
         if feet: feet_front(c)
         b=breath+.18*math.sin(t*1.9); torso_front(c,breath=b); T0=TORSO[0]
         args=[]
-        if R: args.append(((142,72-b*8),R,1))
-        if Lh: args.append(((-142,72-b*8),Lh,-1))
-        def draw(a):
-            sh,(wx,wy,k,an,sd),fl=a; TORSO[0]=T0; arm(c,sh,(wx,wy),k,an,side=sd,l1=172,l2=158,flip=fl if k!='grip' else fl,hs=1.12)
+        if R: args.append(((122,64-b*7),R,1))
+        if Lh: args.append(((-122,64-b*7),Lh,-1))
+        def draw(a,fore=False):
+            sh,(wx,wy,k,an,sd),fl=a; TORSO[0]=T0; arm(c,sh,(wx,wy),k,an,side=sd,l1=L1,l2=L2,flip=fl*(-1 if k=='up' else 1),hs=1.12,fore=fore)
         for a in args: draw(a)
-        with at(c,0,-b*7,turn*2.2): head_front(c,turn=turn,mouth=mouth,sway=turn*8)
+        with at(c,0,-b*7,turn*2.2): head_front(c,turn=turn,mouth=mouth,sway=turn*8,**face)
         if prop: prop(c)
         for a in args:
             sh,(wx,wy,k,an,sd),fl=a
             if fl in over:
-                el=ik(sh,(wx,wy),172,158,sd); c.save(); q=skia.Path(); m=skia.Path(); (m.moveTo(lerp(el[0],wx,.72),lerp(el[1],wy,.72)) if grip_only else (m.moveTo(lerp(sh[0],el[0],.72),lerp(sh[1],el[1],.72)), m.quadTo(*el,wx,wy))); m.lineTo(wx+math.cos(math.radians(an))*170,wy+math.sin(math.radians(an))*170)
-                q=_outline(m,132 if grip_only else 190,skia.Paint.kRound_Cap); c.clipPath(q,True); TORSO[0]=None; draw(a); c.restore()
+                draw(a,True)
 from actors import _outline
 # =============================================================== 1. HOOK
 def majlis_wall(c,cam,z=900,light=True,door=True,dz=0):
@@ -43,7 +42,7 @@ def majlis_wall(c,cam,z=900,light=True,door=True,dz=0):
         cornice(c,1640); c.drawRect(skia.Rect.MakeXYWH(0,1250,1640,570),fill(MINTD)); c.drawRect(skia.Rect.MakeXYWH(0,1240,1640,14),fill('#EAF5EF'))
         if light: c.drawPath(Pc('M 40 420 L 470 330 L 600 1700 L 160 1700 Z'),fill(MINTL,.75))
 def s1(c,t):
-    rip=.07; out=eo(ph(t,rip,rip+.46),4); zz=lerp(1.75,1,out)
+    rip=getattr(K,'rip',.07); out=eo(ph(t,rip,rip+.46),4); zz=lerp(1.75,1,out)
     c.translate(540,960); c.scale(zz,zz); c.rotate(-4*(1-out)); c.translate(-lerp(716,470,out),-lerp(1120,960,out)); c.translate(0,0)
     cam=Cam(x=560,y=980,f=1500); majlis_wall(c,cam,z=300)
     with plane(c,cam,(-260,-120,300)):
@@ -55,18 +54,18 @@ def s1(c,t):
     arc=math.sin(pull*math.pi)
     hx=lerp(262,26,pull)-sh*62+one*56+st; hy=lerp(156,236,pull)-sh*22+one*26-40*arc; hs=lerp(.86,1.5,pull)+.25*arc; hr=lerp(0,10,pull)-sh*22+one*11; fx=lerp(-1,1,io(ph(t,rip+.02,rip+.2)))
     fx=fx if abs(fx)>.12 else .12
-    wx=lerp(hx+46,hx+76,pull); wy=lerp(hy+40,hy+62,pull)
+    wx=lerp(hx+66,hx+76,pull); wy=lerp(hy-34,hy+62,pull)
     def prop(c):
         with at(c,hx,hy,hr,hs*fx,hs): handle(c,lerp(30,66,pull))
-    L_=(lerp(-196,-222,one),lerp(330,-16,one),'up' if one>.02 else 'flat',lerp(98,-90,one),1)
-    host(c,t,400,905,1.36,R=(wx,wy,'grip',lerp(150,198,pull)+hr*.3,-1),Lh=L_,turn=lerp(.9,-.1,pull)-sh*.45+one*.45,prop=prop,over=(1,),grip_only=True)
+    L_=(lerp(-160,-222,one),lerp(366,20,one),'up' if one>.45 else 'rest',lerp(95,-90,one),1 if one<.12 else -1)
+    host(c,t,400,905,1.36,R=(wx,wy,'grip',lerp(92,198,pull)+hr*.3,-1),Lh=L_,turn=lerp(.9,-.1,pull)-sh*.45+one*.45,prop=prop,over=(1,),grip_only=True)
     ft=t-rip
     if ft<0:
         with at(c,706,1190,-20): ol(c,Pc('M -9 -20 L 9 -20 L 6 26 L 0 34 L -6 26 Z'),STEEL,5); ol(c,rr(-18,-30,36,14,5),STEEL,5)
     elif ft<.7:
         with at(c,706+230*ft,1190-560*ft+2600*ft*ft,-20+ft*820,1.15): ol(c,Pc('M -9 -20 L 9 -20 L 6 26 L 0 34 L -6 26 Z'),STEEL,5); ol(c,rr(-18,-30,36,14,5),STEEL,5)
     c.translate(-70,0); w=K.hook_a
-    spk(c,L('يد الباب',228),935,342,[w+.25,w+.45],t)
+    spk(c,L('يد الباب',228),935,342,WD('hook1',[0,w+.25,w+.45])[1:],t)
     if t>K.hook_one: spk(c,L('العدد: ١ فقط',104),935,474,[K.hook_one,K.hook_one+.12,K.hook_one+.12,K.hook_one+.34],t)
 def door_scaled(c,sx,sy,**k):
     c.save(); c.scale(sx,sy); door_leaf(c,**k); c.restore()
@@ -120,10 +119,10 @@ def house(c,t,k=0.0,cam=None,path=0.0,flood=0.0,seat=True):
         if k>.02: stream(c,268,830-290*min(1,k*2)*(.75+.25*noise(t*9,3)),832,42*min(1,k*2),t)          # geyser
         with at(c,868,792,0,.40): woman(c)
         bowl=(872+0,640)
-        if k>.05: stream(c,872,600,664,14*min(1,k*2),t)
-        with at(c,868,792,0,.40): TORSO[0]=None; arm(c,(70,60),(8,-290) if k>.05 else (-190,80),'grip',-90 if k>.05 else 170,side=1 if k>.05 else 1,l1=180,l2=180,col='#6B2D5C',skin=SKIN2,dark=SKIN2D)
+        if k>.05: stream(c,924,596,664,14*min(1,k*2),t)
+        with at(c,868,792,0,.40): TORSO[0]=None; arm(c,(84,66),(140,-282) if k>.05 else (-190,80),'grip',-90 if k>.05 else 170,side=1 if k>.05 else 1,l1=180,l2=180,w=(76,70),sh_col='#532047',col='#6B2D5C',skin=SKIN2,dark=SKIN2D)
         if k>.05:
-            with at(c,872,672): ol(c,Pc('M -40 -14 L 40 -14 C 36 22 -36 22 -40 -14 Z'),WHITE,5)
+            with at(c,924,672): ol(c,Pc('M -40 -14 L 40 -14 C 36 22 -36 22 -40 -14 Z'),WHITE,5)
     # door between majlis and hall is the middle wall: seen edge-on it slams with the pressure
     with plane(c,cam,(0,0,90)):
         # grandfather and the kid
@@ -146,7 +145,7 @@ def house(c,t,k=0.0,cam=None,path=0.0,flood=0.0,seat=True):
         pipes(c,t,k)
     if flood>0:
         with plane(c,cam,(0,0,10)):
-            y=1475-flood*150; p=skia.Path(); p.moveTo(74,1475); p.lineTo(74,y)
+            y=1475-flood*92; p=skia.Path(); p.moveTo(74,1475); p.lineTo(74,y)
             for i in range(25): p.lineTo(74+i*482/24,y+8*math.sin(i*.9+t*9)+6*noise(i*.5+t*4,5))
             p.lineTo(556,1475); p.close(); c.drawPath(p,fill(WATER,.86)); c.drawPath(p,stroke(NAVY,5))
     c.restore()
@@ -189,8 +188,8 @@ def s2(c,t):
     # the errand, as planned: ten seconds, one arrow
     c.translate(0,44); a=Pc('M 690 1330 C 690 1230 640 1270 560 1290 C 420 1330 330 1300 236 1262'); arrow(c,a,20,head=40,prog=io(p)) if p>.03 else None
     with at(c,700,1296,0,.33): torso_front(c,h=520); head_front(c,'white',skin=SKIN2,dark=SKIN2D)
-    c.translate(0,-44); w=K.wash; spk(c,L('لغسل اليد قبل العشا',122),945,248,[w,w+.28,w+.58,w+.82],t)
-    if t>w+1.0: spk(c,L('المدة: ١٠ ثواني',78),945,356,[w+1.0,w+1.12,w+1.2],t)
+    c.translate(0,-44); w=K.wash; w1=WD('wash',[w]*4)[-1]+.14; spk(c,L('لغسل اليد قبل العشا',122),945,248,WD('wash',[w,w+.28,w+.58,w+.82]),t)
+    if t>w1: spk(c,L('المدة: ١٠ ثواني',78),945,356,[w1,w1+.12,w1+.2],t)
 # =============================================================== 3 / 10. DOOR + HALL (one continuous 3D set)
 DX0,DX1,DY0,FY,DZ=190,650,520,1600,250
 def hall_set(c,cam,t,after=False,ang=0.0,sag=1.0,lift=0.0,behind=None,inside=None,wall_text=None,tap=0.0,arrow_fn=None,handle_on=False,hrot=0,far=None):
@@ -249,7 +248,7 @@ def sandals(c,cam,after=False):
             with at(c,x,y,r): sandal(c,bool(f),cl,.92)
 def basin_lip(c):
     ol(c,rr(-306,-14,612,44,20),WHITE,7); c.drawRRect(rrect(-290,12,580,14,7),fill(PINKD,.6))
-def guest_back(c,cam,x,z,lean=0,walk=None,reach=None,kind='grip',ang=-60,hold=False,s=1.0,fade=0):
+def guest_back(c,cam,x,z,lean=0,walk=None,reach=None,kind='grip',ang=-60,hold=False,s=1.0,fade=0,rs=1,rl=(170,160)):
     with plane(c,cam,(x,FY-800*s,z)):
         c.scale(s,s); c.translate(0,800); c.rotate(lean); c.translate(0,-800)
         feet_front(c,phase=walk); sw=0 if walk is None else 10*math.sin(walk*2*math.pi); torso_back(c,sway=sw); T0=TORSO[0]
@@ -257,9 +256,9 @@ def guest_back(c,cam,x,z,lean=0,walk=None,reach=None,kind='grip',ang=-60,hold=Fa
             def h():
                 if hold:
                     with at(c,reach[0]-34,reach[1]-4,hold,-.86,.86): handle(c,0)
-            arm(c,(-140,76),reach,kind,ang,side=1,l1=170,l2=160,hold=h,skin=SKIN2,dark=SKIN2D)
-        else: arm(c,(-146,76),(-188,372),'grip',95,side=1,skin=SKIN2,dark=SKIN2D)
-        TORSO[0]=T0; arm(c,(146,76),(188,372),'grip',85,side=-1,flip=-1,skin=SKIN2,dark=SKIN2D)
+            arm(c,(-122,66),reach,kind,ang,side=rs,l1=rl[0],l2=rl[1],hold=h,skin=SKIN2,dark=SKIN2D)
+        else: arm(c,(-122,66),(-158,372),'rest',95,side=1,skin=SKIN2,dark=SKIN2D)
+        TORSO[0]=T0; arm(c,(122,66),(158,372),'rest',85,side=-1,flip=-1,skin=SKIN2,dark=SKIN2D)
         head_back(c)
 def s3(c,t):
     jolt=0 if t<K.shoulder else 1
@@ -280,14 +279,14 @@ def s3(c,t):
         # the word door hangs from its hinge
         hang=lambda i,w:(0,up if i==0 else 0,0)
         q=L('الباب يُفتح بالكتف'.replace('ُ',''),134)
-        if t<K.close-.12: spk(c,q,955,335,[K.door,K.door+.38,K.shoulder],t,fn=lambda i,w:(0,(up*1.6 if i==1 else 0),(-7*(1-lift)*(1-op) if i==0 else 0)))
+        if t<K.close-.12: spk(c,q,955,335,WD('door',[K.door,K.door+.38,K.shoulder]),t,fn=lambda i,w:(0,(up*1.6 if i==1 else 0),(-7*(1-lift)*(1-op) if i==0 else 0)))
         else:
             g=(1-ph(t,K.click-.05,K.click))*1.0
             spk(c,L('ويغلق بالنيّة'.replace('ّ',''),158),955,335,[K.close,K.faith],t,fn=lambda i,w:(0,0,-5.5*g) if i==0 else (0,0,0))
     look=io(ph(t,K.faith+.35,K.faith+.6))-io(ph(t,K.click+.22,K.click+.42))
     def fg(c,cam):
         with plane(c,cam,(945,FY-800,20)): 
-            pt=settle(t,K.shoulder-.32,.34,.04)*(1-io(ph(t,K.open,K.open+.35))); host(c,t,0,0,1.0,over=(-1,) if pt>.05 else (),Lh=(lerp(-190,52,pt),lerp(370,132,pt)+16*math.sin(math.pi*ph(t,K.shoulder,K.shoulder+.2)),'flat',lerp(100,-34,pt),1),R=(188,372,'grip',84,-1),turn=-.95*look-.25,feet=True)
+            pt=settle(t,K.shoulder-.32,.34,.04)*(1-io(ph(t,K.open,K.open+.35))); host(c,t,0,0,1.0,over=(-1,) if pt>.05 else (),Lh=(lerp(-158,44,pt),lerp(372,140,pt)+16*math.sin(math.pi*ph(t,K.shoulder,K.shoulder+.2)),'flat' if pt>.3 else 'rest',lerp(96,-34,pt),1),R=(156,372,'rest',85,-1),turn=-.95*look-.25,feet=True)
     inh=(gz<DZ)
     hall_set(c,cam,t,ang=ang,lift=lift if op<.01 else (1-ph(t,K.click-.02,K.click+.02)*1.0 if t<K.click else 0),behind=None if inh else guest,wall_text=txt,inside=lambda c,cam:((guest(c,cam) if inh else None)))
     fg(c,cam); c.restore()
@@ -297,13 +296,13 @@ def dot_falls():
     ln=L('المكيف ينقط',158); order=[(1,3),(1,4),(1,0),(1,1),(1,2),(0,0),(0,1),(0,2)]; ox=478+ln.width/2; f={}; n_=0
     for i,j in order:
         if j<len(ln.words[i].dots):
-            b=ln.words[i].dots[j].computeTightBounds(); f[(i,j)]=(K.drip+.55+n_*.135,ox+b.centerX(),700+b.centerY(),b.width()/2); n_+=1
+            b=ln.words[i].dots[j].computeTightBounds(); f[(i,j)]=(K.drip+.42+n_*.115,ox+b.centerX(),700+b.centerY(),b.width()/2); n_+=1
     return f,3000
 def s4(c,t):
-    cam=Cam(f=1500,y=960); box(c,cam,-100,1180,60,1560,300,SKY,SKYD,'#A9CFE4','#7FA9C4',SKYL)
+    cam=Cam(f=1500,y=960); box(c,cam,-100,1180,60,1560,300,SKY,SKYD,'#A9CFE4','#7FA9C4',SKYL,near=-1000)
     with plane(c,cam,(-100,60,300)): c.drawRect(skia.Rect.MakeXYWH(0,1010,1280,490),fill(SKYD)); c.drawRect(skia.Rect.MakeXYWH(0,1000,1280,14),fill(WHITE)); c.drawPath(Pc('M 330 250 L 1010 250 L 1090 430 L 1090 470 L 330 470 Z'),halftone(NAVY,.4,12,.34))
     for i in range(9):
-        with plane(c,cam,(-100+i*160,1560,-500),(1,0,0),(0,0,1)): c.drawRect(skia.Rect.MakeXYWH(0,0,5,800),fill(NAVY,.16))
+        with plane(c,cam,(-100+i*160,1560,-1000),(1,0,0),(0,0,1)): c.drawRect(skia.Rect.MakeXYWH(0,0,5,1300),fill(NAVY,.16))
     with plane(c,cam,(180,170,180)): c.scale(1.25,1.25); ac(c,560)
     rim=1235; by=700; ln=L('المكيف ينقط',158)
     # dots of the sentence let go, one after another, and land in the pot
@@ -326,14 +325,13 @@ def s4(c,t):
             if 0<=u and y<rim: drop(c,600,y,17,vy=G*u) if y>395 else None
         for h,x in hits:
             if 0<=t-h<.45: splash(c,lerp(478,x,.36),rim-4,t-h,.62,5,col=ORANGE if False else WATER,seed=int(x))
-        if t>K.pot-.05: spk(c,L('القدر مو للعشا',136),478,945,[K.pot,K.notdinner,K.notdinner+.2],t,align='c')
+        if t>K.pot-.05: spk(c,L('القدر مو للعشا',136),478,945,WD('pot',[K.pot,K.notdinner,K.notdinner+.2]),t,align='c')
     # guest: considers it. Reconsiders.
     g=eo(ph(t,K.drip+.25,K.drip+.7),3)-io(ph(t,K.notdinner+.35,K.notdinner+.8)); dip=io(ph(t,K.drip+.8,K.drip+1.2))-io(ph(t,K.notdinner+.05,K.notdinner+.35))
     if g>0:
         with plane(c,cam,(1350-g*300,760+dip*70,-60)):
-            c.rotate(-13*dip); torso_side(c); 
-            with at(c,-6,0): head_side(c,tilt=-9*dip)
-            arm(c,(10,96),(-120,330),'grip',150,side=-1,skin=SKIN2,dark=SKIN2D,hold=lambda:handle_at(c,-150,340,20,.85))
+            c.rotate(-13*dip); torso_side(c); arm(c,(6,84),(-128,300),'grip',165,side=-1,l1=150,l2=146,skin=SKIN2,dark=SKIN2D,hold=lambda:handle_at(c,-160,296,14,.85))
+            with at(c,-4,0): head_side(c,tilt=-9*dip,gaze=.3)
 def handle_at(c,x,y,r,s): 
     with at(c,x,y,r,s): handle(c,46)
 # =============================================================== 5-6. TAP, THEN STRAIGHT UP THE WALL TO THE HEATER
@@ -360,7 +358,7 @@ def s5(c,t):
                 if tt>0:
                     for sd in(-1,1): c.drawRRect(rrect(560+sd*76-48,yy-48,96,96,5),fill('#BF6F66')); c.drawPath(Pc(f'M {560+sd*76-30} {yy-20} l 26 14 M {560+sd*76} {yy+10} l 22 18'),stroke('#A65A52',6))
                 if 0<tt<.9:
-                    for sd in(-1,1):
+                    for sd in((-1,) if j in(2,3) else (-1,1)):
                         with at(c,560+sd*(86+260*tt),yy-260*tt+1500*tt*tt,sd*240*tt): c.drawRRect(rrect(-48,-48,96,96,6),stroke(NAVY,13)); c.drawRRect(rrect(-48,-48,96,96,6),fill('#FBD3CC'))
         if up<1:
             tw=2.2*math.sin(t*40)*math.exp(-5*(t-K.clunk)) if t>K.clunk else 0
@@ -398,9 +396,9 @@ def s5(c,t):
             TORSO[0]=None; arm(c,(1240,1640),(hx+92,hy+66),'grip',204+(rot-90)*.10,side=1,l1=520,l2=430,w=(140,128),hs=1.55,skin=SKIN2,dark=SKIN2D,flip=-1)
     with plane(c,cam,(0,0,40)):
         if t<K.up+.6:
-            if t<K.said-.03: spk(c,L('المغسلة بنفس اليد',126),935,330,[K.same,K.same+.55,K.same+.8],t); 
-            if K.quarter<t<K.said-.03: spk(c,L('ربع لفة فقط',96),935,452,[K.quarter,K.quarter+.2,K.quarter+.5],t,fn=lambda i,w:(0,0,-14*q2) if i==1 else (0,0,0))
-            if t>=K.said-.03: spk(c,L('قلنا ربع.',250),935,400,[K.said,K.said+.24],t)
+            if t<K.said-.03: spk(c,L('المغسلة بنفس اليد',126),935,330,WD('same',[K.same,K.same+.55,K.same+.8]),t); 
+            if K.quarter<t<K.said-.03: spk(c,L('ربع لفة فقط',96),935,452,WD('quarter',[K.quarter,K.quarter+.2,K.quarter+.5]),t,fn=lambda i,w:(0,0,-14*q2) if i==1 else (0,0,0))
+            if t>=K.said-.03: spk(c,L('قلنا ربع.',250),935,400,WD('said',[K.said,K.said+.24]),t)
     if up>0: heater_room(c,cam,t,rum)
 def mirror_guest(c,t):
     with at(c,420,850,0,1.12): torso_front(c,pen=False); head_front(c,'white',skin=SKIN2,dark=SKIN2D,turn=.45)
@@ -412,28 +410,34 @@ def heater_room(c,cam,t,rum):
         with at(c,330+9*j(1),1010+10*j(2),2.6*j(3),1.12): heater(c,needle=.35+.65*rum+.05*j(4))
         w0=[K.heater,K.heater+.5,K.heater+.72,K.heater+.98]
         q=L('صوت السخان',148); 
-        spk(c,L('إذا سمعت',104),935,300,[K.heater,K.heater+.2],t)
-        spk(c,q,935,440,[K.heater+.5,K.heater+.85],t,fn=lambda i,w:(8*j(20+i),9*j(30+i),2.4*j(40+i)),dfn=lambda i,k,x,y:(7*j(50+k+i*9),9*j(60+k+i*9),1))
-        if t>K.natural-.02: spk(c,L('تصرّف طبيعي'.replace('ّ',''),132),935,600,[K.natural,K.natural+.42],t)
+        spk(c,L('إذا سمعت',104),935,300,WD('heater',[K.heater,K.heater+.2,0,0])[:2],t)
+        spk(c,q,935,440,WD('heater',[0,0,K.heater+.5,K.heater+.85])[2:],t,fn=lambda i,w:(8*j(20+i),9*j(30+i),2.4*j(40+i)),dfn=lambda i,k,x,y:(7*j(50+k+i*9),9*j(60+k+i*9),1))
+        if t>K.natural-.02: spk(c,L('تصرّف طبيعي'.replace('ّ',''),132),935,600,WD('natural',[K.natural,K.natural+.42]),t)
     sip=io(ph(t,K.natural+.35,K.natural+.75))-io(ph(t,K.natural+1.0,K.natural+1.2))
     with plane(c,cam,(800,HY+1010,-10)):
         def pr(c):
             with at(c,-70+34*sip,250-150*sip,0,2.0): finjan(c)
-        host(c,t*.5,0,0,1.10,feet=True,Lh=(-128+34*sip,262-150*sip,'grip',-8-20*sip,1),R=(188,372,'grip',84,-1),turn=-.1,prop=pr,over=(-1,))
+        host(c,t*.5,0,0,1.10,feet=True,Lh=(-128+34*sip,262-150*sip,'grip',-8-20*sip,1),R=(156,372,'rest',85,-1),turn=-.1,prop=pr,over=(-1,))
+def s7_cam(u):
+    """Wide. Then the camera forgets its manners: the mother, the grandfather, and back out."""
+    n=K.s8-K.burst; a,b,d=.18*n,.38*n,.76*n
+    if u<a: return (540,440,1.0+.05*u)
+    if u<b: q=eo(ph(u,a,a+.10),3); return (lerp(540,806,q),lerp(440,775,q),lerp(1.0,2.35,q)+.10*(u-a))
+    if u<d: q=eo(ph(u,b,b+.10),3); return (lerp(800,812,q),lerp(775,1330,q),lerp(2.42,2.15,q)+.10*(u-b))
+    q=eo(ph(u,d,d+.16),3); return (lerp(812,540,q),lerp(1330,1000,q),lerp(2.2,1.04,q)+.05*(u-d))
 def s7(c,t):
-    u=t-K.burst; k=clamp(u*2.2); fl=clamp((u-.5)/2.6)
-    r=2.6*noise(t*2.1,1)*k+1.1*noise(t*9,2)*k; z=1+.10*io(ph(u,.6,2.9))+.02*noise(t*7,5)*k
-    c.save(); c.translate(540,440); c.rotate(r); c.scale(z,z); c.translate(-540+16*noise(t*11,3)*k,-440+20*noise(t*12,4)*k)
+    u=t-K.burst; k=clamp(u*3.2+.1); fl=clamp((u-.3)/1.9); x,y,z=s7_cam(u); wide=clamp(1-(z-1.1)*1.2)
+    r=(2.6*noise(t*2.1,1)+1.5*noise(t*8,2))*k; cy=lerp(900,440,wide) if u<.3*(K.s8-K.burst) else 960
+    c.save(); c.translate(540+(14*noise(t*11,3))*k,cy+16*noise(t*12,4)*k); c.rotate(r); c.scale(z,z); c.translate(-x,-y)
     house(c,t,k,flood=fl)
     c.save(); c.translate(0,44); cm=Cam(f=1500); pl=plane(c,cm,(0,0,128)); pl.__enter__()
-    with at(c,250,1296,0,.33): torso_side(c,h=520); head_side(c); arm(c,(0,90),(-150,130),'grip',170,side=-1,skin=SKIN2,dark=SKIN2D)
+    with at(c,250,1296,0,.33): torso_side(c,h=520); arm(c,(0,84),(-150,110),'grip',175,side=-1,l1=120,l2=110,skin=SKIN2,dark=SKIN2D); head_side(c)
     with at(c,170,1245-54,190+6*noise(t*20,3),.30,-.30): handle(c)
-    stream(c,170-61,1182,1240,18+10*abs(noise(t*12,2)),t)
-    # the title keeps falling apart; one phrase does not
-    pl.__exit__(); c.restore(); ln=L('صوت السخان',122)
-    ln.draw(c,945,232,fill(NAVY),'r',fill(ORANGE),lambda i,w:(24*noise(t*6,i+20)*k,18*noise(t*7,i+30)*k+ (u-.8)**2*60*(u>.8)*(i==0),9*noise(t*5,i+40)*k+(u-.8)*14*(u>.8)*(i==0)),lambda i,j,x,y:(30*noise(t*8,j+i*7)*k,900*max(0,u-.35-.1*j-.3*i)**2,1))
-    c.restore()
-    L('تصرف طبيعي',122).draw(c,945,372,fill(NAVY),dot=fill(ORANGE))
+    stream(c,170-61,1182,1240,18+10*abs(noise(t*12,2)),t); pl.__exit__(); c.restore(); c.restore()
+    # the sentence about the heater comes off the wall; the instruction does not move at all
+    ln=L('صوت السخان',122)
+    if u<.50*(K.s8-K.burst): ln.draw(c,945,232,fill(NAVY),'r',fill(ORANGE),lambda i,w:(24*noise(t*6,i+20)*k,18*noise(t*7,i+30)*k+max(0,u-.22-.1*i)**2*4200,9*noise(t*5,i+40)*k+max(0,u-.22)*50*(1 if i else -1)),lambda i,j,x,y:(30*noise(t*8,j+i*7)*k,900*max(0,u-.15-.05*j)**2,1))
+    q=rrect(262,262,716,166,26); c.drawRRect(q,stroke(NAVY,16)); c.drawRRect(q,fill(WHITE)); L('تصرف طبيعي',122).draw(c,945,372,fill(NAVY),dot=fill(ORANGE))
 # =============================================================== 8. DEADLOCK
 def s8(c,t):
     cam=Cam(f=1500,y=960); box(c,cam,-100,1180,60,1560,340,SKY,SKYD,'#A9CFE4','#7FA9C4',SKYL)
@@ -443,13 +447,14 @@ def s8(c,t):
     with plane(c,cam,(225,1010,140)): spout(c); basin(c)
     f=.42+.1*noise(t*5,2)
     with plane(c,cam,(225,1010,138)): stream(c,-170,-170,20,52*f,t); basin_lip(c)
-    lk=io(ph(t,K.need+.25,K.need+.55)); lk2=io(ph(t,K.need+1.05,K.need+1.3)); look=lk-lk2
+    lk=io(ph(t,K.need+.22,K.need+.72)); lk2=io(ph(t,K.need+1.12,K.need+1.42)); look=lk-lk2
     with plane(c,cam,(540,860,0)):
-        feet_side(c,h=560); torso_side(c,h=580)
-        c.save(); c.scale(-1 if look>.5 else 1,1); c.scale(max(.25,abs(1-2*look)),1); head_side(c); c.restore()
+        feet_side(c,h=560); torso_side(c,h=580); T0=TORSO[0]
         def hh():
             with at(c,-283,4,196+3*noise(t*8,1),1.0,-1.0): handle(c)
-        arm(c,(0,100),(-94,66),'grip',192,side=1,l1=96,l2=88,hold=hh,skin=SKIN2,dark=SKIN2D)
+        arm(c,(-2,88),(-118,58),'grip',188,side=1,l1=112,l2=104,hold=hh,skin=SKIN2,dark=SKIN2D)
+        if .26<look<.74: head_front(c,'white',skin=SKIN2,dark=SKIN2D,turn=lerp(-1.5,1.5,(look-.26)/.48),blink=.6*math.sin(math.pi*(look-.26)/.48))
+        else: c.save(); c.scale(-1 if look>.5 else 1,1); head_side(c,gaze=.4 if look>.9 else 0); c.restore()
     # standing water; the pot is now travelling
     with plane(c,cam,(0,0,-40)):
         y=1452; bx=lerp(1180,700,ph(t,K.s8,K.s9+.6))
@@ -459,8 +464,8 @@ def s8(c,t):
         p.lineTo(1250,2100); p.close(); c.drawPath(p,fill(WATER,.93)); c.drawPath(p,stroke(NAVY,8))
         for i in range(7): xx=hsh(i)*1100-30+20*math.sin(t+i); yy=1500+hsh(i+9)*330; c.drawRRect(rrect(xx,yy,90+90*hsh(i+4),10,5),fill(WATERL,.9))
     with plane(c,cam,(0,0,340)):
-        spk(c,L('للرجوع للمجلس',122),985,300,[K.back,K.back+.35],t)
-        if t>K.need: spk(c,L('تحتاج يد الباب',150),985,452,[K.need,K.need+.32,K.need+.5],t)
+        spk(c,L('للرجوع للمجلس',122),985,300,WD('back',[K.back,K.back+.35]),t)
+        if t>K.need: spk(c,L('تحتاج يد الباب',150),985,452,WD('need',[K.need,K.need+.32,K.need+.5]),t)
     # the arrow has read the instructions. It cannot leave either.
     u=t-K.need-.5
     if u>0: arrow(c,Pc('M 400 1000 C 470 890 640 880 735 985'),26,head=54,prog=io(ph(u,0,.38)))
@@ -519,7 +524,7 @@ def s9(c,t):
                     if v>0: a=.9*(1-ph(v,.25,.5)); [c.drawArc(skia.Rect.MakeXYWH(-250-i*60-v*60,-60-i*60-v*60,500+i*120+v*120,320+i*120+v*120),st,64,False,stroke(WHITE,13,a)) for st in(148,-32)] if a>0 else None
             c.drawCircle(0,110,104,fill(NAVY)); c.drawCircle(0,110,92-6*press,fill(WATERL if u>=0 else STEEL)); c.drawCircle(0,110,58-5*press,fill(WHITE))
             TORSO[0]=None; q=lerp(60,0,ph(t,K.bell-.12,K.bell))
-            arm(c,(470,900),(60+q+14*(1-press)*(u>.1),232+q+20*(1-press)*(u>.1)),'up',-118,side=1,l1=420,l2=420,w=(150,140),hs=1.75,col='#1F4A73',skin=SKIN,dark=SKIND)
+            arm(c,(640,1290),(60+q+14*(1-press)*(u>.1),232+q+20*(1-press)*(u>.1)),'up',-118,side=1,l1=640,l2=560,w=(168,150),hs=1.75,col='#1F4A73',sh_col='#15385A',skin=SKIN,dark=SKIND)
 # =============================================================== 10. THE SAME PATH
 def s10(c,t):
     op=io(ph(t,K.aopen,K.aopen+.7)); dolly=io(ph(t,K.aopen+.15,K.awater+.55)); go=io(ph(t,K.aopen+.05,K.awater))
@@ -528,25 +533,26 @@ def s10(c,t):
     walk=(t-K.aopen)*1.7 if 0<go<1 else None; press=ph(t,K.aopen-.25,K.aopen)*(1-ph(t,K.aopen+.05,K.aopen+.3))
     def guest(c,cam):
         r=(-240,322) if go<.12 else None; tapr=ph(t,K.awater-.25,K.awater)
-        if tapr>0: r=(-150-10*tapr,lerp(300,150,tapr))
-        guest_back(c,cam,gx,gz,walk=walk,reach=r,kind='grip',ang=8 if go<.5 else 190,s=1.0)
+        if tapr>0: r=(lerp(-160,-262,tapr),lerp(340,112,tapr))
+        guest_back(c,cam,gx,gz,walk=walk,reach=r,kind='grip',ang=8 if go<.5 else 200,s=1.0,rs=1 if tapr<=0 else -1,rl=(170,160) if tapr<=0 else (lerp(150,112,tapr),lerp(150,104,tapr)))
     inh=gz<DZ
-    def txt(c): t<K.please-.02 and spk(c,L('للوصول إلى المغسلة',124),930,330,[K.reach,K.reach+.38,K.reach+.62],t)
+    def txt(c): t<K.please-.02 and spk(c,L('للوصول إلى المغسلة',124),930,330,WD('reach',[K.reach,K.reach+.38,K.reach+.62]),t)
     hall_set(c,cam,t,after=True,ang=103*op,behind=None if inh else guest,inside=guest if inh else None,wall_text=txt,tap=tap,handle_on=True,hrot=38*press)
     s10_arrow(c,t); s10_host(c,t)
 def s10_arrow(c,t):
     """The instruction arrow reports for duty, finds nothing to instruct, and leaves."""
-    a=K.awater+.25; e=K.please-.15; u=t-a
+    a=K.aopen+.62; e=K.please-.36; u=t-a
     if u<0 or t>e+.4: return
-    i=eo(ph(u,0,.3),4); q=io(ph(u,.5,.78)); q2=io(ph(u,1.0,1.3)); o=ei(ph(t,e-.32,e+.2),2)
-    x=lerp(1240,640,i)-60*q+190*q2+700*o; y=430-6*math.sin(u*3); r=lerp(180,118,q)+lerp(0,-118,q2)*1.0+ (0 if o==0 else 0)
+    i=eo(ph(u,0,.3),4); q=io(ph(u,.48,.72)); q2=io(ph(u,.98,1.22)); o=ei(ph(t,e-.32,e+.2),2)
+    x=lerp(1240,640,i)-60*q+190*q2+700*o; y=456-6*math.sin(u*3); r=lerp(180,118,q)+lerp(0,-118,q2)*1.0+ (0 if o==0 else 0)
     with at(c,x,y,r): arrow(c,Pc('M -95 0 L 95 0'),34,head=72)
 def s10_host(c,t):
     """The host has a finger up, a chest full of air, and nothing left to say."""
     e=eo(ph(t,K.s10,K.s10+.3),3); inh=io(ph(t,K.inhale,K.inhale+.55)); ex=io(ph(t,K.please-.42,K.please-.02)); pl=settle(t,K.please-.06,.36,.05)
     m=inh*(1-ex)*.8; up=1-ex
-    wx=lerp(-214,-296,pl); wy=lerp(lerp(120,-34,inh),250,ex) if pl<=0 else lerp(250,196,pl); an=lerp(lerp(-120,-92,inh),110,ex) if pl<=0 else lerp(110,172,pl)
-    look=io(ph(t,K.awater+.45,K.awater+.8))-io(ph(t,K.awater+1.15,K.awater+1.45))
-    host(c,t,925,985,1.10,Lh=(wx,wy,'up' if ex<.6 else 'flat',an,1),R=(178,372,'grip',84,-1),turn=-.2-.7*look+.1*ex,mouth=m,breath=1.6*inh*(1-ex))
+    wx=lerp(-214 if pl<=0 else -190,-292,pl); wy=lerp(lerp(120,16,inh),250,ex) if pl<=0 else lerp(300,190,pl); an=lerp(lerp(-120,-92,inh),110,ex) if pl<=0 else lerp(110,172,pl)
+    look=io(ph(t,K.awater+.35,K.awater+.6))-io(ph(t,K.awater+1.0,K.awater+1.2)); bl=max(math.sin(math.pi*ph(t,K.please-.62,K.please-.40)),math.sin(math.pi*ph(t,K.awater+.72,K.awater+.84)))
+    if up<.4 and pl<=0: wx,wy=lerp(-222,-162,ex),lerp(20,366,ex)
+    host(c,t,925,985,1.10,Lh=(wx,wy,'up' if ex<.55 else ('flat' if pl>.2 else 'rest'),an,-1 if ex<.88 and pl<=0 else 1),R=(156,372,'rest',85,-1),turn=-.12-.62*look,mouth=m,breath=1.6*inh*(1-ex),face=dict(gaze=-.95*look,blink=bl,brow=.9*inh*(1-ex)-.2*look,lid=.34-.20*inh*(1-ex)))
     if t>K.please-.02: spk(c,L('تفضل',236),905,352,[K.please],t)
 SC=[('s1',0,'s2',s1),('s2','s2','s3',s2),('s3','s3','s4',s3),('s4','s4','s5',s4),('s5','s5','s7',s5),('s7','s7','s8',s7),('s8','s8','s9',s8),('s9','s9','s10',s9),('s10','s10','s11',s10)]

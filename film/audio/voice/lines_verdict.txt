@@ -1,0 +1,17 @@
+**1.** `c > a > d > b` — Winner **c (8.5/10)**: crispest airline-host cadence and balanced deadpan pauses. *Artifact:* audible exhale/breath noise after "لا تضيّعها" in `b`; slight softness on "ما عندنا" in `d`.
+
+**2.** `a > c > b > d` — Winner **a (8.5/10)**: cleanest passive يُغلق, measured pause, and flat landing on بالنيّة. *Artifact:* `d` slightly breathy/soft; no mispronunciations.
+
+**3.** `a > b > d > c` — Winner **a (8.5/10)**: tight, calm warning with crisp القِدر and dry مو للعشا. *Artifact:* none; no mispronunciations (`b` leans slightly brooding, `c` slightly casual).
+
+**4.** `b > d > a > c` — Winner **b (8.5/10)**: firmest, cleanest dry correction with crisp closure on ربع. *Artifact:* none; no mispronunciations.
+
+**5.** `a > d > b > c` — Winner **a (8.5/10)**: sharpest safety-announcement neutrality and best pause timing before تصرّف طبيعي. *Artifact:* none; clean gemination on السخّان and تصرّف across all takes.
+
+**6.** `b > d > a > c` — Winner **b (7.5/10)**: warmest and clearest of the four, dignified without rushing. *Artifact:* none; slightly tight final cutoff on "ل" across takes, and `a`/`c` sound too brisk/neutral.
+
+**7.** `a > c > b > d` — Winner **a (8.5/10)**: calmest, most trustworthy close without hard-sell energy. *Artifact:* none; no mispronunciations (`b` leans mildly promotional).
+
+---
+**Winners below 8:**
+- **Line 6 (`b`, 7.5/10):** Still slightly stiff/clipped to fully sell a "gracious surrender after a long silence." **Fix:** Add a brief, quiet exhale before speaking, open slightly warmer on "تـ" and "ضَ", drop pitch gently downward, and let the final "ل" release a touch longer instead of cutting off abruptly.
