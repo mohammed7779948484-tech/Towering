@@ -92,7 +92,7 @@ def sfx():
     P(cut(take('latch_c'),0,.4,.1),K.aopen-.16,-20,300,note='handle, working'); P(F.steel_open(),K.aopen,-27,400)
     for i in range(3): P(F.step(9+i),K.aopen+.28+.29*i,-19-2*i,430,520)
     d=K.s11-K.awater; w=loop(take('tap'),d); far=lp(w,900); q=K.please-K.awater; e1=env(len(w),[(0,-50),(.08,-15),(.30,-17),(.62,-30),(q-.05,-33),(q+.2,-26),(d-.42,-24),(d,-60)]); P(far*e1,K.awater,-1,430,note='water, simply'); P(hp(w,900)*env(len(w),[(0,-60),(.06,-20),(.28,-25),(.55,-60),(d,-60)]),K.awater,-4,430)
-    P(take('exhale')[::-1],K.inhale-.05,-23,850,note='he inhales')
+    # he breathes in on screen; we do not hear it. the silence belongs to the audience
     # 11 --- the door closes. like a door.
     P(take('latch_a'),K.s11-.04,-6,150,note='CLICK'); P(F.thud(66,.5,.25,8),K.s11,-4,540); P(F.latch(True),K.s11-.02,-8,150)
     P(F.fit(),WD('send',[0,K.send+.5])[1]+.02,-15,140,note='the handle works'); P(take('lock_b'),WD('send',[0,K.send+.5])[1]+.26,-20,140)
