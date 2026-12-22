@@ -1,0 +1,64 @@
+Sharp cut. The premise hits close to home and the airline-safety deadpan works. Here’s the blunt second-cut pass:
+
+1) **Voice**
+- Overall: Clean, natural Riyadh/white-Saudi delivery; zero foreign tells or mispronounced words.
+- **00:06.0**: Slight rush jumping from «لغسل اليد قبل العشا» directly into «الباب يفتح بالكتف» — not clipped, just zero breath.
+- **00:18.0–00:18.8**: «قلنا ربع» sits slightly warmer/hotter than the rest of the deadpan lines, though it works well against the tile-pop tail.
+- **00:33.2–00:33.9**: There is an audible heavy sigh/exhale right inside the gap before «تفضّل». It breaks the robotic safety-attendant persona and sounds annoyed instead of politely unbothered.
+- **00:34.2**: «تفضّل» drops slightly in presence; clean, just would hit harder with a touch closer/drier intimacy.
+- **00:36.0–00:41.5**: Offer VO is clear, trustworthy, and properly level-matched.
+
+2) **Comic timing**
+- **00:06.0**: Add **+0.3 s** between «قبل العشا» and «الباب يفتح بالكتف» so the eye actually catches «المدة: ١٠ ثواني».
+- **00:08.5–00:09.2**: The **~0.4–0.5 s** beat before «ويغلق بالنية» works; **+0.2 s** lets the door shut visually before the punchline.
+- **00:17.2–00:18.0**: **~0.5 s** beat from tile pops to «قلنا ربع» is spot on.
+- **00:22.0–00:22.4**: Fast smash (**~0.3 s**) from «تصرف طبيعي» into the heater burst is great comic snap.
+- **00:32.7–00:34.2**: **~1.5 s** total pause before «تفضّل» is the right length structurally—it only drags right now because the sigh fills it and telegraphs the joke early.
+
+3) **Music**
+- Elegant, crisp safety-video elevator feel; zero cheesy notes and no bad intervals.
+- Clean cut out at **00:32.7** works structurally.
+- Tuck the re-entry/swell slightly softer at **00:35.2–00:36.5** under the opening words of the CTA; nice warm resolving chord at **00:41.5–00:43.0**.
+
+4) **Effects**
+- **00:00.2**: Opening chime instantly sells the airline parody.
+- **00:07.0–00:09.0**: Door movement is serviceable, a bit thin/generic.
+- **00:11.0–00:13.0**: AC water drip plinks read cleanly.
+- **00:16.7–00:18.0**: Faucet blast works; tile pops sound slightly stocky/clattery rather than crisp ceramic snaps.
+- **00:22.4–00:24.8**: **Way too loud and harsh.** The heater blast/rushing water spikes violently over the rest of the mix.
+- **00:28.1–00:29.5**: Camera shutter clicks are crisp, ~2 dB too bright.
+- **00:30.5**: Doorbell chime is sharp and lands well.
+- **00:33.2–00:33.9**: Cut the sigh/exhale completely. If you want *anything* in that gap, put one faint lonely drip—nothing human.
+
+5) **Phone-speaker mix**
+- VO intelligibility is strong; midrange cuts cleanly through small speakers.
+- The **00:22.4–00:24.8** heater blast/water roar will sound piercing/harsh at normal TikTok/Snap volume—drop it **5–7 dB** and roll off the **2–5 kHz** hiss.
+- Shutter clicks (**00:28–00:29.5**) are mildly spiky on tinny phone speakers.
+
+6) **Sync**
+- Text reveals, door swings, faucet-to-door arrow (**00:25–00:27**), and the **00:34.2** open-palm gesture on «تفضّل» are tightly locked.
+- Reveal stays cleanly hidden until **00:35.0** as planned.
+
+7) **Does the silence and «تفضّل» land?**
+- Not fully yet—the sigh at **00:33.2–00:33.9** kills the tension of the dead silence and breaks the host's poker face. Strip that exhale out so **00:32.7–00:34.2** is pure awkward dead air, and «تفضّل» instantly becomes the biggest laugh of the spot.
+
+8) **Offer card clarity and trust**
+- Strong hierarchy, high contrast, fast to scan. The 3-item numbered scope + **249 ريال / زيارة واحدة / بدون اشتراك سنوي** + amber guarantee box («أي ريال زيادة بدون موافقتك المكتوبة، الزيارة مجانية.») build real trust for Riyadh home maintenance.
+- Minor crowding: around `0539963335`, the red door handle points right into the number while the WhatsApp icon and orange arrow point left into it—slightly busy, though readable.
+- Fine print at the bottom is legible on pause and appropriately understated.
+
+9) **Visual glitches**
+- **00:00–00:02**: Loose white screw/bolt hangs frozen in midair beside the door plate.
+- **00:07–00:08**: Guest's left arm/handle pose opening the door looks slightly flat and stiff as it swings inward.
+- **00:13–00:14**: Blue droplets splash into the pot and leave orange/red specks on top—reads ambiguously (rust? tomato sauce?).
+- **00:17–00:18**: The entering white-sleeved arm turning the faucet looks noticeably elongated/stiff, and a flying pink tile crowds the top word «قلنا» at **00:18.0**.
+
+10) **Top 3 remaining changes (ranked by value)**
+1. **Delete the sigh at 00:33.2–00:33.9** so the pause before «تفضّل» is pure, brutal deadpan silence (optional: one tiny faint water drip).
+2. **Pull down the heater blast SFX (00:22.4–00:24.8)** by **5–7 dB** and tame the **2–5 kHz** hiss for phone speakers (shave ~2 dB off the **00:28–00:29.5** shutter clicks too).
+3. **Add +0.3 s at 00:06.0** so «المدة: ١٠ ثواني» registers before «الباب يفتح بالكتف», and nudge the stray tile away from «قلنا» at **00:18.0**.
+
+**Scores**
+- **Funny:** 8/10 *(hits 9 once the sigh is gone)*
+- **Craft:** 8/10
+- **Share-ability:** 9/10 *(strong Riyadh WhatsApp/Snap forward energy)*
