@@ -1,0 +1,11 @@
+__pycache__/
+# rebuilt or downloaded, see README.md
+audio/instruments/
+audio/stem_*.wav
+audio/gemini_log.jsonl
+out/segments/
+out/proof_*/
+out/*.mp4
+!out/معاينة_بدون_صوت_المضيف.mp4
+# original brand images stay outside Git (AGENTS.md, rule 3)
+assets/logo.png
