@@ -1,0 +1,11 @@
+# The film cannot render without its pictures, so the workspace-wide image and zip rules are lifted here only.
+!*.png
+!*.jpg
+!*.jpeg
+!archive/*.zip
+# made on the machine that renders
+/tools_win/
+/tools_linux/
+/renders/
+/build/
+/output/

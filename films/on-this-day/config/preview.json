@@ -1,0 +1,21 @@
+{
+ "name": "preview",
+ "renders": "renders/preview",
+ "build": "build/preview",
+ "cgi_scale": 0.5,
+ "spp_scale": 0.55,
+ "min_spp": 7,
+ "noise": 0.08,
+ "device": "CPU",
+ "denoiser": "OPENIMAGEDENOISE",
+ "threads": 4,
+ "workers": 3,
+ "out_scale": 0.5,
+ "mp4": {
+  "crf": 21,
+  "preset": "medium"
+ },
+ "master": false,
+ "prefilter": "FAST",
+ "denoise_quality": "BALANCED"
+}

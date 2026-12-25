@@ -1,0 +1,2 @@
+# Bytes as they are: the .bat files need their Windows line ends, the rest must not change on checkout.
+* -text

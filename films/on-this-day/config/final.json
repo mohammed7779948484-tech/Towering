@@ -1,0 +1,21 @@
+{
+ "name": "final",
+ "renders": "renders/final",
+ "build": "build/final",
+ "cgi_scale": 1.0,
+ "spp_scale": 14.0,
+ "min_spp": 160,
+ "noise": 0.008,
+ "device": "OPTIX",
+ "denoiser": "OPENIMAGEDENOISE",
+ "threads": 0,
+ "workers": 8,
+ "out_scale": 1.0,
+ "mp4": {
+  "crf": 16,
+  "preset": "slow"
+ },
+ "master": true,
+ "prefilter": "ACCURATE",
+ "denoise_quality": "HIGH"
+}
