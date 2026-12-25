@@ -6,6 +6,7 @@ Talk to the owner in Arabic (Saudi, plain). The creative work, scene, type layer
 - Film: 9:16, 30 fps, 55.3 s, **1659 frames**. All timing lives in `timeline.json`.
 - `blender/damak_jay.blend` is built and ready. `overlay/type` (Arabic type layer) and `audio/master.wav` are final.
 - `renders/storyboard-with-sound.mp4`: the whole film as one picture every 8 frames, with final sound. It is the picture reference.
+- `renders/old-previews/`: two earlier, superseded cuts at about 15 pictures a second. Useful only to see the camera moving; their text, sound and staging are out of date.
 - `review/storyboard/sheet_*.jpg`: the same frames as sheets.
 - No complete smooth video exists yet. No frame has been rendered on Windows or on a GPU yet.
 

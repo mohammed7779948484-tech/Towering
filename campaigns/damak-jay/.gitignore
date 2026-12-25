@@ -8,6 +8,7 @@ frames/
 review/local/
 renders/*
 !renders/storyboard-with-sound.mp4
+!renders/old-previews/
 overlay/node_modules/
 overlay/out/
 overlay/.hyperframes/
