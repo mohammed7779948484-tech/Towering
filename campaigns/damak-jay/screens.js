@@ -1,0 +1,10 @@
+// node screens.js : renders the phone screens as JPG sequences (needs playwright; output is already bundled in assets/screens)
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),{execFileSync}=require('child_process');const T=JSON.parse(fs.readFileSync('timeline.json'));
+function amp(file,a,b){const w=execFileSync('ffmpeg',['-v','error','-ss',a,'-to',b,'-i',file,'-ac','1','-ar','8000','-f','s16le','-'],{maxBuffer:1e8});const s=new Int16Array(w.buffer,w.byteOffset,w.length>>1),o=[];for(let i=0;i+400<=s.length;i+=400){let e=0;for(let k=0;k<400;k++)e+=s[i+k]**2;o.push(Math.min(1,Math.sqrt(e/400)/9000))}return o}
+(async()=>{const b=await chromium.launch({args:['--allow-file-access-from-files']}),p=await b.newPage({viewport:{width:720,height:1590}});await p.goto('file://'+path.resolve('overlay_screens.html'));await p.evaluate(()=>document.fonts.load('700 40px Rubik'));
+const s=async(k,t,x,o)=>{await p.evaluate(([k,t,x])=>{draw(k,t,x);return Promise.all([...document.images].map(i=>i.decode().catch(()=>0)))},[k,t,x]);await p.screenshot({path:'assets/screens/'+o,type:'jpeg',quality:90})};const F=T.fps,pad=n=>String(n).padStart(4,'0');for(const d of['rec','report','cta'])fs.mkdirSync('assets/screens/'+d,{recursive:true});
+const w=process.argv.slice(2),on=k=>!w.length||w.includes(k),A=amp('audio/takes/f1_a.mp3',0,4.5),at=t=>{const n=Math.floor((t-.2)*20*1.1),r=[];for(let i=n-29;i<=n;i++)r.push(i<0?0.03:(A[i]??.04));return r};
+if(on('rec'))for(let f=0;f<150;f++)await s('rec',f/F,{amp:at(f/F)},`rec/rec_${pad(f+1)}.jpg`);
+if(on('msg'))await s('msg',0,{amp:A.slice(4,34)},'msg.jpg');if(on('approve'))await s('approve',0,{},'approve.jpg');
+const c=id=>T.cuts.find(c=>c.id==id);if(on('report')){const r=c('REPORT'),n=Math.round((r.to-r.from)*F);for(let f=0;f<n+2;f++)await s('report',r.from+f/F,{at:T.hit.shots},`report/rep_${pad(f+1)}.jpg`)}
+if(on('cta')){const r=c('CTA'),n=Math.round((r.to-r.from)*F);for(let f=0;f<n+2;f++)await s('cta',r.from+f/F,{sent:T.hit.sent},`cta/cta_${pad(f+1)}.jpg`)}await b.close()})()

@@ -1,0 +1,14 @@
+# This folder is a production project: its images are source material, so the root rule against images is lifted here.
+!*.png
+!*.jpg
+!*.jpeg
+# Made on the rendering computer, never committed
+tools/
+frames/
+review/local/
+renders/*
+!renders/storyboard-with-sound.mp4
+overlay/node_modules/
+overlay/out/
+overlay/.hyperframes/
+__pycache__/
