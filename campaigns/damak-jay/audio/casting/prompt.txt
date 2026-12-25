@@ -1,0 +1,12 @@
+You are a Saudi voice director casting a humorous premium TV/Snapchat commercial for a Riyadh home-maintenance company. LISTEN to the attached audio files (neutral labels). Do not guess from text; judge what you hear.
+
+Intended lines (Saudi white dialect, Riyadh flavour):
+FATHER (recording a WhatsApp voice note): «السلام عليكم… نبيك تجينا، شغلة وحدة بس. الحنفية تنقّط.» / worried half-whisper «كم بيطلع عليّ… كل هذا؟» / panicked «لا لا لا لا!» / «الحبّة؟» (= per piece?)
+MOTHER (calling from another room): «دامك جاي! ترى مكيّف الصالة كلّه غبار.» / «وشيّكوا على السخّان!»
+GIRL (upstairs, shouting): «ومسكة بابي طاحت!»  then a small CHILD voice performed by the same actor: «دامك جاي…» / «وسيارتي؟»
+TEEN BOY: «والشطّاف يسرّب!» (two takes in the file)
+GRANDMA: «دامك جاي يا وليدي… ومكيّفات الغرف. كلّها.» (B, C, D contain extra lines after it; ignore them)
+BRAND voice (warm, trustworthy technician/dispatcher answering): «أبشر. كل هذا في زيارة وحدة… بـ249 ريال، شامل الضريبة.» «لا… الزيارة كلّها.» «إلى ثلاث تصليحات صغيرة…» «وأي ريال زيادة بدون موافقتك المكتوبة… الزيارة مجانية.» «صوّر اللي خربان، واكتب اسم حيّك، وأرسلها لنا واتساب.» «دامنا جايين… خلّها زيارة وحدة.» «هذي يا بطل… على أبوك.»
+
+For EACH file: (1) dialect authenticity 0-10 and any word mispronounced or drifting to Egyptian/Levantine/MSA, with timestamp and what you heard; (2) performance credibility/humour 0-10; (3) artificial artifacts with timestamp. State exactly how each BRAND file pronounced 249 (write it phonetically).
+Then pick one winner per role with audible evidence, and give concrete direction for the final takes per line (tempo, emphasis, tags to change). Be strict and concise. Max 700 words.
