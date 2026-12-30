@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Img, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, FONT} from '../lib/brand';
 import {lerp, rise} from '../lib/anim';
-import {Bg, EndCard, Safe, Scene, Words} from '../lib/ui';
+import {Bg, EndCard, Safe, Scene, Words, XF} from '../lib/ui';
 import {Door} from '../art/Props';
 import {Bubble, Phone, Thumb} from '../art/Phone';
 import {SoundBed} from '../lib/sound';
@@ -13,7 +13,7 @@ export const DAY09_FRAMES = 630;
 const Note: React.FC<{text: string}> = ({text}) => (
   <div
     dir="rtl"
-    style={{position: 'absolute', bottom: 426, right: 150, fontFamily: FONT, fontSize: 28, fontWeight: 600, color: C.white, opacity: 0.7}}
+    style={{position: 'absolute', bottom: 426, right: 150, fontFamily: FONT, fontSize: 30, fontWeight: 600, color: C.white, opacity: 0.75}}
   >
     {text}
   </div>
@@ -116,10 +116,10 @@ export const Day09: React.FC = () => {
   return (
     <AbsoluteFill style={{background: C.deep}}>
       <SoundBed day="day-09" />
-      <Sequence name="Hook" durationInFrames={4 * fps}>
+      <Sequence name="Hook" durationInFrames={4 * fps + XF}>
         <Hook />
       </Sequence>
-      <Sequence name="Report" from={4 * fps} durationInFrames={12 * fps}>
+      <Sequence name="Report" from={4 * fps} durationInFrames={12 * fps + XF}>
         <Report />
       </Sequence>
       <Sequence name="End card" from={16 * fps}>

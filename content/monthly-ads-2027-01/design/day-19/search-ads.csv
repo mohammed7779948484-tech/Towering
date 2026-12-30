@@ -1,0 +1,122 @@
+﻿asset_type,n,text,chars,limit,pin,final_url,note
+final_url,0,https://towering.sa/facility-maintenance/,,,,,
+headline,1,شركة صيانة مباني بالرياض,24,30,,,theme «شركة صيانة مباني الرياض»
+headline,2,عقود صيانة لمجمعات سكنية,24,30,,,theme «عقود صيانة مجمعات سكنية»
+headline,3,صيانة مكاتب ومنشآت بالرياض,26,30,,,theme «صيانة مكاتب ومنشآت»
+headline,4,عقد صيانة على مقاس منشأتك,25,30,,,brochure p.7: contract designed for each facility
+headline,5,زيارات بجدول يناسب تشغيلكم,26,30,,,brochure p.7: scheduled around operating hours
+headline,6,نسجّل الملاحظات ونتابعها,24,30,,,page: observations recorded and followed up
+headline,7,أي شغل زيادة نشرحه قبل نبدأ,27,30,,,page: extra work explained before execution
+headline,8,ما يتنفذ شي زايد إلا بموافقتكم,30,30,,,page: client approves extras first
+headline,9,صيانة وقائية بزيارات مجدولة,27,30,,,brochure p.7: preventive programmes
+headline,10,تكييف وسباكة وتشطيبات خفيفة,27,30,,,"systems we may name (electrical left out, R5)"
+headline,11,اطلب عرض سعر لشركتك,19,30,,,site CTA wording
+headline,12,للمجمعات والمكاتب والفنادق,26,30,,,customer types on page
+headline,13,عقد صيانة مجمع سكني بالرياض,27,30,,,theme variant
+headline,14,فحوصات موثقة بعد كل زيارة,25,30,,,page: inspections documented
+headline,15,تاورينج ستراكشر,15,30,,,"brand, as in live ads"
+description,1,عقد صيانة دوري لمبناك بالرياض: نحدد الأنظمة المشمولة وعدد الزيارات قبل ما يبدأ العقد.,85,90,,,
+description,2,نرتب الزيارات حول ساعات تشغيلكم، ونسجّل الملاحظات والأعطال ونتابعها معكم بعد كل زيارة.,86,90,,,
+description,3,أي إصلاح أو قطع خارج نطاق العقد نشرحها ونسعّرها لكم أول، وما تتنفذ إلا بعد موافقتكم.,84,90,,,
+description,4,للمجمعات السكنية والمكاتب والفنادق وشركات إدارة الأملاك. اطلب عرض سعر لشركتك واتساب.,84,90,,,
+sitelink,1,صيانة السباكة,13,25,,https://towering.sa/plumbing-services/,
+sitelink_desc1,1,خلاطات وسخانات وتسريب ظاهر,26,35,,https://towering.sa/plumbing-services/,
+sitelink_desc2,1,حسب نطاق العقد المتفق عليه,26,35,,https://towering.sa/plumbing-services/,
+sitelink,2,صيانة المكيفات,14,25,,https://towering.sa/ac-maintenance-services/,
+sitelink_desc1,2,فحص وتنظيف المكيفات حسب النوع,29,35,,https://towering.sa/ac-maintenance-services/,
+sitelink_desc2,2,بزيارات مجدولة ضمن العقد,24,35,,https://towering.sa/ac-maintenance-services/,
+sitelink,3,تنظيف الأرضيات والزجاج,22,25,,https://towering.sa/floor-glass-cleaning/,
+sitelink_desc1,3,جلي الرخام وتنظيف الزجاج,24,35,,https://towering.sa/floor-glass-cleaning/,
+sitelink_desc2,3,نتفق على النطاق قبل نبدأ,24,35,,https://towering.sa/floor-glass-cleaning/,
+sitelink,4,تواصل معنا,10,25,,https://towering.sa/contact-us/,
+sitelink_desc1,4,اطلب عرض سعر لشركتك,19,35,,https://towering.sa/contact-us/,
+sitelink_desc2,4,نرد عربي وEnglish,17,35,,https://towering.sa/contact-us/,
+callout,1,جدول زيارات متفق عليه,21,25,,,
+callout,2,حول ساعات التشغيل,17,25,,,
+callout,3,ملاحظات مسجّلة ومتابعة,22,25,,,
+callout,4,الإضافات بموافقتكم أول,22,25,,,
+callout,5,عقد حسب نوع المنشأة,19,25,,,
+callout,6,داخل مدينة الرياض,17,25,,,
+callout,7,نرد عربي وEnglish,17,25,,,
+path,1,صيانة-المنشآت,13,15,,,
+path,2,الرياض,6,15,,,
+keyword,1,"""شركة صيانة مباني الرياض""",,,,,
+keyword,2,"""شركة صيانة مباني بالرياض""",,,,,
+keyword,3,[شركة صيانة مباني],,,,,
+keyword,4,"""صيانة مباني الرياض""",,,,,
+keyword,5,"""عقود صيانة مجمعات سكنية""",,,,,
+keyword,6,"""عقد صيانة مجمع سكني""",,,,,
+keyword,7,"""صيانة مجمعات سكنية الرياض""",,,,,
+keyword,8,"""صيانة كمباوند الرياض""",,,,,
+keyword,9,"""صيانة مكاتب الرياض""",,,,,
+keyword,10,"""صيانة مكاتب ومنشآت""",,,,,
+keyword,11,"""صيانة منشآت الرياض""",,,,,
+keyword,12,"""شركة صيانة منشآت""",,,,,
+keyword,13,"""عقد صيانة دورية""",,,,,
+keyword,14,"""صيانة وقائية للمباني""",,,,,
+keyword,15,"""صيانة وتشغيل المنشآت""",,,,,
+keyword,16,"""facility maintenance riyadh""",,,,,
+keyword,17,"""building maintenance company riyadh""",,,,,
+keyword,18,"""compound maintenance riyadh""",,,,,
+negative_phrase,1,كهرباء,,,,,electrical (R5)
+negative_phrase,2,كهربائي,,,,,electrical (R5)
+negative_phrase,3,كهربا,,,,,electrical (R5)
+negative_phrase,4,كهربائية,,,,,electrical (R5)
+negative_phrase,5,electrical,,,,,electrical (R5)
+negative_phrase,6,electrician,,,,,electrical (R5)
+negative_phrase,7,مولد,,,,,electrical (R5)
+negative_phrase,8,مولدات,,,,,electrical (R5)
+negative_phrase,9,محولات,,,,,electrical (R5)
+negative_phrase,10,طبلون,,,,,electrical (R5)
+negative_phrase,11,لوحات توزيع,,,,,electrical (R5)
+negative_phrase,12,مصاعد,,,,,not offered
+negative_phrase,13,مصعد,,,,,not offered
+negative_phrase,14,elevator,,,,,not offered
+negative_phrase,15,انذار حريق,,,,,not offered
+negative_phrase,16,إنذار حريق,,,,,not offered
+negative_phrase,17,مكافحة حريق,,,,,not offered
+negative_phrase,18,fire alarm,,,,,not offered
+negative_phrase,19,كاميرات,,,,,not offered
+negative_phrase,20,مراقبة,,,,,not offered
+negative_phrase,21,مكافحة حشرات,,,,,not offered
+negative_phrase,22,نظافة يومية,,,,,not offered
+negative_phrase,23,عمالة,,,,,not offered
+negative_phrase,24,طوارئ,,,,,no standby emergency teams (W-14)
+negative_phrase,25,24 ساعة,,,,,no standby emergency teams (W-14)
+negative_phrase,26,emergency,,,,,no standby emergency teams (W-14)
+negative_phrase,27,وظائف,,,,,jobs
+negative_phrase,28,وظيفة,,,,,jobs
+negative_phrase,29,توظيف,,,,,jobs
+negative_phrase,30,راتب,,,,,jobs
+negative_phrase,31,مهندس صيانة,,,,,jobs
+negative_phrase,32,مشرف صيانة,,,,,jobs
+negative_phrase,33,فني صيانة مطلوب,,,,,jobs
+negative_phrase,34,jobs,,,,,jobs
+negative_phrase,35,job,,,,,jobs
+negative_phrase,36,vacancy,,,,,jobs
+negative_phrase,37,careers,,,,,jobs
+negative_phrase,38,دورة,,,,,training
+negative_phrase,39,دورات,,,,,training
+negative_phrase,40,تدريب,,,,,training
+negative_phrase,41,كورس,,,,,training
+negative_phrase,42,شهادة,,,,,training
+negative_phrase,43,course,,,,,training
+negative_phrase,44,certification,,,,,training
+negative_phrase,45,نموذج عقد,,,,,templates / research
+negative_phrase,46,صيغة عقد,,,,,templates / research
+negative_phrase,47,نموذج,,,,,templates / research
+negative_phrase,48,pdf,,,,,templates / research
+negative_phrase,49,word,,,,,templates / research
+negative_phrase,50,بحث,,,,,templates / research
+negative_phrase,51,تعريف,,,,,templates / research
+negative_phrase,52,ما هي,,,,,templates / research
+negative_phrase,53,برنامج صيانة,,,,,software
+negative_phrase,54,نظام إدارة الصيانة,,,,,software
+negative_phrase,55,cmms,,,,,software
+negative_phrase,56,software,,,,,software
+negative_phrase,57,جدة,,,,,other cities
+negative_phrase,58,الدمام,,,,,other cities
+negative_phrase,59,الخبر,,,,,other cities
+negative_phrase,60,مكة,,,,,other cities
+negative_phrase,61,المدينة المنورة,,,,,other cities
+negative_phrase,62,dubai,,,,,other cities

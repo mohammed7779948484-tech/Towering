@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, FONT} from '../lib/brand';
 import {lerp, rise} from '../lib/anim';
-import {Bg, EndCard, IllustrativeNote, Pill, Safe, Scene, Words} from '../lib/ui';
+import {Bg, EndCard, IllustrativeNote, Pill, Safe, Scene, Words, XF} from '../lib/ui';
 import {ACUnit} from '../art/AC';
 import {Moon} from '../art/Props';
 import {IconAC, IconEye, IconReport, IconWrench} from '../art/Icons';
@@ -126,16 +126,16 @@ export const Day03: React.FC = () => {
   return (
     <AbsoluteFill style={{background: C.deep}}>
       <SoundBed day="day-03" />
-      <Sequence name="Hook" durationInFrames={4 * fps}>
+      <Sequence name="Hook" durationInFrames={4 * fps + XF}>
         <Hook />
       </Sequence>
-      <Sequence name="Dusty filter" from={4 * fps} durationInFrames={4 * fps}>
+      <Sequence name="Dusty filter" from={4 * fps} durationInFrames={4 * fps + XF}>
         <Filter />
       </Sequence>
-      <Sequence name="Wash" from={8 * fps} durationInFrames={4 * fps}>
+      <Sequence name="Wash" from={8 * fps} durationInFrames={4 * fps + XF}>
         <Wash />
       </Sequence>
-      <Sequence name="One of four" from={12 * fps} durationInFrames={5 * fps}>
+      <Sequence name="One of four" from={12 * fps} durationInFrames={5 * fps + XF}>
         <OneOfFour />
       </Sequence>
       <Sequence name="End card" from={17 * fps}>

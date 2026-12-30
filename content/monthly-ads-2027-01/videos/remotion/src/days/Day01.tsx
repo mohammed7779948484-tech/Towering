@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, FONT} from '../lib/brand';
 import {lerp, rise} from '../lib/anim';
-import {Bg, Check, EndCard, IllustrativeNote, Pill, Safe, Scene, Words} from '../lib/ui';
+import {Bg, Check, EndCard, IllustrativeNote, Pill, Safe, Scene, Words, XF} from '../lib/ui';
 import {Tap} from '../art/Tap';
 import {Toolbox} from '../art/Props';
 import {Bubble, Phone, Thumb} from '../art/Phone';
@@ -176,16 +176,16 @@ export const Day01: React.FC = () => {
   return (
     <AbsoluteFill style={{background: C.deep}}>
       <SoundBed day="day-01" />
-      <Sequence name="Hook" durationInFrames={4 * fps}>
+      <Sequence name="Hook" durationInFrames={4 * fps + XF}>
         <Hook />
       </Sequence>
-      <Sequence name="Later list" from={4 * fps} durationInFrames={6 * fps}>
+      <Sequence name="Later list" from={4 * fps} durationInFrames={6 * fps + XF}>
         <LaterList />
       </Sequence>
-      <Sequence name="Bundle" from={10 * fps} durationInFrames={Math.round(4.4 * fps)}>
+      <Sequence name="Bundle" from={10 * fps} durationInFrames={Math.round(4.4 * fps) + XF}>
         <Bundle />
       </Sequence>
-      <Sequence name="Process" from={Math.round(14.4 * fps)} durationInFrames={4 * fps}>
+      <Sequence name="Process" from={Math.round(14.4 * fps)} durationInFrames={4 * fps + XF}>
         <Process />
       </Sequence>
       <Sequence name="End card" from={Math.round(18.4 * fps)}>

@@ -48,7 +48,7 @@ export const Phone: React.FC<{
         </div>
         <div style={{display: 'flex', flexDirection: 'column'}}>
           <div style={{color: C.white, fontWeight: 700, fontSize: 36, lineHeight: 1.3}}>{title}</div>
-          {label ? <div style={{color: C.orangeSoft, fontWeight: 500, fontSize: 26, lineHeight: 1.3}}>{label}</div> : null}
+          {label ? <div style={{color: C.orangeSoft, fontWeight: 500, fontSize: 30, lineHeight: 1.3}}>{label}</div> : null}
         </div>
       </div>
       <div style={{flex: 1, minHeight: 0, overflow: 'hidden', padding: '26px 24px', display: 'flex', flexDirection: 'column', justifyContent: bottom ? 'flex-end' : 'flex-start', gap: 18}}>{children}</div>

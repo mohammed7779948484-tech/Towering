@@ -1,0 +1,115 @@
+<!doctype html>
+<!-- Day 13 static: «نقطة موية تحت السخان؟ خلّنا نشوف مصدرها.»
+     Water side only (MNT-03): pipes, valve, joints. Nothing electrical is drawn or said (R5):
+     no cable, plug, switch, light or thermostat on the heater. No price, no offer.
+     One source, three sizes: 1080x1350 feed (primary), 1080x1080 square, 1080x1920 WhatsApp Status
+     (text inside top 220, bottom 420, left 60, right 150). -->
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="render-size" content="1080x1350,1080x1080,1080x1920">
+<link rel="stylesheet" href="../_render/templates/brand.css">
+<style>
+  .s { position: absolute; inset: 0; color: var(--ink); background: var(--mist); }
+  .blob { position: absolute; width: 760px; height: 760px; left: -200px; top: -230px; border-radius: 50%; background: var(--white); }
+  .arc { display: none; position: absolute; border-radius: 50%; border: 46px solid var(--orange); }
+  .sb { display: none; }
+  .wrap { position: absolute; top: 64px; bottom: 60px; left: 72px; right: 72px; display: flex; flex-direction: column; }
+  .kicker { align-self: flex-start; font-weight: 600; font-size: 30px; line-height: 1.3; color: var(--navy); display: flex; align-items: center; gap: 14px; }
+  .kicker::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: var(--orange); flex: none; }
+  .art { position: absolute; left: -10px; top: 0; width: 540px; height: 540px; }
+  .art svg { width: 100%; height: 100%; display: block; }
+  .text { margin-top: auto; display: flex; flex-direction: column; gap: 24px; }
+  h1 { margin: 0; font-weight: 700; font-size: 88px; line-height: 1.3; max-height: 240px; color: var(--navy); }
+  h1 em { font-style: normal; color: var(--orange); }
+  .sub { margin: 0; font-weight: 500; font-size: 38px; line-height: 1.55; color: var(--muted); }
+  .sub.short { display: none; }
+  .chips { display: flex; flex-wrap: wrap; gap: 14px; }
+  .chip { font-weight: 600; font-size: 30px; line-height: 1.3; padding: 12px 26px; border-radius: 999px; background: var(--white); color: var(--navy); display: inline-flex; align-items: center; gap: 12px; }
+  .chip::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--orange); }
+  .cta { align-self: flex-start; display: inline-flex; padding: 18px 34px; border-radius: 999px; background: var(--orange); color: var(--white);
+         font-weight: 700; font-size: 34px; line-height: 1.3; }
+  .foot { margin-top: 30px; display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; }
+  .fine { margin: 0; font-weight: 500; font-size: 26px; line-height: 1.55; color: var(--muted); }
+  .logo { height: 84px; width: auto; display: block; flex: none; }
+
+  /* square 1:1: art left, text right, chips dropped */
+  @media (min-aspect-ratio: 99/100) {
+    .art { left: -30px; top: -20px; width: 430px; height: 430px; }
+    .blob { width: 620px; height: 620px; left: -220px; top: -250px; }
+    .text { gap: 20px; }
+    h1 { font-size: 80px; max-height: 210px; }
+    .sub { font-size: 34px; }
+    .chips { display: none; }
+    .cta { font-size: 32px; padding: 16px 30px; }
+    .foot { margin-top: 26px; }
+  }
+  /* 9:16 WhatsApp Status: safe zone */
+  @media (max-aspect-ratio: 10/16) {
+    .wrap { top: 220px; bottom: 420px; left: 60px; right: 150px; }
+    .kicker { font-size: 32px; }
+    .art { position: relative; left: auto; top: auto; align-self: center; width: 520px; height: 520px; margin-top: 6px; }
+    .blob { width: 900px; height: 900px; left: -150px; top: 80px; }
+    .text { gap: 22px; }
+    h1 { font-size: 88px; max-height: 360px; }
+    .sub { font-size: 38px; }
+    .sub.long { display: none; }
+    .sub.short { display: block; }
+    .chips { display: none; }
+    .cta { font-size: 34px; }
+    .foot { margin-top: 26px; }
+    .logo { height: 80px; }
+    .sb { display: inline; }
+    .arc { display: block; width: 760px; height: 760px; right: -300px; bottom: -460px; }
+  }
+</style></head>
+<body><div class="tw-canvas ar"><div class="s">
+  <div class="blob" data-allow-bleed></div>
+  <div class="arc" data-allow-bleed></div>
+  <div class="wrap">
+    <span class="kicker">فحص السخان من جهة الموية</span>
+    <div class="art">
+      <svg viewBox="0 0 400 400" aria-hidden="true">
+        <!-- faint wall tiles -->
+        <g stroke="#E4EAF1" stroke-width="4"><path d="M20 120 H380 M20 210 H380 M90 30 V250 M290 30 V250"/></g>
+        <!-- wall bracket -->
+        <rect x="118" y="44" width="16" height="40" rx="6" fill="#D5DEE8"/>
+        <rect x="236" y="44" width="16" height="40" rx="6" fill="#D5DEE8"/>
+        <!-- tank (water side only: no cable, light or dial) -->
+        <rect x="110" y="30" width="150" height="214" rx="62" fill="#FFFFFF" stroke="#14385C" stroke-width="10"/>
+        <path d="M116 96 H254" stroke="#D5DEE8" stroke-width="8"/>
+        <path d="M116 184 H254" stroke="#D5DEE8" stroke-width="8"/>
+        <!-- pipes -->
+        <path d="M152 244 V300 H70" fill="none" stroke="#14385C" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M218 244 V288" fill="none" stroke="#14385C" stroke-width="13" stroke-linecap="round"/>
+        <path d="M218 312 V330 H300" fill="none" stroke="#14385C" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- valve / joint on the right pipe -->
+        <rect x="200" y="284" width="36" height="32" rx="7" fill="#14385C"/>
+        <path d="M236 300 H262" stroke="#14385C" stroke-width="9" stroke-linecap="round"/>
+        <rect x="258" y="288" width="12" height="24" rx="4" fill="#14385C"/>
+        <!-- the drop under the joint -->
+        <path d="M218 334 c0 0 -15 18 -15 28 a15 15 0 0 0 30 0 c0 -10 -15 -28 -15 -28 Z" fill="#FFFFFF" stroke="#14385C" stroke-width="6" stroke-linejoin="round"/>
+        <ellipse cx="218" cy="388" rx="40" ry="8" fill="#D5DEE8"/>
+        <!-- camera focus frame around the joint and drop -->
+        <g fill="none" stroke="#DB5224" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M170 284 V266 H188"/><path d="M290 266 H308 V284"/>
+          <path d="M170 378 V396 H188"/><path d="M290 396 H308 V378"/>
+        </g>
+        <circle cx="336" cy="200" r="42" fill="#DB5224"/>
+        <rect x="313" y="186" width="46" height="32" rx="7" fill="#FFFFFF"/>
+        <rect x="326" y="179" width="20" height="10" rx="3" fill="#FFFFFF"/>
+        <circle cx="336" cy="202" r="9" fill="#DB5224"/>
+        <path d="M312 232 L298 254" stroke="#DB5224" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 12"/>
+      </svg>
+    </div>
+    <div class="text">
+      <h1 data-fit>نقطة موية<br class="sb"> تحت السخان؟<br><em>خلّنا نشوف مصدرها.</em></h1>
+      <p class="sub long">صوّر تحت السخان والمواسير اللي حوله، بدون ما تفك شي.<br>نشوفها من جهة الموية، ونتفق معك على الشغل قبل نبدأ.</p>
+      <p class="sub short">صوّر تحت السخان بدون ما تفك شي،<br>ونتفق معك على الشغل قبل نبدأ.</p>
+      <div class="chips"><span class="chip">الصمام</span><span class="chip">الوصلات</span><span class="chip">المواسير</span></div>
+      <span class="cta">صوّر تحت السخان وأرسلها واتساب</span>
+    </div>
+    <div class="foot">
+      <p class="fine">الفحص من جهة الموية فقط · داخل مدينة الرياض<br>نرد عربي و<span class="en">English</span></p>
+      <img class="logo" src="{{BRAND}}/towering-logo-color-cropped.png" alt="">
+    </div>
+  </div>
+</div></div></body></html>

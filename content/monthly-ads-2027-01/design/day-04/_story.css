@@ -29,12 +29,12 @@
 .stepcard { display: flex; align-items: center; gap: 30px; padding: 30px 34px; border-radius: 32px; background: rgba(255,255,255,.08); }
 .stepcard svg { flex: none; width: 150px; height: 150px; display: block; }
 .stepcard p { margin: 0; font-weight: 600; font-size: 44px; line-height: 1.45; }
-.stepcard p span { display: block; font-weight: 500; font-size: 32px; line-height: 1.5; color: var(--orange-soft); margin-bottom: 4px; }
+.stepcard p span { display: block; font-weight: 500; font-size: 36px; line-height: 1.5; color: var(--orange-soft); margin-bottom: 4px; }
 
 .cta { align-self: flex-start; display: inline-flex; align-items: center; gap: 16px; padding: 22px 40px; border-radius: 999px;
   background: var(--orange); color: var(--white); font-weight: 700; font-size: 44px; line-height: 1.25; }
-.cta-note { margin: -10px 0 0; font-weight: 500; font-size: 32px; line-height: 1.4; color: rgba(255,255,255,.72); }
+.cta-note { margin: -10px 0 0; font-weight: 500; font-size: 38px; line-height: 1.4; color: rgba(255,255,255,.72); }
 
 .foot { display: flex; align-items: center; justify-content: space-between; }
 .foot .logo { height: 96px; width: auto; display: block; }
-.foot span { font-weight: 500; font-size: 28px; line-height: 1.3; color: rgba(255,255,255,.62); }
+.foot span { font-weight: 500; font-size: 36px; line-height: 1.3; color: rgba(255,255,255,.75); }

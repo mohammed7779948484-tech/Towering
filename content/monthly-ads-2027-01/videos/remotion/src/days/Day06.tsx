@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, FONT} from '../lib/brand';
 import {lerp, rise} from '../lib/anim';
-import {Bg, Check, EndCard, IllustrativeNote, Pill, Safe, Scene, Words} from '../lib/ui';
+import {Bg, Check, EndCard, IllustrativeNote, Pill, Safe, Scene, Words, XF} from '../lib/ui';
 import {DROP_FALL, Tap, dropTimes} from '../art/Tap';
 import {Moon} from '../art/Props';
 import {Bubble, Phone, Thumb} from '../art/Phone';
@@ -127,13 +127,13 @@ export const Day06: React.FC = () => {
   return (
     <AbsoluteFill style={{background: C.deep}}>
       <SoundBed day="day-06" />
-      <Sequence name="Hook" durationInFrames={HOOK_LEN}>
+      <Sequence name="Hook" durationInFrames={HOOK_LEN + XF}>
         <Hook />
       </Sequence>
-      <Sequence name="Fix" from={HOOK_LEN} durationInFrames={5 * fps}>
+      <Sequence name="Fix" from={HOOK_LEN} durationInFrames={5 * fps + XF}>
         <Fix />
       </Sequence>
-      <Sequence name="New part" from={HOOK_LEN + 5 * fps} durationInFrames={5 * fps}>
+      <Sequence name="New part" from={HOOK_LEN + 5 * fps} durationInFrames={5 * fps + XF}>
         <NewPart />
       </Sequence>
       <Sequence name="End card" from={HOOK_LEN + 10 * fps}>

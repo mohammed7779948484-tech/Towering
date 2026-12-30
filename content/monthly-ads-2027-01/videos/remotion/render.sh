@@ -11,9 +11,14 @@ mkdir -p "$OUT"
 JOBS="01 Day01-LaterList day-01-later-list 75
 03 Day03-ACFilterHeat day-03-ac-filter-heat 60
 06 Day06-NightDrip day-06-night-drip 48
-09 Day09-PhotoReport day-09-photo-report 70"
-want="${*:-01 03 06 09}"
+09 Day09-PhotoReport day-09-photo-report 70
+11 Day11-HeatSmell day-11-heat-smell 75
+15 Day15-DoorPush day-15-door-push 40
+17 Day17-MarbleShine day-17-marble-shine 60
+20 Day20-PhotoSteps day-20-photo-steps 30"
+want="${*:-01 03 06 09 11 15 17 20}"
 [ -f public/audio/day-01.wav ] || python3 -I scripts/make_audio.py
+[ -f public/audio/day-11.wav ] || python3 -I scripts/make_audio_b1.py
 echo "$JOBS" | while read -r day id slug cover; do
   case " $want " in *" $day "*) ;; *) continue ;; esac
   echo "== $id -> $OUT/$slug.mp4"

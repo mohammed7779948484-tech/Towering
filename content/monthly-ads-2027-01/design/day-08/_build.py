@@ -14,7 +14,7 @@ CSS = """
 .safe{position:absolute;top:220px;bottom:420px;left:60px;right:150px;display:flex;flex-direction:column}
 .head{display:flex;align-items:center;justify-content:space-between}
 .logo{height:100px;width:auto}
-.tag{font-weight:600;font-size:28px;color:rgba(255,255,255,.65)}
+.tag{font-weight:600;font-size:34px;color:rgba(255,255,255,.65)}
 .content{margin:auto 0;display:flex;flex-direction:column;gap:34px}
 .pill{align-self:flex-start;display:inline-flex;align-items:center;padding:14px 30px;border-radius:999px;background:var(--orange);color:#fff;font-weight:600;font-size:32px;line-height:1.2}
 h1{margin:0;font-weight:700;font-size:112px;line-height:1.3;max-height:470px;text-wrap:balance}
@@ -22,15 +22,15 @@ h1 em{font-style:normal;color:var(--orange)}
 .sub{margin:0;font-weight:500;font-size:42px;line-height:1.55;color:rgba(255,255,255,.88);text-wrap:balance}
 .cta{display:flex;align-items:center;gap:18px;font-weight:600;font-size:34px}
 .cta .dot{width:18px;height:18px;border-radius:50%;background:var(--orange);flex:none}
-.cta small{font-weight:500;font-size:28px;color:rgba(255,255,255,.7);margin-inline-start:6px}
+.cta small{font-weight:500;font-size:34px;color:rgba(255,255,255,.75);margin-inline-start:6px}
 .hero{width:250px;height:250px}
 .list{display:flex;flex-direction:column;gap:30px}
 .it{display:flex;align-items:center;gap:30px}
 .it .tile{flex:none;width:150px;height:150px;border-radius:36px;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center}
 .it .tile .ico{width:110px;height:110px}
-.it .t{display:flex;flex-direction:column;gap:4px}
+.it .t{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
 .it b{font-weight:700;font-size:50px;line-height:1.3}
-.it span{font-weight:400;font-size:32px;line-height:1.45;color:rgba(255,255,255,.75)}
+.it span{font-weight:500;font-size:36px;line-height:1.45;color:rgba(255,255,255,.75)}
 h2{margin:0;font-weight:700;font-size:92px;line-height:1.3}
 h2 em{font-style:normal;color:var(--orange)}
 .steps{display:flex;gap:12px;margin-top:6px}
@@ -63,7 +63,7 @@ out["frame-1-last-day"] = page(head(1, 3) + f"""
 </div>""")
 
 items = [
-    (I.wrench(110, ink=W, bg=S), "حتى ٣ إصلاحات صغيرة", "خلاط، سيفون، ليّ شطاف أو دش، مفصلة أو مقبض"),
+    (I.wrench(110, ink=W, bg=S), "حتى ٣ إصلاحات صغيرة", "خلاط، سيفون، ليّ شطاف أو دش،<br>مفصلة أو مقبض باب"),
     (I.ac(110, ink=W, body=S, mesh="#3B6590"), "غسيل حتى ٤ مكيفات", "سبليت جدارية"),
     (I.heater(110, ink=W, hi=S), "فحص ظاهري للسباكة والسخان", "من جهة الموية"),
     (I.report(110, ink=W, paper=S), "تقرير بالصور", "يوصلك على واتساب"),
@@ -79,7 +79,7 @@ out["frame-3-visits-until-21"] = page(head(3, 3) + f"""
 <div class="content">
   {I.calendar(250, label="٢١")}
   <h1 data-fit>الزيارات تمتد<br><em>لين ٢١&nbsp;يناير</em></h1>
-  <p class="sub">احجز اليوم، ونتفق معك على موعد يناسبك قبل ٢١&nbsp;يناير.</p>
+  <p class="sub">احجز اليوم، ونتفق معك على موعد يناسبك لين ٢١&nbsp;يناير.</p>
   <div class="cta"><span class="dot"></span>زر الرابط: أرسل صورك واسم حيّك<small>نرد عربي و<span class="en">English</span></small></div>
 </div>""")
 

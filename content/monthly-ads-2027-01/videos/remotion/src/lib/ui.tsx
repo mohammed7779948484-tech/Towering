@@ -51,16 +51,20 @@ export const Safe: React.FC<{children: React.ReactNode; style?: React.CSSPropert
   </div>
 );
 
-/** Fades a scene in and out at its own edges (local frames). */
+/** Crossfade length in frames. Each scene's <Sequence> runs XF frames past the next scene's start,
+ *  so the incoming scene fades in over the outgoing one (no dip to an empty frame). */
+export const XF = 8;
+
+/** Fades a scene in at its start (crossfade over the scene below). fadeOut is off by default. */
 export const Scene: React.FC<{children: React.ReactNode; fadeIn?: boolean; fadeOut?: boolean}> = ({
   children,
   fadeIn = true,
-  fadeOut = true,
+  fadeOut = false,
 }) => {
   const frame = useCurrentFrame();
   const {durationInFrames} = useVideoConfig();
-  const a = fadeIn ? rise(frame, 0, 8) : 1;
-  const b = fadeOut ? fall(frame, durationInFrames - 8, 8) : 1;
+  const a = fadeIn ? rise(frame, 0, XF) : 1;
+  const b = fadeOut ? fall(frame, durationInFrames - XF, XF) : 1;
   return <AbsoluteFill style={{opacity: Math.min(a, b)}}>{children}</AbsoluteFill>;
 };
 
@@ -196,7 +200,7 @@ export const EndCard: React.FC<{kicker: string; sub?: string; riyadh?: boolean}>
   const pill = rise(frame, 22, 12);
   const pulse = 1 + 0.025 * Math.sin(Math.max(0, frame - 40) / 6);
   return (
-    <>
+    <Scene>
       <Bg tone="navy" />
       <Safe style={{alignItems: 'center', justifyContent: 'center', gap: 0}}>
         <Img
@@ -237,11 +241,11 @@ export const EndCard: React.FC<{kicker: string; sub?: string; riyadh?: boolean}>
           <Words text="داخل مدينة الرياض" start={34} size={40} weight={500} color={C.orangeSoft} align="center" />
         ) : null}
         <div style={{height: 70}} />
-        <div style={{fontFamily: FONT, fontSize: 28, fontWeight: 500, color: C.white, opacity: 0.6 * rise(frame, 36, 10)}}>
+        <div style={{fontFamily: FONT, fontSize: 30, fontWeight: 500, color: C.white, opacity: 0.7 * rise(frame, 36, 10)}}>
           المشاهد توضيحية
         </div>
       </Safe>
-    </>
+    </Scene>
   );
 };
 
@@ -254,10 +258,10 @@ export const IllustrativeNote: React.FC<{dark?: boolean}> = ({dark = true}) => (
       bottom: SAFE.bottom + 6,
       right: SAFE.right,
       fontFamily: FONT,
-      fontSize: 26,
+      fontSize: 30,
       fontWeight: 500,
       color: dark ? C.white : C.muted,
-      opacity: 0.55,
+      opacity: 0.7,
     }}
   >
     المشاهد توضيحية
