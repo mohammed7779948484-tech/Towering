@@ -1,0 +1,115 @@
+<!doctype html>
+<!-- Day 28 static: «خلّ صيانة بيتك على جدول: ٤ زيارات بالسنة، وتقرير بعد كل زيارة.»
+     باقات الصيانة السنوية (MNT-07, needs-review). Organic only.
+     Visually distinct from day 18 (navy year-ring): light layout, a wall-calendar page with 12 month cells
+     in 4 quarter columns, one orange ticked visit per quarter, and a report slip.
+     No price, no tier names, no installment line (R2), no electrical check (R5), no emergency priority (W-13),
+     no salary or payday wording. One source, three sizes: 1080x1350 feed (primary), 1080x1080 square,
+     1080x1920 WhatsApp Status (text inside top 220, bottom 420, left 60, right 150). -->
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="render-size" content="1080x1350,1080x1080,1080x1920">
+<link rel="stylesheet" href="../_render/templates/brand.css">
+<style>
+  .s { position: absolute; inset: 0; color: var(--ink); background: var(--white); }
+  .band { position: absolute; left: 0; top: 0; width: 620px; height: 640px; border-bottom-right-radius: 320px; background: var(--mist); }
+  .bar { position: absolute; right: 0; bottom: 0; width: 22px; height: 46%; background: var(--orange); }
+  .wrap { position: absolute; top: 64px; bottom: 60px; left: 72px; right: 72px; display: flex; flex-direction: column; }
+  .kicker { align-self: flex-start; font-weight: 600; font-size: 30px; line-height: 1.3; color: var(--navy); display: flex; align-items: center; gap: 14px; }
+  .kicker::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: var(--orange); flex: none; }
+  .art { position: absolute; left: -6px; top: 10px; width: 520px; height: 494px; }
+  .art svg { width: 100%; height: 100%; display: block; }
+  .text { margin-top: auto; display: flex; flex-direction: column; gap: 24px; }
+  h1 { margin: 0; font-weight: 700; font-size: 80px; line-height: 1.3; max-height: 320px; color: var(--navy); }
+  h1 em { font-style: normal; color: var(--orange); }
+  .list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .list li { display: flex; align-items: center; gap: 20px; font-weight: 500; font-size: 38px; line-height: 1.4; color: var(--ink); }
+  .list b { font-weight: 700; color: var(--navy); }
+  .list li i { flex: none; width: 48px; height: 48px; border-radius: 12px; background: var(--navy); position: relative; }
+  .list li i::after { content: ""; position: absolute; left: 13px; top: 13px; width: 18px; height: 10px; border-left: 5px solid #fff; border-bottom: 5px solid #fff; transform: rotate(-45deg); }
+  .cta { align-self: flex-start; display: inline-flex; padding: 18px 34px; border-radius: 999px; background: var(--orange); color: var(--white);
+         font-weight: 700; font-size: 36px; line-height: 1.3; }
+  .foot { margin-top: 30px; display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; }
+  .fine { margin: 0; font-weight: 500; font-size: 28px; line-height: 1.55; color: var(--muted); }
+  .logo { height: 84px; width: auto; display: block; flex: none; }
+
+  /* square 1:1 */
+  @media (min-aspect-ratio: 99/100) {
+    .band { width: 500px; height: 470px; border-bottom-right-radius: 240px; }
+    .art { width: 380px; height: 361px; left: -10px; top: 0; }
+    .text { gap: 18px; }
+    h1 { font-size: 68px; max-height: 270px; }
+    .list { gap: 8px; }
+    .list li { font-size: 34px; gap: 16px; }
+    .list li i { width: 42px; height: 42px; }
+    .list li i::after { left: 11px; top: 11px; width: 15px; height: 8px; }
+    .cta { font-size: 34px; padding: 16px 30px; }
+    .foot { margin-top: 22px; }
+    .logo { height: 78px; }
+  }
+  /* 9:16 WhatsApp Status: safe zone */
+  @media (max-aspect-ratio: 10/16) {
+    .wrap { top: 220px; bottom: 420px; left: 60px; right: 150px; }
+    .band { width: 1080px; height: 860px; border-bottom-right-radius: 0; border-bottom-left-radius: 420px; }
+    .kicker { font-size: 32px; }
+    .art { position: relative; left: auto; top: auto; align-self: center; width: 500px; height: 475px; margin-top: 16px; }
+    .text { gap: 22px; }
+    h1 { font-size: 76px; max-height: 400px; }
+    .list li { font-size: 36px; }
+    .cta { font-size: 34px; }
+    .foot { margin-top: 26px; }
+    .logo { height: 80px; }
+    .bar { height: 30%; }
+  }
+</style></head>
+<body><div class="tw-canvas ar"><div class="s">
+  <div class="band" data-allow-bleed></div>
+  <div class="bar" data-allow-bleed></div>
+  <div class="wrap">
+    <span class="kicker">باقات الصيانة السنوية</span>
+    <div class="art">
+      <svg viewBox="0 0 400 380" aria-hidden="true">
+        <!-- wall calendar page -->
+        <rect x="20" y="30" width="330" height="320" rx="26" fill="#FFFFFF" stroke="#14385C" stroke-width="9"/>
+        <path d="M20 56 a26 26 0 0 1 26 -26 H324 a26 26 0 0 1 26 26 V96 H20 Z" fill="#14385C"/>
+        <rect x="88" y="12" width="16" height="44" rx="8" fill="#0C2440"/><rect x="266" y="12" width="16" height="44" rx="8" fill="#0C2440"/>
+        <rect x="150" y="56" width="70" height="14" rx="7" fill="#FFFFFF" opacity=".5"/>
+        <!-- 4 quarter columns x 3 months; the third month of each quarter is the visit -->
+        <g fill="#EEF2F6">
+          <rect x="44" y="118" width="62" height="58" rx="12"/><rect x="122" y="118" width="62" height="58" rx="12"/><rect x="200" y="118" width="62" height="58" rx="12"/><rect x="278" y="118" width="62" height="58" rx="12"/>
+          <rect x="44" y="190" width="62" height="58" rx="12"/><rect x="122" y="190" width="62" height="58" rx="12"/><rect x="200" y="190" width="62" height="58" rx="12"/><rect x="278" y="190" width="62" height="58" rx="12"/>
+        </g>
+        <g fill="#DB5224">
+          <rect x="44" y="262" width="62" height="58" rx="12"/><rect x="122" y="262" width="62" height="58" rx="12"/><rect x="200" y="262" width="62" height="58" rx="12"/><rect x="278" y="262" width="62" height="58" rx="12"/>
+        </g>
+        <g fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M62 291 l9 9 l17 -18"/><path d="M140 291 l9 9 l17 -18"/><path d="M218 291 l9 9 l17 -18"/><path d="M296 291 l9 9 l17 -18"/>
+        </g>
+        <g stroke="#D5DEE8" stroke-width="4" stroke-dasharray="3 9" stroke-linecap="round">
+          <path d="M114 118 V320"/><path d="M192 118 V320"/><path d="M270 118 V320"/>
+        </g>
+        <!-- report slip after the visit -->
+        <g transform="translate(330 178) rotate(8)">
+          <rect x="0" y="0" width="64" height="84" rx="10" fill="#FFFFFF" stroke="#14385C" stroke-width="6"/>
+          <rect x="12" y="15" width="40" height="7" rx="3.5" fill="#14385C"/>
+          <rect x="12" y="29" width="30" height="7" rx="3.5" fill="#14385C" opacity=".45"/>
+          <rect x="12" y="43" width="36" height="7" rx="3.5" fill="#14385C" opacity=".45"/>
+          <circle cx="44" cy="66" r="12" fill="#DB5224"/>
+          <path d="M38.5 66 l4 4 l8 -8.5" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </svg>
+    </div>
+    <div class="text">
+      <h1 data-fit>خلّ صيانة بيتك على جدول:<br><em>٤ زيارات بالسنة،<br>وتقرير بعد كل زيارة.</em></h1>
+      <ul class="list">
+        <li><i></i><span><b>زيارة كل ٣ شهور</b></span></li>
+        <li><i></i><span>المكيفات والسباكة، والسخان من جهة الموية</span></li>
+        <li><i></i><span>وأي قطعة أو شغل زيادة: نقوله لك قبل</span></li>
+      </ul>
+      <span class="cta">اسألنا عن الباقات واتساب</span>
+    </div>
+    <div class="foot">
+      <p class="fine">داخل مدينة الرياض · نرد عربي و<span class="en">English</span></p>
+      <img class="logo" src="{{BRAND}}/towering-logo-color-cropped.png" alt="">
+    </div>
+  </div>
+</div></div></body></html>

@@ -101,7 +101,7 @@ li i{flex:none;width:16px;height:16px;border-radius:50%;background:var(--orange)
 inner = f"""<div class="wrap ar">
 <div class="txt">
   <span class="pill">عقود صيانة المنشآت</span>
-  <h1 data-fit>عقد صيانة لمبناك بالرياض…<br><em>بجدول وتقارير</em></h1>
+  <h1 data-fit>عقد صيانة لمبناك بالرياض…<br><em>بجدول ومتابعة موثّقة</em></h1>
   <ul>
     <li><i></i>زيارات مجدولة حول ساعات تشغيلكم</li>
     <li><i></i>نسجّل الملاحظات ونتابعها معكم</li>

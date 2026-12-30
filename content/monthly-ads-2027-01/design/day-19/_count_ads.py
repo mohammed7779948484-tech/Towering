@@ -17,7 +17,7 @@ H = [  # (text, pin, note)
  ("اطلب عرض سعر لشركتك","","site CTA wording"),
  ("للمجمعات والمكاتب والفنادق","","customer types on page"),
  ("عقد صيانة مجمع سكني بالرياض","","theme variant"),
- ("فحوصات موثقة بعد كل زيارة","","page: inspections documented"),
+ ("فحوصات موثقة ضمن العقد","","page: inspections documented; no formal report promised"),
  ("تاورينج ستراكشر","","brand, as in live ads"),
 ]
 D = [

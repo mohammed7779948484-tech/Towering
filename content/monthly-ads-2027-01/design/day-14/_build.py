@@ -28,10 +28,10 @@ h1 em{font-style:normal;color:var(--orange)}
 .chips span{padding:10px 24px;border-radius:999px;border:3px solid rgba(255,255,255,.35);font-weight:500;font-size:34px;line-height:1.3;color:rgba(255,255,255,.9)}
 .q{display:flex;align-items:center;gap:28px;background:#fff;color:var(--navy);border-radius:36px;padding:30px 34px}
 .q .ico{flex:none;width:150px;height:150px}
-.q p{margin:0;font-weight:700;font-size:54px;line-height:1.35;max-height:230px}
+.q p{margin:0;font-weight:700;font-size:54px;line-height:1.35;max-height:230px;text-wrap:balance}
 .lbl{font-weight:700;font-size:40px;line-height:1.3;color:var(--orange)}
 .ans{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:22px}
-.ans li{display:flex;gap:20px;align-items:flex-start;font-weight:500;font-size:38px;line-height:1.5;color:rgba(255,255,255,.92)}
+.ans li{display:flex;gap:20px;align-items:flex-start;font-weight:500;font-size:38px;line-height:1.5;color:rgba(255,255,255,.92);text-wrap:balance}
 .ans li i{flex:none;margin-top:22px;width:14px;height:14px;border-radius:50%;background:var(--orange)}
 .cta{align-self:flex-start;display:flex;align-items:center;gap:18px;font-weight:600;font-size:34px;line-height:1.3;margin-top:10px;padding:18px 32px;border-radius:999px;border:3px solid var(--orange);background:rgba(255,255,255,.06)}
 .cta .dot{width:18px;height:18px;border-radius:50%;background:var(--orange);flex:none}
@@ -82,13 +82,13 @@ out["answer-1-mixer"] = answer(I.tap(150), "الخلاط ينقّط حتى وه�
     "نتفق معك على الشغل وسعره قبل نبدأ، والقطعة ما تنركّب إلا بموافقتك المكتوبة.",
 ])
 out["answer-2-heater"] = answer(I.heater(150, hi=NV), "فيه موية تحت السخان، وش أسوي؟", [
-    "لا تفك شي. وإذا البلل قريب من مفتاح السخان أو أسلاكه، لا تلمسه.",
+    "لا تفك شي، وإذا شفت شي يخوّف لا تقرّب منه وكلّم مختص.",
     "شوف من وين تنزل: الوصلات، المواسير أو صمام الأمان، وصوّرها.",
     "نفحص السخان من جهة الموية، ونقول لك وش يحتاج قبل نبدأ.",
 ])
 out["answer-3-ac-smell"] = answer(I.ac(150), "شغّلت المكيف على الحار وطلعت ريحة، طبيعي؟", [
     "كثير يصير مع أول تشغيل بعد فترة، من الغبار اللي على الفلتر.",
-    "إذا الريحة ريحة حريق أو بلاستيك، طفّه ولا تشغّله لين يشوفه فني.",
+    "إذا الريحة ريحة حريق أو بلاستيك، طفّه وكلّم مختص.",
     "نغسل المكيف السبليت، ونتفق معك على العدد والسعر قبل نبدأ.",
 ])
 out["answer-4-door"] = answer(I.door(150, panel=MI), "باب الغرفة ما يتسكّر زين، وش السالفة؟", [

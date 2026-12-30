@@ -39,7 +39,7 @@ const Hook: React.FC = () => {
         <Words text="رخام المجلس…" start={-40} size={110} />
         <Words text="*طفى لمعانه؟*" start={-20} stagger={4} size={120} />
         <div style={{flex: 1}} />
-        <div style={{position: 'relative', display: 'flex', justifyContent: 'center', translate: `0px ${lerp(frame, [0, 120], [12, -8])}px`}}>
+        <div style={{position: 'relative', display: 'flex', justifyContent: 'center', marginBottom: 60, translate: `0px ${lerp(frame, [0, 120], [12, -8])}px`}}>
           <MajlisFloor shine={0} width={860} />
         </div>
       </Safe>
@@ -80,7 +80,7 @@ const Polish: React.FC = () => {
         <div style={{height: 18}} />
         <Words text="جلي وتلميع *للرخام والبورسلان*" start={0} size={90} />
         <div style={{flex: 1}} />
-        <div style={{position: 'relative', display: 'flex', justifyContent: 'center'}}>
+        <div style={{position: 'relative', display: 'flex', justifyContent: 'center', marginBottom: 60}}>
           <MajlisFloor sweep={frame < 118 ? sweep : -1} shine={frame < 118 ? 0 : 1} t={frame} sparkle={rise(frame, 112, 10)} width={860} />
           <ArtTag />
         </div>
