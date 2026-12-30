@@ -1,0 +1,96 @@
+name: Riyadh | Search | Brand
+location: 'الرياض: نصف قطر ١٥ كم حول نقطة انطلاق الفنيين في شمال الرياض (الدبوس ينتظر المالك)، أو مدينة الرياض بقرار المالك'
+languages:
+- ar
+- en
+currency: SAR
+timezone: Asia/Riyadh
+network: google-search
+geo: presence
+ai_max: false
+schedule: كل الأيام 09:00 إلى 21:30 بتوقيت الرياض، من 2027-01-01 إلى 2027-01-07 (أو 2027-01-08 إن اعتمد المالك آخر يوم حجز)
+daily_budget: 10
+monthly_limit: 304
+allowable_cac: 69
+qualified_rate: 0.2
+close_rate: 0.4
+bidding: maximize-clicks
+max_cpc: 1.5
+primary_goal: qualified_whatsapp_enquiry
+secondary_goals:
+- whatsapp_click
+- tel_click
+protected:
+- تاورينج
+- towering
+negatives:
+- '"وظائف"'
+- '"وظيفة"'
+- '"توظيف"'
+- '"راتب"'
+- '"jobs"'
+- '"salary"'
+call_asset:
+  enabled: true
+  hours: كل الأيام 09:00 إلى 21:30، فقط إذا أكد المالك أن أحدًا يرد على الاتصال
+message_asset: false
+sitelinks:
+- text: وش تشمل الزيارة
+  url: https://towering.sa/winter249/#included
+- text: وش ما تشمل
+  url: https://towering.sa/winter249/#excluded
+- text: الباقات السنوية
+  url: https://towering.sa/maintenance-packages/
+- text: احجز على واتساب
+  url: https://towering.sa/winter249/#book
+callouts:
+- شامل الضريبة
+- داخل الرياض فقط
+- السعر مكتوب قبل الزيارة
+- تقرير بالصور على واتساب
+- القطع بموافقتك وبفاتورة
+- زيارة واحدة لكل بيت
+- بدون اشتراك سنوي
+- لأول 30 بيت
+groups:
+- id: brand
+  url: https://towering.sa/winter249/
+  keywords:
+  - text: تاورينج ستراكشر
+    match: exact
+  - text: تاورينج
+    match: phrase
+  - text: تاورنج
+    match: phrase
+  - text: تاورنق
+    match: phrase
+  - text: تاورينق
+    match: phrase
+  - text: towering structure
+    match: phrase
+  - text: towering.sa
+    match: phrase
+  - text: towering sa
+    match: phrase
+  negatives: []
+  headlines:
+  - تاورينج ستراكشر
+  - تاورينج ستراكشر للصيانة
+  - زيارة صيانة بـ 249 ريال
+  - عرض الشتاء داخل الرياض
+  - 249 ريال شامل الضريبة
+  - حتى 3 إصلاحات في زيارة
+  - غسيل حتى 4 مكيفات سبليت
+  - تقرير بالصور على واتساب
+  - السعر مكتوب قبل الزيارة
+  - احجز على واتساب
+  - صيانة منازل في الرياض
+  - باقات صيانة سنوية للبيت
+  - لأول 30 بيت فقط
+  - Towering Structure
+  - تواصل معنا على واتساب
+  descriptions:
+  - 'زيارة الشتاء: حتى 3 إصلاحات صغيرة وغسيل حتى 4 مكيفات سبليت وفحص ظاهري للسباكة والسخان.'
+  - أي ريال زيادة بدون موافقتك المكتوبة، الزيارة مجانية. القطع بموافقتك وبالفاتورة.
+  - داخل الرياض فقط. أرسل صور الأعطال واسم حيك على واتساب.
+  - عرض الشتاء لأول 30 بيت، زيارة واحدة لكل بيت. 249 ريال شامل الضريبة.
