@@ -1,0 +1,148 @@
+﻿asset_type,n,text,chars,limit,pin,final_url,note
+final_url,0,https://towering.sa/plumbing-services/,,,,,
+headline,1,سباك الرياض للبيوت والمنشآت,27,30,,,"theme «سباك الرياض»; page H1 «شركة سباكة بالرياض», homes + facilities"
+headline,2,نتفق على الشغل وسعره قبل نبدأ,29,30,,,positioning promise (single-service wording)
+headline,3,تسريب خلاط؟ صوّره وأرسله لنا,28,30,,,theme «تسريب خلاط»; plan CTA (photo on WhatsApp)
+headline,4,تصليح تهريب الخلاط والحنفية,27,30,,,theme «تسريب خلاط»; live plumbing ad uses «تهريب خلاط»
+headline,5,صيانة سخان الموية بالرياض,25,30,,,theme «صيانة سخان موية»; D1/D3 keep it to the water side
+headline,6,فحص السخان وصمام الأمان,23,30,,,page: water heater and safety valve checks
+headline,7,القطع بموافقتك المكتوبة,23,30,,,standing parts line
+headline,8,تصليح سيفون وشطاف ودش,21,30,,,visible fittings; no concealed-cistern promise (R6)
+headline,9,أرسل صورة العطل واتساب,22,30,,,plan CTA
+headline,10,فحص مصادر التسريب الظاهرة,25,30,,,"page wording: visible leaks only, no hidden-leak promise"
+headline,11,فحص ضغط الموية عند الحاجة,25,30,,,page FAQ: pressure test only when needed
+headline,12,أي شغل زيادة نشرحه لك أول,25,30,,,how-we-work: extras explained and approved first
+headline,13,داخل مدينة الرياض,17,30,,,"city wording, as on the 249 set"
+headline,14,نرد عربي وEnglish,17,30,,,R8
+headline,15,تاورينج ستراكشر,15,30,,,"brand, as in live ads"
+description,1,سباكة البيت بالرياض: تسريب الخلاط والحنفية، السيفون والشطاف، وفحص السخان من جهة الموية.,87,90,,,
+description,2,توصف لنا العطل وترسل صورته، ونتفق على الشغل وسعره قبل نبدأ. وأي شغل زيادة يصير بموافقتك.,88,90,,,
+description,3,نفحص السخان وصمام الأمان من جهة الموية. والقطع نسعّرها لك وتنركّب بموافقتك المكتوبة.,84,90,,,
+description,4,للبيوت والمنشآت داخل مدينة الرياض. أرسل صورة العطل واسم حيّك واتساب، ونرد عربي وEnglish.,88,90,,,
+sitelink,1,سباكة المنشآت والمباني,22,25,,https://towering.sa/facility-maintenance/,
+sitelink_desc1,1,فحص بنود السباكة ضمن العقد,26,35,,https://towering.sa/facility-maintenance/,
+sitelink_desc2,1,ونرتب الإصلاح حول تشغيل المنشأة,31,35,,https://towering.sa/facility-maintenance/,
+sitelink,2,صيانة المكيفات,14,25,,https://towering.sa/ac-maintenance-services/,
+sitelink_desc1,2,غسيل وتنظيف المكيفات السبليت,28,35,,https://towering.sa/ac-maintenance-services/,
+sitelink_desc2,2,نتفق على العدد والسعر قبل نبدأ,30,35,,https://towering.sa/ac-maintenance-services/,
+sitelink,3,الأبواب والتشطيب الخفيف,23,25,,https://towering.sa/light-finishing/,
+sitelink_desc1,3,مفصلات وأبواب ولمسات دهان,25,35,,https://towering.sa/light-finishing/,
+sitelink_desc2,3,نشوف الشغل ونتفق عليه أول,25,35,,https://towering.sa/light-finishing/,
+sitelink,4,تواصل معنا,10,25,,https://towering.sa/contact-us/,
+sitelink_desc1,4,نرد عربي وEnglish,17,35,,https://towering.sa/contact-us/,
+sitelink_desc2,4,أرسل صورة العطل واسم حيّك,25,35,,https://towering.sa/contact-us/,
+callout,1,نتفق على السعر قبل نبدأ,23,25,,,
+callout,2,القطع بموافقتك المكتوبة,23,25,,,
+callout,3,فحص السخان من جهة الموية,24,25,,,
+callout,4,داخل مدينة الرياض,17,25,,,
+callout,5,للبيوت والمنشآت,15,25,,,
+callout,6,نرد عربي وEnglish,17,25,,,
+callout,7,أرسل صورة العطل واتساب,22,25,,,
+path,1,سباكة,5,15,,,
+path,2,الرياض,6,15,,,
+keyword,1,[سباك الرياض],,,,,
+keyword,2,[سباك بالرياض],,,,,
+keyword,3,"""سباك شمال الرياض""",,,,,
+keyword,4,"""شركة سباكة بالرياض""",,,,,
+keyword,5,"""فني سباكة الرياض""",,,,,
+keyword,6,"""سباك قريب مني""",,,,,
+keyword,7,"""تسريب خلاط""",,,,,
+keyword,8,"""خلاط يهرب""",,,,,
+keyword,9,"""خلاط يخر""",,,,,
+keyword,10,"""تهريب خلاط""",,,,,
+keyword,11,"""تصليح خلاط""",,,,,
+keyword,12,"""تغيير خلاط""",,,,,
+keyword,13,"""حنفية تنقط""",,,,,
+keyword,14,"""تسريب حنفية""",,,,,
+keyword,15,"""سخان يهرب موية""",,,,,
+keyword,16,"""تسريب سخان""",,,,,
+keyword,17,"""سخان يخر""",,,,,
+keyword,18,"""صمام امان السخان""",,,,,
+keyword,19,"""صيانة سخان موية""",,,,,
+keyword,20,"""صيانة سخانات الرياض""",,,,,
+keyword,21,"""تصليح سيفون""",,,,,
+keyword,22,"""سيفون يهرب""",,,,,
+keyword,23,"""تصليح شطاف""",,,,,
+keyword,24,"""تغيير لي شطاف""",,,,,
+keyword,25,"""plumber riyadh""",,,,,
+negative_phrase,1,كهرباء,,,,,electrical
+negative_phrase,2,كهربائي,,,,,electrical
+negative_phrase,3,كهربا,,,,,electrical
+negative_phrase,4,كهرباء السخان,,,,,electrical
+negative_phrase,5,كهربائي سخان,,,,,electrical
+negative_phrase,6,مقاومة سخان,,,,,electrical
+negative_phrase,7,ثرموستات,,,,,electrical
+negative_phrase,8,ترموستات,,,,,electrical
+negative_phrase,9,سخان ما يسخن,,,,,electrical
+negative_phrase,10,سخان ما يحمي,,,,,electrical
+negative_phrase,11,فيش,,,,,electrical
+negative_phrase,12,طبلون,,,,,electrical
+negative_phrase,13,قاطع,,,,,electrical
+negative_phrase,14,تماس,,,,,electrical
+negative_phrase,15,electrician,,,,,electrical
+negative_phrase,16,electrical,,,,,electrical
+negative_phrase,17,تسليك,,,,,out of scope: drains (C-10 website-only)
+negative_phrase,18,التسليك,,,,,out of scope: drains (C-10 website-only)
+negative_phrase,19,انسداد,,,,,out of scope: drains (C-10 website-only)
+negative_phrase,20,مجاري,,,,,out of scope: drains (C-10 website-only)
+negative_phrase,21,المجاري,,,,,out of scope: drains (C-10 website-only)
+negative_phrase,22,بيارة,,,,,out of scope: drains (C-10 website-only)
+negative_phrase,23,بيارات,,,,,out of scope: drains (C-10 website-only)
+negative_phrase,24,بالوعة,,,,,out of scope: drains (C-10 website-only)
+negative_phrase,25,شفط,,,,,out of scope: drains (C-10 website-only)
+negative_phrase,26,كشف تسربات,,,,,out of scope: hidden leaks
+negative_phrase,27,كشف تسريب,,,,,out of scope: hidden leaks
+negative_phrase,28,تسربات مخفية,,,,,out of scope: hidden leaks
+negative_phrase,29,جهاز كشف,,,,,out of scope: hidden leaks
+negative_phrase,30,تسربات الخزان,,,,,out of scope: hidden leaks
+negative_phrase,31,سيفون مخفي,,,,,out of scope: concealed cistern not promised (R6)
+negative_phrase,32,كرسي معلق,,,,,out of scope: concealed cistern not promised (R6)
+negative_phrase,33,تركيب سخان,,,,,out of scope: install / gas / tanks
+negative_phrase,34,سخان غاز,,,,,out of scope: install / gas / tanks
+negative_phrase,35,غاز,,,,,out of scope: install / gas / tanks
+negative_phrase,36,خزان,,,,,out of scope: install / gas / tanks
+negative_phrase,37,تنظيف خزانات,,,,,out of scope: install / gas / tanks
+negative_phrase,38,مسابح,,,,,out of scope: install / gas / tanks
+negative_phrase,39,تأسيس,,,,,out of scope: install / gas / tanks
+negative_phrase,40,تاسيس,,,,,out of scope: install / gas / tanks
+negative_phrase,41,تمديدات,,,,,out of scope: install / gas / tanks
+negative_phrase,42,مضخة,,,,,out of scope: install / gas / tanks
+negative_phrase,43,غطاس,,,,,out of scope: install / gas / tanks
+negative_phrase,44,وظائف,,,,,jobs
+negative_phrase,45,وظيفة,,,,,jobs
+negative_phrase,46,توظيف,,,,,jobs
+negative_phrase,47,راتب,,,,,jobs
+negative_phrase,48,مطلوب سباك,,,,,jobs
+negative_phrase,49,jobs,,,,,jobs
+negative_phrase,50,job,,,,,jobs
+negative_phrase,51,دورة سباكة,,,,,training
+negative_phrase,52,دورات,,,,,training
+negative_phrase,53,تدريب,,,,,training
+negative_phrase,54,كورس,,,,,training
+negative_phrase,55,تعلم,,,,,training
+negative_phrase,56,course,,,,,training
+negative_phrase,57,كيف,,,,,DIY
+negative_phrase,58,طريقة,,,,,DIY
+negative_phrase,59,طريقه,,,,,DIY
+negative_phrase,60,بنفسك,,,,,DIY
+negative_phrase,61,بنفسي,,,,,DIY
+negative_phrase,62,شرح,,,,,DIY
+negative_phrase,63,يوتيوب,,,,,DIY
+negative_phrase,64,how to,,,,,DIY
+negative_phrase,65,سعر خلاط,,,,,shopping
+negative_phrase,66,اسعار خلاطات,,,,,shopping
+negative_phrase,67,اسعار سخانات,,,,,shopping
+negative_phrase,68,محل ادوات صحية,,,,,shopping
+negative_phrase,69,قطع غيار,,,,,shopping
+negative_phrase,70,بيع,,,,,shopping
+negative_phrase,71,شراء,,,,,shopping
+negative_phrase,72,امازون,,,,,shopping
+negative_phrase,73,حراج,,,,,shopping
+negative_phrase,74,مجاني,,,,,free
+negative_phrase,75,ببلاش,,,,,free
+negative_phrase,76,جدة,,,,,other cities
+negative_phrase,77,الدمام,,,,,other cities
+negative_phrase,78,الخبر,,,,,other cities
+negative_phrase,79,مكة,,,,,other cities
+negative_phrase,80,المدينة المنورة,,,,,other cities
+negative_phrase,81,الخرج,,,,,other cities

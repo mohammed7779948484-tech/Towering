@@ -1,0 +1,524 @@
+{
+ "film": "Towering Structure day-15 (Thu 14 Jan 2027) v2 «الباب اللي يبي دفّة», 9:16 (no offer)",
+ "sample_rate": 48000,
+ "film_length_s": 23.967,
+ "film_length_rule": "VO end + 3.5 s, rounded to whole frames at 30 fps",
+ "vo_first_word_s": 0.75,
+ "vo_end_s": 20.48,
+ "end_card_from_s": 20.98,
+ "speech_seconds": 17.42,
+ "words_count": 33,
+ "words_per_second_of_speech": 1.89,
+ "voice": {
+  "name": "Ziyad - Natural Saudi Arabic",
+  "voice_id": "pNGUEZc2WLum9bjP611g",
+  "model": "eleven_v4"
+ },
+ "timing_source": "word times from an independent ElevenLabs Scribe v1 transcription of each chosen take (attached as a fresh asset), offset onto the final timeline; text = script spelling, asr = what Scribe heard",
+ "lines": [
+  {
+   "line": 1,
+   "text": "كل مرة لازم تدفّه بكتفك؟",
+   "tts_prompt": "[curious] كل مرة لازم تدفّه بكتفك؟",
+   "take": "a",
+   "take_generation_id": "M7huNzmyJBaAvvBaOVW7",
+   "source_file": "raw/L1_a_M7huNzmy.mp3",
+   "file_offset_s": 0.67,
+   "speech_start": 0.71,
+   "speech_end": 2.77,
+   "first_word_start": 0.75,
+   "last_word_end": 2.69,
+   "scribe_language_probability": 0.972,
+   "line_gain_db": 0.0
+  },
+  {
+   "line": 2,
+   "text": "غالبًا برغي بالمفصلة مرخي، أو لسان القفل نازل شوي.",
+   "tts_prompt": "[warmly] غالبًا برغي بالمفصلة مرخي، أو لسان القفل نازل شوي.",
+   "take": "a",
+   "take_generation_id": "Ge4Kz8M633LwBG9u9gWa",
+   "source_file": "raw/L2_a_Ge4Kz8M6.mp3",
+   "file_offset_s": 3.47,
+   "speech_start": 3.57,
+   "speech_end": 8.47,
+   "first_word_start": 3.67,
+   "last_word_end": 8.51,
+   "scribe_language_probability": 0.985,
+   "line_gain_db": 0.0
+  },
+  {
+   "line": 3,
+   "text": "نشدّه، ونعدّل المقبض واللسان، لين يتسكّر لحاله.",
+   "tts_prompt": "[warmly] نشدّه، ونعدّل المقبض واللسان، لين يتسكّر لحاله.",
+   "take": "a",
+   "take_generation_id": "GftHkSU7TRwdxfObKuVV",
+   "source_file": "raw/L3_a_GftHkSU7.mp3",
+   "file_offset_s": 8.93,
+   "speech_start": 8.97,
+   "speech_end": 13.49,
+   "first_word_start": 9.01,
+   "last_word_end": 13.45,
+   "scribe_language_probability": 0.883,
+   "line_gain_db": 0.0
+  },
+  {
+   "line": 4,
+   "text": "نشوف صورته، ونتفق على الشغل وسعره قبل نبدأ.",
+   "tts_prompt": "[warmly] نشوف صورته، ونتفق على الشغل وسعره قبل نبدأ.",
+   "take": "b",
+   "take_generation_id": "RgX3JMKnobXkhO84GJt3",
+   "source_file": "raw/L4_b_RgX3JMKn.mp3",
+   "file_offset_s": 14.0,
+   "speech_start": 14.04,
+   "speech_end": 17.74,
+   "first_word_start": 14.08,
+   "last_word_end": 17.7,
+   "scribe_language_probability": 0.823,
+   "line_gain_db": 0.0
+  },
+  {
+   "line": 5,
+   "text": "صوّره، وأرسله لنا واتساب.",
+   "tts_prompt": "[warmly] صوّره، وأرسله لنا واتساب.",
+   "take": "a",
+   "take_generation_id": "1In5Nve7TPcpC1mpkd6D",
+   "source_file": "raw/L5_a_1In5Nve7.mp3",
+   "file_offset_s": 18.2,
+   "speech_start": 18.24,
+   "speech_end": 20.48,
+   "first_word_start": 18.32,
+   "last_word_end": 20.48,
+   "scribe_language_probability": 0.669,
+   "line_gain_db": 0.0
+  }
+ ],
+ "words": [
+  {
+   "text": "كل",
+   "asr": "كل",
+   "start": 0.75,
+   "end": 0.95,
+   "line": 1
+  },
+  {
+   "text": "مرة",
+   "asr": "مرة",
+   "start": 1.01,
+   "end": 1.29,
+   "line": 1
+  },
+  {
+   "text": "لازم",
+   "asr": "لازم",
+   "start": 1.33,
+   "end": 1.63,
+   "line": 1
+  },
+  {
+   "text": "تدفّه",
+   "asr": "تدفعها",
+   "start": 1.67,
+   "end": 2.07,
+   "line": 1
+  },
+  {
+   "text": "بكتفك؟",
+   "asr": "بكتفك؟",
+   "start": 2.11,
+   "end": 2.69,
+   "line": 1
+  },
+  {
+   "text": "غالبًا",
+   "asr": "غالباً",
+   "start": 3.67,
+   "end": 4.31,
+   "line": 2
+  },
+  {
+   "text": "برغي",
+   "asr": "برغي",
+   "start": 4.53,
+   "end": 4.87,
+   "line": 2
+  },
+  {
+   "text": "بالمفصلة",
+   "asr": "بالمفصلة",
+   "start": 4.91,
+   "end": 5.55,
+   "line": 2
+  },
+  {
+   "text": "مرخي،",
+   "asr": "مرخي",
+   "start": 5.61,
+   "end": 6.03,
+   "line": 2
+  },
+  {
+   "text": "أو",
+   "asr": "أو",
+   "start": 6.43,
+   "end": 6.71,
+   "line": 2
+  },
+  {
+   "text": "لسان",
+   "asr": "لسان",
+   "start": 6.83,
+   "end": 7.21,
+   "line": 2
+  },
+  {
+   "text": "القفل",
+   "asr": "القفل",
+   "start": 7.23,
+   "end": 7.69,
+   "line": 2
+  },
+  {
+   "text": "نازل",
+   "asr": "نازل",
+   "start": 7.75,
+   "end": 8.09,
+   "line": 2
+  },
+  {
+   "text": "شوي.",
+   "asr": "شوي",
+   "start": 8.13,
+   "end": 8.51,
+   "line": 2
+  },
+  {
+   "text": "نشدّه،",
+   "asr": "نشده",
+   "start": 9.01,
+   "end": 9.57,
+   "line": 3
+  },
+  {
+   "text": "ونعدّل",
+   "asr": "ونعدل",
+   "start": 9.97,
+   "end": 10.45,
+   "line": 3
+  },
+  {
+   "text": "المقبض",
+   "asr": "المقبض",
+   "start": 10.53,
+   "end": 11.01,
+   "line": 3
+  },
+  {
+   "text": "واللسان،",
+   "asr": "واللسان",
+   "start": 11.05,
+   "end": 11.71,
+   "line": 3
+  },
+  {
+   "text": "لين",
+   "asr": "لين",
+   "start": 12.01,
+   "end": 12.39,
+   "line": 3
+  },
+  {
+   "text": "يتسكّر",
+   "asr": "يتسكر",
+   "start": 12.45,
+   "end": 12.97,
+   "line": 3
+  },
+  {
+   "text": "لحاله.",
+   "asr": "لحاله",
+   "start": 12.989,
+   "end": 13.45,
+   "line": 3
+  },
+  {
+   "text": "نشوف",
+   "asr": "نشوف",
+   "start": 14.08,
+   "end": 14.4,
+   "line": 4
+  },
+  {
+   "text": "صورته،",
+   "asr": "صورته",
+   "start": 14.44,
+   "end": 14.9,
+   "line": 4
+  },
+  {
+   "text": "ونتفق",
+   "asr": "ونتفق",
+   "start": 15.28,
+   "end": 15.78,
+   "line": 4
+  },
+  {
+   "text": "على",
+   "asr": "على",
+   "start": 15.86,
+   "end": 16.0,
+   "line": 4
+  },
+  {
+   "text": "الشغل",
+   "asr": "الشغل",
+   "start": 16.02,
+   "end": 16.4,
+   "line": 4
+  },
+  {
+   "text": "وسعره",
+   "asr": "وسعره",
+   "start": 16.46,
+   "end": 17.0,
+   "line": 4
+  },
+  {
+   "text": "قبل",
+   "asr": "قبل",
+   "start": 17.06,
+   "end": 17.3,
+   "line": 4
+  },
+  {
+   "text": "نبدأ.",
+   "asr": "نبدأ.",
+   "start": 17.34,
+   "end": 17.7,
+   "line": 4
+  },
+  {
+   "text": "صوّره،",
+   "asr": "صوره",
+   "start": 18.32,
+   "end": 18.74,
+   "line": 5
+  },
+  {
+   "text": "وأرسله",
+   "asr": "وأرسله",
+   "start": 19.12,
+   "end": 19.62,
+   "line": 5
+  },
+  {
+   "text": "لنا",
+   "asr": "لنا",
+   "start": 19.66,
+   "end": 19.92,
+   "line": 5
+  },
+  {
+   "text": "واتساب.",
+   "asr": "WhatsApp",
+   "start": 19.96,
+   "end": 20.48,
+   "line": 5
+  }
+ ],
+ "sfx": {
+  "door-bump": {
+   "file": "sfx/door-bump.wav",
+   "source": "raw/sfx_door-bump_a_Bho3wQgS.mp3",
+   "why_this_take": "take a: hollow knock at 0.21 s with a short bounce tail (b is 70 ms later and thinner)",
+   "duration_s": 0.446,
+   "transient_at_s": 0.032
+  },
+  "door-shove": {
+   "file": "sfx/door-shove.wav",
+   "source": "raw/sfx_door-shove_a_po9wPYvo.mp3",
+   "why_this_take": "take a: scrape then one solid latch slam, lowest centroid (1.4 kHz, most wood body)",
+   "duration_s": 0.668,
+   "transient_at_s": 0.235
+  },
+  "screwdriver": {
+   "file": "sfx/screwdriver.wav",
+   "source": "raw/sfx_screwdriver_a_a5Q7oEXn.mp3",
+   "why_this_take": "take a: six small turn transients (0.34-0.92 s), as prompted; b is one event",
+   "duration_s": 1.405,
+   "transient_at_s": 0.861
+  },
+  "metal-adjust": {
+   "file": "sfx/metal-adjust.wav",
+   "source": "raw/shared_d06_sfx_mixer-handle_b.mp3",
+   "why_this_take": "shared with day 06: one clean metal turn-click, used for the brass lever being tightened",
+   "duration_s": 1.093,
+   "transient_at_s": 0.108
+  },
+  "smooth-close": {
+   "file": "sfx/smooth-close.wav",
+   "source": "raw/sfx_smooth-close_a_U2tru9On.mp3",
+   "why_this_take": "take a: soft close with one quiet latch click (-9.6 dB peak vs -5.6 for b)",
+   "duration_s": 0.443,
+   "transient_at_s": 0.083
+  },
+  "shutter": {
+   "file": "sfx/shutter.wav",
+   "source": "raw/shared_d09_sfx_shutter_b.mp3",
+   "why_this_take": "shared with day 09",
+   "duration_s": 0.183,
+   "transient_at_s": 0.039
+  },
+  "msg-sent": {
+   "file": "sfx/msg-sent.wav",
+   "source": "raw/shared_d01_sfx_sent_b.mp3",
+   "why_this_take": "reused from day 01",
+   "duration_s": 0.233,
+   "transient_at_s": 0.034
+  },
+  "msg-received": {
+   "file": "sfx/msg-received.wav",
+   "source": "raw/shared_d01_sfx_recv_a.mp3",
+   "why_this_take": "reused from day 01",
+   "duration_s": 0.31,
+   "transient_at_s": 0.015
+  },
+  "door-close": {
+   "file": "sfx/door-close.wav",
+   "source": "raw/shared_d09_sfx_door-close_a.mp3",
+   "why_this_take": "shared with day 09: soft door close with one latch, for the door-swing wipe into the end card",
+   "duration_s": 0.62,
+   "transient_at_s": 0.152
+  },
+  "logo-sting": {
+   "file": "sfx/logo-sting.wav",
+   "source": "raw/shared_d01_sfx_sting_a.mp3",
+   "why_this_take": "reused from day 01",
+   "duration_s": 1.917,
+   "transient_at_s": 0.438
+  }
+ },
+ "sfx_cues": [
+  {
+   "t": 0.2,
+   "align": "peak",
+   "file_start_s": 0.168,
+   "sfx": "door-bump",
+   "gain_db": -9,
+   "why": "f6: the door swings shut, hits the frame and bounces back ajar (real object inside 0.3 s)"
+  },
+  {
+   "t": 3.02,
+   "align": "peak",
+   "file_start_s": 2.785,
+   "sfx": "door-shove",
+   "gain_db": -9,
+   "why": "the true-to-life moment: right after «بكتفك؟» a shoulder shoves it and the latch slams home (frame shake)"
+  },
+  {
+   "t": 8.96,
+   "align": "onset",
+   "file_start_s": 8.96,
+   "sfx": "screwdriver",
+   "gain_db": -14,
+   "tied_to": "L3 «نشدّه» start-0.05 s",
+   "why": "x-ray hinge: the screwdriver turns the screw home"
+  },
+  {
+   "t": 10.07,
+   "align": "peak",
+   "file_start_s": 9.962,
+   "sfx": "metal-adjust",
+   "gain_db": -16,
+   "tied_to": "L3 «ونعدّل» start+0.1 s",
+   "why": "the brass lever is tightened"
+  },
+  {
+   "t": 12.989,
+   "align": "peak",
+   "file_start_s": 12.906,
+   "sfx": "smooth-close",
+   "gain_db": -11,
+   "tied_to": "L3 «لحاله» start+0.0 s",
+   "why": "the door swings shut by itself and the latch clicks clean, exactly on «لحاله»"
+  },
+  {
+   "t": 18.32,
+   "align": "peak",
+   "file_start_s": 18.281,
+   "sfx": "shutter",
+   "gain_db": -12,
+   "tied_to": "L5 «صوّره» start+0.0 s",
+   "why": "viewfinder on the door, shutter on «صوّره»"
+  },
+  {
+   "t": 19.22,
+   "align": "peak",
+   "file_start_s": 19.186,
+   "sfx": "msg-sent",
+   "gain_db": -13,
+   "tied_to": "L5 «وأرسله» start+0.1 s",
+   "why": "photo flies into the chat"
+  },
+  {
+   "t": 20.63,
+   "align": "peak",
+   "file_start_s": 20.615,
+   "sfx": "msg-received",
+   "gain_db": -15,
+   "why": "reply bubble (phone on screen)"
+  },
+  {
+   "t": 21.03,
+   "align": "peak",
+   "file_start_s": 20.878,
+   "sfx": "door-close",
+   "gain_db": -15,
+   "why": "the door swings shut across frame: its dark side becomes the end card"
+  },
+  {
+   "t": 21.48,
+   "align": "peak",
+   "file_start_s": 21.042,
+   "sfx": "logo-sting",
+   "gain_db": -7,
+   "why": "logo in"
+  }
+ ],
+ "music": {
+  "file": "music.wav",
+  "ducked_file": "music-ducked.wav",
+  "source": "raw/music_a_EzusUGXB.mp3",
+  "why_this_take": "one take (budget): plucked oud and muted nylon guitar, fingertip darbuka, shaker; steady (LRA 3.7 LU, -13 to -17 dB per second)",
+  "enters_at_s": 2.667,
+  "content_start_in_take_s": 0.0,
+  "take_natural_end_s": 20.9,
+  "muffled_until_s": null,
+  "gain_under_vo_db": -12.42,
+  "gain_between_lines_db": -8.42,
+  "per_line_gain_db": null,
+  "gain_end_card_db": -7.42,
+  "target_voice_over_music_db": 15,
+  "measured_voice_over_music_db": {
+   "L1": 50.6,
+   "L2": 15.4,
+   "L3": 14.4,
+   "L4": 15.2,
+   "L5": 15.7
+  }
+ },
+ "room_tone": null,
+ "loudness": {
+  "mix_integrated_lufs": -13.9,
+  "mix_true_peak_dbtp": -2.2,
+  "mix_lra_lu": 3.3,
+  "recipe": "mix-preview = (vo.wav + music-ducked.wav + sfx-bus.wav) * mix_gain_db, then limiter at -1.6 dBFS",
+  "mix_gain_db": -0.7,
+  "vo_stem_lufs": -16.0
+ },
+ "notes": [
+  "VO rewritten so it does not read the on-screen text. Anchor map: «ما يتسكّر/بدفّة» -> L1 «تدفّه بكتفك» (the shove lands after the question, not on a word); «غالبًا» unchanged; «مفصلة» -> L2 «بالمفصلة»; «أو لسان» unchanged; «نشد» -> L3 «نشدّه»; «ونضبط» -> L3 «ونعدّل»; «لين يتسكّر» unchanged; «بدون» -> L3 «لحاله» (latch click); «ونتفق», «قبل» in L4; «صوّر» -> L5 «صوّره»; «وأرسله», «واتساب» unchanged.",
+  "L4 says the required scope line «نتفق على الشغل وسعره قبل نبدأ» and adds «نشوف صورته» first (single services are quoted after seeing photos). The storyboard's S4 on-screen text is the same phrase, so the motion team should change S4's type (for example «السعر قبل الشغل» or «من الصورة نعرف الشغل») to keep the voice from reading the screen.",
+  "Scribe wrote L1's «تدفّه» as «تدفعها». In Arabic دفع also means push, so the meaning holds, but the owner should hear it once.",
+  "No offer, no price; hinge, handle and latch only; no locksmithing, no smart locks, nothing electrical."
+ ]
+}

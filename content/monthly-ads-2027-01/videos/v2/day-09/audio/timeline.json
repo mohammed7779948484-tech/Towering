@@ -1,0 +1,563 @@
+{
+ "film": "Towering Structure day-09 (Fri 8 Jan 2027) v2 «تقرير بالصور», 9:16 (no offer)",
+ "sample_rate": 48000,
+ "film_length_s": 24.1,
+ "film_length_rule": "VO end + 3.5 s, rounded to whole frames at 30 fps",
+ "vo_first_word_s": 0.85,
+ "vo_end_s": 20.61,
+ "end_card_from_s": 21.11,
+ "speech_seconds": 16.8,
+ "words_count": 37,
+ "words_per_second_of_speech": 2.2,
+ "voice": {
+  "name": "Ziyad - Natural Saudi Arabic",
+  "voice_id": "pNGUEZc2WLum9bjP611g",
+  "model": "eleven_v4"
+ },
+ "timing_source": "word times from an independent ElevenLabs Scribe v1 transcription of each chosen take (attached as a fresh asset), offset onto the final timeline; text = script spelling, asr = what Scribe heard",
+ "lines": [
+  {
+   "line": 1,
+   "text": "الفني طلع… وش تعرف عن اللي سوّاه؟",
+   "tts_prompt": "[warmly] الفني طلع… [curious] وش تعرف عن اللي سوّاه؟",
+   "take": "b",
+   "take_generation_id": "N8Q6H2kFslyNLgMGZi3D",
+   "source_file": "raw/L1_b_N8Q6H2kF.mp3",
+   "file_offset_s": 0.77,
+   "speech_start": 0.81,
+   "speech_end": 3.61,
+   "first_word_start": 0.85,
+   "last_word_end": 3.47,
+   "scribe_language_probability": 0.979,
+   "line_gain_db": 0.0
+  },
+  {
+   "line": 2,
+   "text": "بعد زيارة الشتاء، يوصلك تقرير بالصور: وش سوّينا بالضبط،",
+   "tts_prompt": "[warmly] بعد زيارة الشتاء، يوصلك تقرير بالصور: وش سوّينا بالضبط،",
+   "take": "v2 a",
+   "take_generation_id": "fRC2f1FOTlVxpFT3CQ4X",
+   "source_file": "raw/L2v2_a_fRC2f1FO.mp3",
+   "file_offset_s": 4.04,
+   "speech_start": 4.06,
+   "speech_end": 8.72,
+   "first_word_start": 4.14,
+   "last_word_end": 8.72,
+   "scribe_language_probability": 0.978,
+   "line_gain_db": 0.0
+  },
+  {
+   "line": 3,
+   "text": "وكل شي انتبه له الفني.",
+   "tts_prompt": "[warmly] وكل شي انتبه له الفني.",
+   "take": "b",
+   "take_generation_id": "jrEJKuApGWeq4YOzJFdb",
+   "source_file": "raw/L3_b_jrEJKuAp.mp3",
+   "file_offset_s": 9.65,
+   "speech_start": 9.67,
+   "speech_end": 11.73,
+   "first_word_start": 9.71,
+   "last_word_end": 11.75,
+   "scribe_language_probability": 0.947,
+   "line_gain_db": 0.0
+  },
+  {
+   "line": 4,
+   "text": "ولو يبي قطعة؟ نرسل لك صورتها… والقرار لك.",
+   "tts_prompt": "[warmly] ولو يبي قطعة؟ نرسل لك صورتها… والقرار لك.",
+   "take": "b",
+   "take_generation_id": "YunYPp5GMCYZvIqcw2Kn",
+   "source_file": "raw/L4_b_YunYPp5G.mp3",
+   "file_offset_s": 12.7,
+   "speech_start": 12.78,
+   "speech_end": 16.32,
+   "first_word_start": 12.8,
+   "last_word_end": 16.26,
+   "scribe_language_probability": 0.978,
+   "line_gain_db": 0.0
+  },
+  {
+   "line": 5,
+   "text": "فيه شي محيّرك بالبيت؟ صوّره، وأرسله لنا واتساب.",
+   "tts_prompt": "[warmly] فيه شي محيّرك بالبيت؟ صوّره، وأرسله لنا واتساب.",
+   "take": "b",
+   "take_generation_id": "5C3sBG2JLt4HlSzjA99w",
+   "source_file": "raw/L5_b_5C3sBG2J.mp3",
+   "file_offset_s": 16.83,
+   "speech_start": 16.87,
+   "speech_end": 20.61,
+   "first_word_start": 16.91,
+   "last_word_end": 20.61,
+   "scribe_language_probability": 0.981,
+   "line_gain_db": 0.0
+  }
+ ],
+ "words": [
+  {
+   "text": "الفني",
+   "asr": "الفني",
+   "start": 0.85,
+   "end": 1.27,
+   "line": 1
+  },
+  {
+   "text": "طلع…",
+   "asr": "طلع.",
+   "start": 1.39,
+   "end": 1.77,
+   "line": 1
+  },
+  {
+   "text": "وش",
+   "asr": "وش",
+   "start": 2.25,
+   "end": 2.41,
+   "line": 1
+  },
+  {
+   "text": "تعرف",
+   "asr": "تعرف",
+   "start": 2.45,
+   "end": 2.75,
+   "line": 1
+  },
+  {
+   "text": "عن",
+   "asr": "عن",
+   "start": 2.79,
+   "end": 2.89,
+   "line": 1
+  },
+  {
+   "text": "اللي",
+   "asr": "اللي",
+   "start": 2.95,
+   "end": 3.07,
+   "line": 1
+  },
+  {
+   "text": "سوّاه؟",
+   "asr": "سواه؟",
+   "start": 3.13,
+   "end": 3.47,
+   "line": 1
+  },
+  {
+   "text": "بعد",
+   "asr": "بعد",
+   "start": 4.14,
+   "end": 4.44,
+   "line": 2
+  },
+  {
+   "text": "زيارة",
+   "asr": "زيارة",
+   "start": 4.48,
+   "end": 4.88,
+   "line": 2
+  },
+  {
+   "text": "الشتاء،",
+   "asr": "الشتاء",
+   "start": 4.9,
+   "end": 5.42,
+   "line": 2
+  },
+  {
+   "text": "يوصلك",
+   "asr": "يوصلك",
+   "start": 5.82,
+   "end": 6.24,
+   "line": 2
+  },
+  {
+   "text": "تقرير",
+   "asr": "تقرير",
+   "start": 6.28,
+   "end": 6.68,
+   "line": 2
+  },
+  {
+   "text": "بالصور:",
+   "asr": "بالصور.",
+   "start": 6.74,
+   "end": 7.26,
+   "line": 2
+  },
+  {
+   "text": "وش",
+   "asr": "وش",
+   "start": 7.58,
+   "end": 7.72,
+   "line": 2
+  },
+  {
+   "text": "سوّينا",
+   "asr": "سوينا",
+   "start": 7.78,
+   "end": 8.2,
+   "line": 2
+  },
+  {
+   "text": "بالضبط،",
+   "asr": "بالضبط؟",
+   "start": 8.24,
+   "end": 8.72,
+   "line": 2
+  },
+  {
+   "text": "وكل",
+   "asr": "وكل",
+   "start": 9.71,
+   "end": 10.13,
+   "line": 3
+  },
+  {
+   "text": "شي",
+   "asr": "شيء",
+   "start": 10.23,
+   "end": 10.51,
+   "line": 3
+  },
+  {
+   "text": "انتبه",
+   "asr": "انتبه",
+   "start": 10.57,
+   "end": 11.05,
+   "line": 3
+  },
+  {
+   "text": "له",
+   "asr": "له",
+   "start": 11.09,
+   "end": 11.23,
+   "line": 3
+  },
+  {
+   "text": "الفني.",
+   "asr": "الفني",
+   "start": 11.25,
+   "end": 11.75,
+   "line": 3
+  },
+  {
+   "text": "ولو",
+   "asr": "ولو",
+   "start": 12.8,
+   "end": 13.0,
+   "line": 4
+  },
+  {
+   "text": "يبي",
+   "asr": "يبي",
+   "start": 13.04,
+   "end": 13.26,
+   "line": 4
+  },
+  {
+   "text": "قطعة؟",
+   "asr": "قطعة",
+   "start": 13.3,
+   "end": 13.66,
+   "line": 4
+  },
+  {
+   "text": "نرسل",
+   "asr": "نرسل",
+   "start": 14.04,
+   "end": 14.36,
+   "line": 4
+  },
+  {
+   "text": "لك",
+   "asr": "لك",
+   "start": 14.4,
+   "end": 14.52,
+   "line": 4
+  },
+  {
+   "text": "صورتها…",
+   "asr": "صورتها",
+   "start": 14.56,
+   "end": 15.08,
+   "line": 4
+  },
+  {
+   "text": "والقرار",
+   "asr": "والقرار",
+   "start": 15.42,
+   "end": 15.94,
+   "line": 4
+  },
+  {
+   "text": "لك.",
+   "asr": "لك",
+   "start": 16.0,
+   "end": 16.26,
+   "line": 4
+  },
+  {
+   "text": "فيه",
+   "asr": "في",
+   "start": 16.91,
+   "end": 17.03,
+   "line": 5
+  },
+  {
+   "text": "شي",
+   "asr": "شي",
+   "start": 17.09,
+   "end": 17.27,
+   "line": 5
+  },
+  {
+   "text": "محيّرك",
+   "asr": "محيرك",
+   "start": 17.31,
+   "end": 17.77,
+   "line": 5
+  },
+  {
+   "text": "بالبيت؟",
+   "asr": "بالبيت؟",
+   "start": 17.81,
+   "end": 18.27,
+   "line": 5
+  },
+  {
+   "text": "صوّره،",
+   "asr": "صوره",
+   "start": 18.69,
+   "end": 19.07,
+   "line": 5
+  },
+  {
+   "text": "وأرسله",
+   "asr": "وأرسله",
+   "start": 19.39,
+   "end": 19.85,
+   "line": 5
+  },
+  {
+   "text": "لنا",
+   "asr": "لنا",
+   "start": 19.89,
+   "end": 20.07,
+   "line": 5
+  },
+  {
+   "text": "واتساب.",
+   "asr": "WhatsApp.",
+   "start": 20.11,
+   "end": 20.61,
+   "line": 5
+  }
+ ],
+ "sfx": {
+  "door-close": {
+   "file": "sfx/door-close.wav",
+   "source": "raw/sfx_door-close_a.mp3",
+   "why_this_take": "take a: soft close with one latch transient, warmer (1.1 kHz centroid)",
+   "duration_s": 0.62,
+   "transient_at_s": 0.152
+  },
+  "toolbox-clack": {
+   "file": "sfx/toolbox-clack.wav",
+   "source": "raw/shared_d01_sfx_latch_b.mp3",
+   "why_this_take": "day-01 toolbox latch, low-passed: the technician's box outside the door",
+   "duration_s": 1.009,
+   "transient_at_s": 0.287,
+   "processing": "lowpass=f=1500"
+  },
+  "phone-buzz": {
+   "file": "sfx/phone-buzz.wav",
+   "source": "raw/sfx_phone-buzz_a.mp3",
+   "why_this_take": "take a: buzz starts at once (b starts 0.11 s late)",
+   "duration_s": 1.182,
+   "transient_at_s": 0.698
+  },
+  "cloth-wipe": {
+   "file": "sfx/cloth-wipe.wav",
+   "source": "raw/sfx_cloth-wipe_b.mp3",
+   "why_this_take": "take b: several soft swishes (a is one burst)",
+   "duration_s": 1.669,
+   "transient_at_s": 0.854
+  },
+  "panel-close": {
+   "file": "sfx/panel-close.wav",
+   "source": "raw/shared_d03_sfx_panel-close_a.mp3",
+   "why_this_take": "shared with day 03 (generated there): AC front panel snapping shut",
+   "duration_s": 0.443,
+   "transient_at_s": 0.054
+  },
+  "shutter": {
+   "file": "sfx/shutter.wav",
+   "source": "raw/sfx_shutter_b.mp3",
+   "why_this_take": "take b: full 86 ms shutter (a is a faint 40 ms tick)",
+   "duration_s": 0.183,
+   "transient_at_s": 0.039
+  },
+  "msg-sent": {
+   "file": "sfx/msg-sent.wav",
+   "source": "raw/shared_d01_sfx_sent_b.mp3",
+   "why_this_take": "reused from day 01",
+   "duration_s": 0.233,
+   "transient_at_s": 0.034
+  },
+  "msg-received": {
+   "file": "sfx/msg-received.wav",
+   "source": "raw/shared_d01_sfx_recv_a.mp3",
+   "why_this_take": "reused from day 01",
+   "duration_s": 0.31,
+   "transient_at_s": 0.015
+  },
+  "logo-sting": {
+   "file": "sfx/logo-sting.wav",
+   "source": "raw/shared_d01_sfx_sting_a.mp3",
+   "why_this_take": "reused from day 01",
+   "duration_s": 1.917,
+   "transient_at_s": 0.438
+  }
+ },
+ "sfx_cues": [
+  {
+   "t": 0.2,
+   "align": "peak",
+   "file_start_s": 0.048,
+   "sfx": "door-close",
+   "gain_db": -10,
+   "why": "f6: the majlis door shuts behind the technician"
+  },
+  {
+   "t": 0.32,
+   "align": "peak",
+   "file_start_s": 0.033,
+   "sfx": "toolbox-clack",
+   "gain_db": -22,
+   "why": "toolbox clacks outside, muffled"
+  },
+  {
+   "t": 0.47,
+   "align": "onset",
+   "file_start_s": 0.47,
+   "sfx": "phone-buzz",
+   "gain_db": -12,
+   "why": "f14: phone buzzes on the cushion, notification card slides down"
+  },
+  {
+   "t": 6.28,
+   "align": "peak",
+   "file_start_s": 6.265,
+   "sfx": "msg-received",
+   "gain_db": -15,
+   "tied_to": "L2 «تقرير» start+0.0 s",
+   "why": "photo bubble 1 (the mixer) slides in on «تقرير»"
+  },
+  {
+   "t": 7.78,
+   "align": "onset",
+   "file_start_s": 7.78,
+   "sfx": "cloth-wipe",
+   "gain_db": -13,
+   "tied_to": "L2 «سوّينا» start+0.0 s",
+   "why": "DIVE 1 into the bathroom photo: a cloth wipes the dry mixer"
+  },
+  {
+   "t": 9.17,
+   "align": "peak",
+   "file_start_s": 9.116,
+   "sfx": "panel-close",
+   "gain_db": -14,
+   "why": "pull out; bubble 2 is the clean AC filter: the panel snaps shut"
+  },
+  {
+   "t": 10.57,
+   "align": "peak",
+   "file_start_s": 10.555,
+   "sfx": "msg-received",
+   "gain_db": -18,
+   "tied_to": "L3 «انتبه» start+0.0 s",
+   "why": "bubble 3: the technician's note on the heater valve"
+  },
+  {
+   "t": 13.35,
+   "align": "peak",
+   "file_start_s": 13.335,
+   "sfx": "msg-received",
+   "gain_db": -19,
+   "tied_to": "L4 «قطعة» start+0.05 s",
+   "why": "bubble 4: «تبديله يبي قطعة…» (kept quiet: third ping)"
+  },
+  {
+   "t": 15.42,
+   "align": "peak",
+   "file_start_s": 15.386,
+   "sfx": "msg-sent",
+   "gain_db": -14,
+   "tied_to": "L4 «والقرار» start+0.0 s",
+   "why": "customer's reply «تمام، بشوف وأرد عليكم» sent on «والقرار»"
+  },
+  {
+   "t": 18.69,
+   "align": "peak",
+   "file_start_s": 18.651,
+   "sfx": "shutter",
+   "gain_db": -11,
+   "tied_to": "L5 «صوّره» start+0.0 s",
+   "why": "viewfinder on the crooked cupboard door, shutter on «صوّره»"
+  },
+  {
+   "t": 19.49,
+   "align": "peak",
+   "file_start_s": 19.456,
+   "sfx": "msg-sent",
+   "gain_db": -13,
+   "tied_to": "L5 «وأرسله» start+0.1 s",
+   "why": "photo flies into the chat on «وأرسله»"
+  },
+  {
+   "t": 21.41,
+   "align": "peak",
+   "file_start_s": 20.972,
+   "sfx": "logo-sting",
+   "gain_db": -8,
+   "why": "end card / logo in"
+  }
+ ],
+ "music": {
+  "file": "music.wav",
+  "ducked_file": "music-ducked.wav",
+  "source": "raw/music_a.mp3",
+  "why_this_take": "take a: steadier level (-12 to -15 dB per second) than b (-11 to -18), so the voice margin stays even; LRA 5.0 vs 4.3 is close",
+  "enters_at_s": 3.76,
+  "content_start_in_take_s": 1.06,
+  "take_natural_end_s": 21.0,
+  "gain_under_vo_db": -13.67,
+  "gain_between_lines_db": -9.67,
+  "gain_end_card_db": -8.67,
+  "target_voice_over_music_db": 15,
+  "measured_voice_over_music_db": {
+   "L1": null,
+   "L2": 14.8,
+   "L3": 15.1,
+   "L4": 14.7,
+   "L5": 16.2
+  }
+ },
+ "room_tone": null,
+ "loudness": {
+  "mix_integrated_lufs": -14.0,
+  "mix_true_peak_dbtp": -2.0,
+  "mix_lra_lu": 3.2,
+  "recipe": "mix-preview = (vo.wav + music-ducked.wav + sfx-bus.wav) * mix_gain_db, then limiter at -1.6 dBFS",
+  "mix_gain_db": -0.4,
+  "vo_stem_lufs": -16.0
+ },
+ "notes": [
+  "VO reworded so it does not read the on-screen text. Anchor map: «وش بقى» -> L1 «وش»; «تقرير» unchanged (L2); «انسوّى» -> L2 «سوّينا»; «لاحظ» -> L3 «انتبه»; «الفني» unchanged (L3 end); «قطعة», «والقرار» unchanged (L4), «لك» = last word of L4 (index 7); L5 order changed: «محيّرك» now comes before «صوّره», then «وأرسله», «واتساب».",
+  "L2 ties the photo report to the winter visit («بعد زيارة الشتاء، يوصلك تقرير بالصور»), the only case where the report is confirmed. No price, no offer terms. The owner should confirm it is fine to name the winter visit on 8 Jan, after the offer closes on 7 Jan (visits run until 21 Jan).",
+  "L2 was regenerated once with new wording: Scribe heard the first wording «وش انسوّى» as «وش نسوي» (\"what do we do\"), which changes the meaning. Both first takes are kept in raw/ (L2_a, L2_b).",
+  "Dive gaps: 0.95 s before L3 and 1.05 s before L4, filled by the cloth wipe, the AC panel and the music lifting about 4 dB. No whooshes, roof wind, typing or ring-draw sounds were made.",
+  "No offer and no price anywhere (day 09 is after 7 Jan)."
+ ]
+}

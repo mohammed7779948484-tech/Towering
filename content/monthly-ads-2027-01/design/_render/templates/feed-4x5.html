@@ -1,0 +1,49 @@
+<!doctype html>
+<!-- Template: feed 4:5 offer-scope card ("what the visit includes"), no price badge.
+     Fill with feed-4x5.json. Items follow the brochure look: navy rows with orange numbered tags.
+     Use for the winter visit scope on days 1-8 only (ad rule R3); price stays in the caption. -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="render-size" content="1080x1350">
+<link rel="stylesheet" href="brand.css">
+<style>
+  .tw-canvas { background: var(--white); color: var(--ink); display: flex; flex-direction: column; }
+  .head { background: var(--navy); color: var(--white); padding: 70px 72px 64px; position: relative; overflow: hidden; }
+  .head .arc { position: absolute; width: 520px; height: 520px; left: -220px; top: -260px; border-radius: 50%; border: 36px solid var(--orange); }
+  .head .kicker { font-weight: 600; font-size: var(--fs-small); color: var(--orange-soft); margin: 0 0 14px; position: relative; }
+  .head h1 { font-weight: 700; font-size: 84px; line-height: 1.25; margin: 0; position: relative; max-width: 900px; }
+  .list { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 30px; padding: 48px 72px; }
+  .item { display: flex; align-items: flex-start; gap: 30px; }
+  .num { flex: none; width: 92px; height: 92px; border-radius: 22px; background: var(--orange); color: var(--white);
+         font-weight: 700; font-size: 50px; display: flex; align-items: center; justify-content: center; }
+  .txt { display: flex; flex-direction: column; gap: 6px; padding-top: 4px; }
+  .txt b { font-weight: 700; font-size: 50px; line-height: 1.3; color: var(--navy); }
+  .txt span { font-weight: 400; font-size: 32px; line-height: 1.5; color: var(--muted); }
+  .note { margin: 0 72px; padding: 22px 28px; border-radius: 20px; background: var(--mist); font-weight: 500; font-size: 30px; line-height: 1.5; color: var(--navy); }
+  .foot { display: flex; align-items: center; justify-content: space-between; padding: 36px 72px 54px; }
+  .foot .chips { display: flex; gap: 16px; }
+  .chip { font-weight: 600; font-size: 30px; padding: 12px 26px; border-radius: 999px; border: 3px solid var(--navy); color: var(--navy); }
+  .logo { height: 96px; width: auto; }
+</style>
+</head>
+<body>
+<div class="tw-canvas ar">
+  <div class="head">
+    <div class="arc" data-allow-bleed></div>
+    <p class="kicker">{{kicker}}</p>
+    <h1 data-fit>{{title}}</h1>
+  </div>
+  <div class="list">
+    <div class="item"><div class="num">١</div><div class="txt"><b>{{item1}}</b><span>{{item1_detail}}</span></div></div>
+    <div class="item"><div class="num">٢</div><div class="txt"><b>{{item2}}</b><span>{{item2_detail}}</span></div></div>
+    <div class="item"><div class="num">٣</div><div class="txt"><b>{{item3}}</b><span>{{item3_detail}}</span></div></div>
+  </div>
+  <p class="note">{{note}}</p>
+  <div class="foot">
+    <div class="chips"><span class="chip">{{chip1}}</span><span class="chip">{{chip2}}</span></div>
+    <img class="logo" src="{{BRAND}}/towering-logo-color-cropped.png" alt="">
+  </div>
+</div>
+</body>
+</html>

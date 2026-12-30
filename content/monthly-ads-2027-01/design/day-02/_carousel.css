@@ -1,0 +1,75 @@
+/* Day 02 carousel system (1080x1350, 7 cards).
+   Visual thread: one orange line at the same height (y=450) on every card, running edge to edge,
+   with a "station" disc on it. Swiping reads as one continuous line from cover to CTA.
+   Brand tokens come from brand.css (injected by render.mjs). */
+.card { position: absolute; inset: 0; }
+.card.light { background: var(--white); color: var(--ink); }
+.card.mist  { background: var(--mist); color: var(--ink); }
+.card.dark  { background: linear-gradient(160deg, var(--navy-soft) 0%, var(--navy) 45%, var(--navy-deep) 100%); color: var(--white); }
+
+/* the thread */
+.thread { position: absolute; left: 0; right: 0; top: 447px; height: 6px; background: var(--orange); }
+.dark .thread { background: var(--orange); }
+.thread.end { left: auto; right: 0; width: 600px; }        /* final card: line arrives and stops at the CTA disc */
+
+/* the station on the thread */
+.station { position: absolute; right: 72px; top: 250px; width: 400px; height: 400px; border-radius: 50%;
+           display: flex; align-items: center; justify-content: center; background: var(--mist); }
+.mist .station { background: var(--white); }
+.dark .station { background: var(--navy-soft); box-shadow: 0 0 0 14px rgba(255,255,255,.05); }
+.station.small { width: 200px; height: 200px; top: 350px; right: 172px; }
+.station.cta { background: var(--orange); box-shadow: 0 0 0 18px rgba(255,255,255,.07); }
+.station svg { width: 64%; height: 64%; display: block; }
+.station.small svg { width: 56%; height: 56%; }
+.tag { position: absolute; top: 18px; right: 18px; width: 92px; height: 92px; border-radius: 24px; background: var(--orange); color: var(--white);
+       font-weight: 700; font-size: 52px; line-height: 1; display: flex; align-items: center; justify-content: center; }
+
+/* header */
+.top { position: absolute; top: 64px; left: 72px; right: 72px; display: flex; align-items: center; justify-content: space-between; }
+.kicker { font-weight: 600; font-size: 30px; line-height: 1.3; color: var(--navy); display: flex; align-items: center; gap: 14px; }
+.kicker::before { content: ""; width: 14px; height: 14px; border-radius: 50%; background: var(--orange); flex: none; }
+.dark .kicker { color: var(--orange-soft); }
+.count { font-weight: 500; font-size: 28px; line-height: 1.3; color: var(--muted); }
+.dark .count { color: rgba(255,255,255,.6); }
+
+/* text block */
+.body { position: absolute; top: 712px; right: 72px; left: 72px; display: flex; flex-direction: column; gap: 22px; }
+.body.after-small { top: 596px; }
+.eyebrow { margin: 0; font-weight: 600; font-size: 32px; line-height: 1.35; color: var(--orange); }
+.dark .eyebrow { color: var(--orange-soft); }
+h1 { margin: 0; font-weight: 700; font-size: 84px; line-height: 1.28; color: var(--navy); max-height: 240px; }
+.dark h1 { color: var(--white); }
+h1 em { font-style: normal; color: var(--orange); }
+.lead { margin: 0; font-weight: 400; font-size: 40px; line-height: 1.55; color: var(--muted); max-width: 900px; }
+.dark .lead { color: rgba(255,255,255,.82); }
+.chips { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 6px; }
+.chip { font-weight: 600; font-size: 30px; line-height: 1.3; padding: 12px 26px; border-radius: 999px; background: var(--mist); color: var(--navy); }
+.mist .chip { background: var(--white); }
+
+/* exclusion list */
+.xlist { list-style: none; margin: 4px 0 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.xlist li { display: flex; align-items: center; gap: 22px; font-weight: 500; font-size: 38px; line-height: 1.4; color: var(--ink); }
+.xlist li i { flex: none; width: 46px; height: 46px; border-radius: 50%; background: #D5DEE8; position: relative; }
+.xlist li i::before, .xlist li i::after { content: ""; position: absolute; left: 12px; right: 12px; top: 21px; height: 4px; border-radius: 2px; background: var(--navy); }
+.xlist li i::before { transform: rotate(45deg); }
+.xlist li i::after  { transform: rotate(-45deg); }
+.note { margin: 8px 0 0; padding: 20px 28px; border-radius: 20px; background: var(--white); border-right: 8px solid var(--orange);
+        font-weight: 500; font-size: 32px; line-height: 1.5; color: var(--navy); }
+
+/* CTA */
+.cta { align-self: flex-start; display: inline-flex; align-items: center; gap: 16px; padding: 20px 36px; border-radius: 999px;
+       background: var(--orange); color: var(--white); font-weight: 700; font-size: 38px; line-height: 1.25; }
+.cta small { font-weight: 500; font-size: 30px; opacity: .9; }
+.fine { margin: 6px 0 0; font-weight: 500; font-size: 27px; line-height: 1.55; color: rgba(255,255,255,.66); max-width: 860px; }
+
+/* footer */
+.foot { position: absolute; left: 72px; right: 72px; bottom: 60px; display: flex; align-items: center; justify-content: space-between; }
+.dots { display: flex; gap: 12px; align-items: center; }
+.dots b { width: 14px; height: 14px; border-radius: 7px; background: rgba(20,56,92,.22); display: block; }
+.dots b.on { width: 46px; background: var(--orange); }
+.dark .dots b { background: rgba(255,255,255,.28); }
+.dark .dots b.on { background: var(--orange); }
+.swipe { font-weight: 600; font-size: 28px; line-height: 1.3; color: rgba(255,255,255,.75); margin-right: 22px; }
+.foot .r { display: flex; align-items: center; }
+.logo { height: 84px; width: auto; display: block; }
+.logo.mono { height: 92px; }

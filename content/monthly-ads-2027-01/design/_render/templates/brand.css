@@ -1,0 +1,54 @@
+/* Towering Structure ad tokens and base. Injected by render.mjs into every page;
+   templates also <link> it so they preview in a normal browser.
+   Colours sampled from the logo (company/brand.md): confirm official values with the owner. */
+:root {
+  --navy: #14385C;
+  --navy-deep: #0C2440;
+  --navy-soft: #1E4A75;
+  --orange: #DB5224;
+  --orange-soft: #F3B79F;
+  --white: #FFFFFF;
+  --mist: #EEF2F6;
+  --ink: #0F2238;
+  --muted: #5A6B7D;
+
+  --font: "IBM Plex Sans Arabic", "Noto Sans Arabic", sans-serif;
+
+  /* type scale for a 1080px-wide canvas */
+  --fs-display: 116px;
+  --fs-h1: 92px;
+  --fs-h2: 64px;
+  --fs-body: 42px;
+  --fs-small: 32px;
+  --fs-micro: 26px;
+
+  --radius: 28px;
+  --gap: 32px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  width: 100vw; height: 100vh; overflow: hidden;
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+body { direction: rtl; }
+
+/* Arabic text never gets letter-spacing (it breaks joining). */
+.ar { letter-spacing: 0; font-feature-settings: "kern", "liga", "calt"; }
+.en { direction: ltr; unicode-bidi: isolate; }
+
+.tw-canvas { position: relative; width: 100vw; height: 100vh; overflow: hidden; }
+.tw-navy { background: var(--navy); color: var(--white); }
+.tw-white { background: var(--white); color: var(--ink); }
+.tw-accent { color: var(--orange); }
+.tw-bar { display: block; width: 120px; height: 12px; border-radius: 6px; background: var(--orange); }
+.tw-pill {
+  display: inline-flex; align-items: center; gap: 14px;
+  padding: 14px 30px; border-radius: 999px;
+  font-weight: 600; font-size: var(--fs-small); line-height: 1.2;
+}
+.tw-pill--orange { background: var(--orange); color: var(--white); }
+.tw-pill--line { border: 3px solid currentColor; }

@@ -1,0 +1,482 @@
+{
+ "film": "Towering Structure day-01 (31 Dec 2026) v2, 9:16",
+ "sample_rate": 48000,
+ "film_length_s": 25.0,
+ "vo_first_word_s": 0.25,
+ "vo_end_s": 21.46,
+ "end_card_from_s": 21.96,
+ "voice": {
+  "name": "Ziyad - Natural Saudi Arabic",
+  "voice_id": "pNGUEZc2WLum9bjP611g",
+  "model": "eleven_v4",
+  "tag": "[warmly]"
+ },
+ "timing_source": "word times from an independent ElevenLabs Scribe transcription of each chosen take, offset onto the final timeline; text field is the script spelling",
+ "lines": [
+  {
+   "line": 1,
+   "text": "آخر يوم بالسنة… وللحين الحنفية اللي قلت عنها بعدين تنقّط؟",
+   "take_generation_id": "L4XWiifjIOK2m8YLCnXt",
+   "source_file": "raw/L1_b_L4XWiifj.mp3",
+   "file_offset_s": 0.13,
+   "speech_start": 0.15,
+   "speech_end": 5.27,
+   "first_word_start": 0.25,
+   "last_word_end": 5.21
+  },
+  {
+   "line": 2,
+   "text": "زيارة وحدة تخلّص لك قائمة بعدين: ثلاث إصلاحات صغيرة، وغسيل لين أربع مكيفات، وفحص للسباكة والسخان.",
+   "take_generation_id": "lvGxz74fBYGizyNXFzgV",
+   "source_file": "raw/L2_b_lvGxz74f.mp3",
+   "file_offset_s": 5.62,
+   "speech_start": 5.72,
+   "speech_end": 13.94,
+   "first_word_start": 5.8,
+   "last_word_end": 13.92
+  },
+  {
+   "line": 3,
+   "text": "قبل نجيك نأكد لك وش ينصلح، والقطع بموافقتك المكتوبة.",
+   "take_generation_id": "WNNeS8PSrFCz8C3THZOu",
+   "source_file": "raw/L3_b_WNNeS8PS.mp3",
+   "file_offset_s": 14.32,
+   "speech_start": 14.34,
+   "speech_end": 18.8,
+   "first_word_start": 14.42,
+   "last_word_end": 18.76
+  },
+  {
+   "line": 4,
+   "text": "صوّرها وأرسلها لنا واتساب.",
+   "take_generation_id": "8W9neiaNIRQhmSuRCKSg",
+   "source_file": "raw/L4_b_8W9neiaN.mp3",
+   "file_offset_s": 19.28,
+   "speech_start": 19.3,
+   "speech_end": 21.46,
+   "first_word_start": 19.38,
+   "last_word_end": 21.46
+  }
+ ],
+ "words": [
+  {
+   "text": "آخر",
+   "asr": "آخر",
+   "start": 0.25,
+   "end": 0.59,
+   "line": 1
+  },
+  {
+   "text": "يوم",
+   "asr": "يوم",
+   "start": 0.65,
+   "end": 0.87,
+   "line": 1
+  },
+  {
+   "text": "بالسنة…",
+   "asr": "بالسنة.",
+   "start": 0.91,
+   "end": 1.39,
+   "line": 1
+  },
+  {
+   "text": "وللحين",
+   "asr": "وللحين",
+   "start": 1.99,
+   "end": 2.65,
+   "line": 1
+  },
+  {
+   "text": "الحنفية",
+   "asr": "الحنفية",
+   "start": 2.79,
+   "end": 3.35,
+   "line": 1
+  },
+  {
+   "text": "اللي",
+   "asr": "اللي",
+   "start": 3.37,
+   "end": 3.51,
+   "line": 1
+  },
+  {
+   "text": "قلت",
+   "asr": "قلت",
+   "start": 3.53,
+   "end": 3.75,
+   "line": 1
+  },
+  {
+   "text": "عنها",
+   "asr": "عنها",
+   "start": 3.79,
+   "end": 4.17,
+   "line": 1
+  },
+  {
+   "text": "بعدين",
+   "asr": "بعدين",
+   "start": 4.31,
+   "end": 4.65,
+   "line": 1
+  },
+  {
+   "text": "تنقّط؟",
+   "asr": "تنقط",
+   "start": 4.69,
+   "end": 5.21,
+   "line": 1
+  },
+  {
+   "text": "زيارة",
+   "asr": "زيارة",
+   "start": 5.8,
+   "end": 6.16,
+   "line": 2
+  },
+  {
+   "text": "وحدة",
+   "asr": "وحدة",
+   "start": 6.2,
+   "end": 6.56,
+   "line": 2
+  },
+  {
+   "text": "تخلّص",
+   "asr": "تخلص",
+   "start": 6.8,
+   "end": 7.14,
+   "line": 2
+  },
+  {
+   "text": "لك",
+   "asr": "لك",
+   "start": 7.18,
+   "end": 7.36,
+   "line": 2
+  },
+  {
+   "text": "قائمة",
+   "asr": "قائمة",
+   "start": 7.4,
+   "end": 7.74,
+   "line": 2
+  },
+  {
+   "text": "بعدين:",
+   "asr": "بعدين.",
+   "start": 7.78,
+   "end": 8.22,
+   "line": 2
+  },
+  {
+   "text": "ثلاث",
+   "asr": "ثلاث",
+   "start": 8.6,
+   "end": 8.86,
+   "line": 2
+  },
+  {
+   "text": "إصلاحات",
+   "asr": "إصلاحات",
+   "start": 8.9,
+   "end": 9.4,
+   "line": 2
+  },
+  {
+   "text": "صغيرة،",
+   "asr": "صغيرة",
+   "start": 9.48,
+   "end": 9.9,
+   "line": 2
+  },
+  {
+   "text": "وغسيل",
+   "asr": "وغسيل",
+   "start": 10.16,
+   "end": 10.68,
+   "line": 2
+  },
+  {
+   "text": "لين",
+   "asr": "لين",
+   "start": 10.74,
+   "end": 11.0,
+   "line": 2
+  },
+  {
+   "text": "أربع",
+   "asr": "أربع",
+   "start": 11.06,
+   "end": 11.34,
+   "line": 2
+  },
+  {
+   "text": "مكيفات،",
+   "asr": "مكيفات",
+   "start": 11.38,
+   "end": 12.12,
+   "line": 2
+  },
+  {
+   "text": "وفحص",
+   "asr": "وفحص",
+   "start": 12.3,
+   "end": 12.7,
+   "line": 2
+  },
+  {
+   "text": "للسباكة",
+   "asr": "للسباكة",
+   "start": 12.76,
+   "end": 13.32,
+   "line": 2
+  },
+  {
+   "text": "والسخان.",
+   "asr": "والسخان",
+   "start": 13.36,
+   "end": 13.92,
+   "line": 2
+  },
+  {
+   "text": "قبل",
+   "asr": "قبل",
+   "start": 14.42,
+   "end": 14.66,
+   "line": 3
+  },
+  {
+   "text": "نجيك",
+   "asr": "نجيك",
+   "start": 14.7,
+   "end": 15.12,
+   "line": 3
+  },
+  {
+   "text": "نأكد",
+   "asr": "نأكد",
+   "start": 15.2,
+   "end": 15.62,
+   "line": 3
+  },
+  {
+   "text": "لك",
+   "asr": "لك",
+   "start": 15.66,
+   "end": 15.8,
+   "line": 3
+  },
+  {
+   "text": "وش",
+   "asr": "وش",
+   "start": 15.9,
+   "end": 15.98,
+   "line": 3
+  },
+  {
+   "text": "ينصلح،",
+   "asr": "ينصلح",
+   "start": 16.04,
+   "end": 16.46,
+   "line": 3
+  },
+  {
+   "text": "والقطع",
+   "asr": "والقطع",
+   "start": 16.86,
+   "end": 17.42,
+   "line": 3
+  },
+  {
+   "text": "بموافقتك",
+   "asr": "بموافقتك",
+   "start": 17.46,
+   "end": 18.16,
+   "line": 3
+  },
+  {
+   "text": "المكتوبة.",
+   "asr": "المكتوبة.",
+   "start": 18.18,
+   "end": 18.76,
+   "line": 3
+  },
+  {
+   "text": "صوّرها",
+   "asr": "صورها",
+   "start": 19.38,
+   "end": 20.02,
+   "line": 4
+  },
+  {
+   "text": "وأرسلها",
+   "asr": "وأرسلها",
+   "start": 20.1,
+   "end": 20.66,
+   "line": 4
+  },
+  {
+   "text": "لنا",
+   "asr": "لنا",
+   "start": 20.7,
+   "end": 20.92,
+   "line": 4
+  },
+  {
+   "text": "واتساب.",
+   "asr": "WhatsApp",
+   "start": 20.96,
+   "end": 21.46,
+   "line": 4
+  }
+ ],
+ "sfx": {
+  "drip": {
+   "file": "sfx/drip.wav",
+   "source": "raw/sfx_drip_b.mp3",
+   "duration_s": 0.315,
+   "transient_at_s": 0.017
+  },
+  "whoosh": {
+   "file": "sfx/whoosh.wav",
+   "source": "raw/sfx_whoosh_b.mp3",
+   "duration_s": 0.611,
+   "transient_at_s": 0.136
+  },
+  "tick": {
+   "file": "sfx/tick.wav",
+   "source": "raw/sfx_tick_b.mp3",
+   "duration_s": 0.485,
+   "transient_at_s": 0.148
+  },
+  "toolbox-latch": {
+   "file": "sfx/toolbox-latch.wav",
+   "source": "raw/sfx_latch_b.mp3",
+   "duration_s": 1.007,
+   "transient_at_s": 0.285
+  },
+  "msg-sent": {
+   "file": "sfx/msg-sent.wav",
+   "source": "raw/sfx_sent_b.mp3",
+   "duration_s": 0.233,
+   "transient_at_s": 0.034
+  },
+  "msg-received": {
+   "file": "sfx/msg-received.wav",
+   "source": "raw/sfx_recv_a.mp3",
+   "duration_s": 0.31,
+   "transient_at_s": 0.015
+  },
+  "logo-sting": {
+   "file": "sfx/logo-sting.wav",
+   "source": "raw/sfx_sting_a.mp3",
+   "duration_s": 1.917,
+   "transient_at_s": 0.438
+  }
+ },
+ "sfx_cues": [
+  {
+   "t": 0.05,
+   "sfx": "drip",
+   "gain_db": -8,
+   "why": "cold open: single drip before first word"
+  },
+  {
+   "t": 2.89,
+   "sfx": "drip",
+   "gain_db": -14,
+   "why": "on «الحنفية» (tap on screen)"
+  },
+  {
+   "t": 4.69,
+   "sfx": "drip",
+   "gain_db": -12,
+   "why": "on «تنقّط»"
+  },
+  {
+   "t": 5.6,
+   "sfx": "whoosh",
+   "gain_db": -10,
+   "why": "list card slides in as line 2 starts"
+  },
+  {
+   "t": 6.8,
+   "sfx": "toolbox-latch",
+   "gain_db": -16,
+   "why": "toolbox opens on «تخلّص لك»"
+  },
+  {
+   "t": 8.95,
+   "sfx": "tick",
+   "gain_db": -12,
+   "why": "check 1 «إصلاحات»"
+  },
+  {
+   "t": 11.43,
+   "sfx": "tick",
+   "gain_db": -12,
+   "why": "check 2 «مكيفات»"
+  },
+  {
+   "t": 12.81,
+   "sfx": "tick",
+   "gain_db": -12,
+   "why": "check 3 «السباكة»"
+  },
+  {
+   "t": 13.41,
+   "sfx": "tick",
+   "gain_db": -12,
+   "why": "check 4 «السخان»"
+  },
+  {
+   "t": 14.22,
+   "sfx": "whoosh",
+   "gain_db": -12,
+   "why": "approval card slides in as line 3 starts"
+  },
+  {
+   "t": 19.18,
+   "sfx": "whoosh",
+   "gain_db": -13,
+   "why": "phone / WhatsApp screen slides in"
+  },
+  {
+   "t": 20.2,
+   "sfx": "msg-sent",
+   "gain_db": -11,
+   "why": "photo sent on «أرسلها»"
+  },
+  {
+   "t": 21.66,
+   "sfx": "msg-received",
+   "gain_db": -11,
+   "why": "reply arrives after «واتساب»"
+  },
+  {
+   "t": 22.01,
+   "sfx": "logo-sting",
+   "gain_db": -6,
+   "why": "end card / logo in"
+  }
+ ],
+ "music": {
+  "file": "music.wav",
+  "ducked_file": "music-ducked.wav",
+  "source": "raw/music_b_NxjYn8qb.mp3",
+  "gain_under_vo_db": -21.0,
+  "gain_between_lines_db": -11.0,
+  "gain_end_card_db": -6.0,
+  "fade_out_s": 0.8
+ },
+ "loudness": {
+  "mix_integrated_lufs": -14.0,
+  "mix_true_peak_dbtp": -1.9,
+  "recipe": "mix-preview = (vo.wav + music-ducked.wav + sfx-bus.wav) * mix_gain_db, then limiter at -1.6 dBFS",
+  "mix_gain_db": -0.5,
+  "vo_stem_lufs": -16.0
+ }
+}

@@ -1,0 +1,365 @@
+{
+ "film": "Towering Structure day-09 (Fri 8 Jan 2027) v3 «تقرير بالصور», 9:16 (no offer)",
+ "end_card_tail_s": 3.5,
+ "end_card_gap_s": 0.5,
+ "lines": [
+  {
+   "line": 1,
+   "first_word_at": 0.85,
+   "text": "الفني طلع… وش تعرف عن اللي سوّاه؟",
+   "prompt": "[warmly] الفني طلع… [curious] وش تعرف عن اللي سوّاه؟",
+   "take": "../raw/L1_b_N8Q6H2kF.mp3",
+   "take_label": "b",
+   "gen_id": "N8Q6H2kFslyNLgMGZi3D",
+   "lang_p": 0.979,
+   "asr": [
+    [
+     "الفني",
+     0.08,
+     0.5
+    ],
+    [
+     "طلع.",
+     0.62,
+     1.0
+    ],
+    [
+     "وش",
+     1.48,
+     1.64
+    ],
+    [
+     "تعرف",
+     1.68,
+     1.98
+    ],
+    [
+     "عن",
+     2.02,
+     2.12
+    ],
+    [
+     "اللي",
+     2.18,
+     2.3
+    ],
+    [
+     "سواه؟",
+     2.36,
+     2.7
+    ]
+   ]
+  },
+  {
+   "line": 2,
+   "gap_before": 0.45,
+   "text": "بعد الزيارة، يوصلك تقرير بالصور: وش سوّينا بالضبط،",
+   "prompt": "[warmly] بعد الزيارة، يوصلك تقرير بالصور: وش سوّينا بالضبط،",
+   "take": "raw/L2v3_a_kzvi3jx5.mp3",
+   "take_label": "v3 a (one take)",
+   "gen_id": "kzvi3jx5bWNQtBdHJuMH",
+   "lang_p": 0.983,
+   "asr": [
+    [
+     "بعد",
+     0.08,
+     0.32
+    ],
+    [
+     "الزيارة",
+     0.4,
+     0.92
+    ],
+    [
+     "يوصلك",
+     1.3,
+     1.78
+    ],
+    [
+     "تقرير",
+     1.82,
+     2.24
+    ],
+    [
+     "بالصور.",
+     2.28,
+     2.78
+    ],
+    [
+     "وش",
+     3.1,
+     3.26
+    ],
+    [
+     "سوينا",
+     3.3,
+     3.74
+    ],
+    [
+     "بالضبط؟",
+     3.78,
+     4.24
+    ]
+   ]
+  },
+  {
+   "line": 3,
+   "text": "وكل شي انتبه له الفني.",
+   "prompt": "[warmly] وكل شي انتبه له الفني.",
+   "take": "../raw/L3_b_jrEJKuAp.mp3",
+   "take_label": "b",
+   "gen_id": "jrEJKuApGWeq4YOzJFdb",
+   "lang_p": 0.947,
+   "asr": [
+    [
+     "وكل",
+     0.06,
+     0.48
+    ],
+    [
+     "شيء",
+     0.58,
+     0.86
+    ],
+    [
+     "انتبه",
+     0.92,
+     1.4
+    ],
+    [
+     "له",
+     1.44,
+     1.58
+    ],
+    [
+     "الفني",
+     1.6,
+     2.1
+    ]
+   ],
+   "first_word_at": 9.71
+  },
+  {
+   "line": 4,
+   "gap_before": 1.05,
+   "text": "ولو يبي قطعة؟ نرسل لك صورتها… والقرار لك.",
+   "prompt": "[warmly] ولو يبي قطعة؟ نرسل لك صورتها… والقرار لك.",
+   "take": "../raw/L4_b_YunYPp5G.mp3",
+   "take_label": "b",
+   "gen_id": "YunYPp5GMCYZvIqcw2Kn",
+   "lang_p": 0.978,
+   "asr": [
+    [
+     "ولو",
+     0.1,
+     0.3
+    ],
+    [
+     "يبي",
+     0.34,
+     0.56
+    ],
+    [
+     "قطعة",
+     0.6,
+     0.96
+    ],
+    [
+     "نرسل",
+     1.34,
+     1.66
+    ],
+    [
+     "لك",
+     1.7,
+     1.82
+    ],
+    [
+     "صورتها",
+     1.86,
+     2.38
+    ],
+    [
+     "والقرار",
+     2.72,
+     3.24
+    ],
+    [
+     "لك",
+     3.3,
+     3.56
+    ]
+   ]
+  },
+  {
+   "line": 5,
+   "gap_before": 0.55,
+   "text": "فيه شي محيّرك بالبيت؟ صوّره، وأرسله لنا واتساب.",
+   "prompt": "[warmly] فيه شي محيّرك بالبيت؟ صوّره، وأرسله لنا واتساب.",
+   "take": "../raw/L5_b_5C3sBG2J.mp3",
+   "take_label": "b",
+   "gen_id": "5C3sBG2JLt4HlSzjA99w",
+   "lang_p": 0.981,
+   "asr": [
+    [
+     "في",
+     0.08,
+     0.2
+    ],
+    [
+     "شي",
+     0.26,
+     0.44
+    ],
+    [
+     "محيرك",
+     0.48,
+     0.94
+    ],
+    [
+     "بالبيت؟",
+     0.98,
+     1.44
+    ],
+    [
+     "صوره",
+     1.86,
+     2.24
+    ],
+    [
+     "وأرسله",
+     2.56,
+     3.02
+    ],
+    [
+     "لنا",
+     3.06,
+     3.24
+    ],
+    [
+     "WhatsApp.",
+     3.28,
+     3.78
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "src": "../raw/music_a.mp3",
+  "why": "take a: steadier level (-12 to -15 dB per second) than b (-11 to -18), so the voice margin stays even; LRA 5.0 vs 4.3 is close",
+  "enter": {
+   "line_start": 2,
+   "offset": -0.3
+  },
+  "fade_in_s": 1.0,
+  "voice_over_music_db": 15,
+  "gap_lift_db": 4,
+  "end_card_lift_db": 5
+ },
+ "sfx": {
+  "toolbox-clack": {
+   "src": "../raw/shared_d01_sfx_latch_b.mp3",
+   "af": "lowpass=f=3500",
+   "why": "day-01 toolbox latch, lightly low-passed: the toolbox set down on the courtyard tile (A05, film f10)"
+  },
+  "phone-buzz": {
+   "src": "../raw/sfx_phone-buzz_a.mp3",
+   "why": "take a: buzz starts at once (b starts 0.11 s late)"
+  },
+  "cloth-wipe": {
+   "src": "../raw/sfx_cloth-wipe_b.mp3",
+   "why": "take b: several soft swishes (a is one burst)"
+  },
+  "shutter": {
+   "src": "../raw/sfx_shutter_b.mp3",
+   "why": "take b: full 86 ms shutter (a is a faint 40 ms tick)"
+  },
+  "msg-sent": {
+   "src": "../raw/shared_d01_sfx_sent_b.mp3",
+   "why": "reused from day 01"
+  },
+  "msg-received": {
+   "src": "../raw/shared_d01_sfx_recv_a.mp3",
+   "why": "reused from day 01"
+  },
+  "logo-sting": {
+   "src": "../raw/shared_d01_sfx_sting_a.mp3",
+   "why": "reused from day 01"
+  }
+ },
+ "cues": [
+  {
+   "t": 0.33,
+   "sfx": "toolbox-clack",
+   "gain_db": -18,
+   "why": "A05 film f10: the blue toolbox is set down on the courtyard tile (in shot)"
+  },
+  {
+   "t": 0.47,
+   "sfx": "phone-buzz",
+   "gain_db": -12,
+   "align": "onset",
+   "why": "f14: notification card drops with a small shake"
+  },
+  {
+   "t": 2.24,
+   "sfx": "cloth-wipe",
+   "gain_db": -17,
+   "align": "onset",
+   "why": "H15: the cloth wipes the AC front (in shot 2.2-3.6 s)"
+  },
+  {
+   "word": "تقرير",
+   "line": 2,
+   "offset": 0.0,
+   "sfx": "msg-received",
+   "gain_db": -15,
+   "why": "print 1 (the wipe) lands in the report on «تقرير»"
+  },
+  {
+   "word": "انتبه",
+   "line": 3,
+   "offset": 0.0,
+   "sfx": "msg-received",
+   "gain_db": -18,
+   "why": "the technician's note card (filter photo) arrives on «انتبه»"
+  },
+  {
+   "word": "والقرار",
+   "line": 4,
+   "offset": 0.0,
+   "sfx": "msg-sent",
+   "gain_db": -14,
+   "why": "«أفكّر فيها» pressed, reply «بشوف وأرد عليكم» sent on «والقرار»"
+  },
+  {
+   "word": "صوّره",
+   "line": 5,
+   "offset": 0.0,
+   "sfx": "shutter",
+   "gain_db": -12,
+   "why": "the real outdoor-unit shot (S07) freezes into the viewer's photo on «صوّره»"
+  },
+  {
+   "word": "وأرسله",
+   "line": 5,
+   "offset": 0.1,
+   "sfx": "msg-sent",
+   "gain_db": -13,
+   "why": "the photo lands in the thread on «وأرسله»"
+  },
+  {
+   "rel": "end_card",
+   "offset": 0.3,
+   "sfx": "logo-sting",
+   "gain_db": -8,
+   "why": "end card / logo in"
+  }
+ ],
+ "notes": [
+  "v3 (2026-12-30): L2 replaced by one new take «بعد الزيارة، يوصلك تقرير بالصور: وش سوّينا بالضبط،» (no «زيارة الشتاء»: day 09 posts 8 Jan, after the offer closes). Same start (0.45 s after L1); it is 0.42 s shorter, so L3 is pinned at its v2 time (first word 9.71 s) and L3-L5 keep their v2 times; the gap before L3 grows from 0.95 to about 1.37 s.",
+  "v3 SFX: door-close dropped (no door in shot); toolbox moved to the toolbox landing on tile in A05; cloth-wipe moved under the one wipe shot; the quiet third ping on «قطعة» dropped (critic: busy bus); the panel snap is dropped too: the picture at 7.3-8.6 s is now H14 (a cordless driver on the cover screws, H11 is day 03 v3's opening shot) and we have no true cordless-driver sound, so that cut rides the music.",
+  "Owner to confirm: a photo report after every visit is standard (how-we-work says 'a short report after'). If not, L2 must change again («يوصلك تقرير قصير»).",
+  "No offer and no price anywhere (day 09 is after 7 Jan)."
+ ]
+}

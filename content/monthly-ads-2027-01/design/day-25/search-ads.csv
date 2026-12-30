@@ -1,0 +1,157 @@
+﻿asset_type,n,text,chars,limit,pin,final_url,note
+final_url,0,https://towering.sa/floor-glass-cleaning/,,,,,
+headline,1,جلي وتلميع رخام بالرياض,23,30,,,theme «جلي وتلميع رخام الرياض»; page: «جلي وتلميع بحسب نوع السطح»
+headline,2,تنظيف زجاج وواجهات بالرياض,26,30,,,theme «تنظيف زجاج وواجهات»; page H1 «تنظيف واجهات زجاج وأرضيات بالرياض»
+headline,3,جهّز بيتك قبل رمضان,19,30,,,theme «صيانة البيت قبل رمضان»
+headline,4,رخامك وقزازك قبل العزايم,24,30,,,"before-Ramadan angle, no outcome promised"
+headline,5,الطريقة حسب نوع الأرضية,23,30,,,page FAQ: method chosen after the surface type is known
+headline,6,نتفق على الشغل وسعره قبل نبدأ,29,30,,,positioning promise (single-service wording)
+headline,7,تلميع رخام وبورسلان,19,30,,,page scope: marble and porcelain
+headline,8,تنظيف قزاز النوافذ والواجهات,28,30,,,page scope: windows and suitable glass façades
+headline,9,معالجة البقع حسب نوع السطح,26,30,,,page: suitable stains by surface; no 'removes every stain'
+headline,10,تنظيف أرضيات داخل البيت وبرّا,29,30,,,page scope: indoor and outdoor floors
+headline,11,إزالة الغبار والرمل الخفيف,26,30,,,page scope
+headline,12,أرسل صورة الأرضية واتساب,24,30,,,plan CTA
+headline,13,للبيوت والمنشآت بالرياض,23,30,,,"page: homes, apartments, facilities, shops"
+headline,14,نرد عربي وEnglish,17,30,,,R8
+headline,15,تاورينج ستراكشر,15,30,,,"brand, as in live ads"
+description,1,جلي وتلميع الرخام والبورسلان، وتنظيف النوافذ والواجهات الزجاجية. جهّز بيتك قبل رمضان.,85,90,,,
+description,2,نختار الطريقة حسب نوع السطح وحالته، مو كل أرضية تناسب الجلي. ونتفق على الشغل قبل نبدأ.,86,90,,,
+description,3,السعر حسب نوع السطح والمساحة، ونوضحه لك قبل نبدأ. وأي شغل زيادة يصير بموافقتك.,78,90,,,
+description,4,للبيوت والمنشآت داخل مدينة الرياض. أرسل صورة الأرضية واسم حيّك واتساب، ونرد عربي وEnglish.,90,90,,,
+sitelink,1,صيانة المكيفات,14,25,,https://towering.sa/ac-maintenance-services/,
+sitelink_desc1,1,غسيل المكيفات السبليت قبل رمضان,31,35,,https://towering.sa/ac-maintenance-services/,
+sitelink_desc2,1,نتفق على العدد والسعر قبل نبدأ,30,35,,https://towering.sa/ac-maintenance-services/,
+sitelink,2,خدمة السباكة,12,25,,https://towering.sa/plumbing-services/,
+sitelink_desc1,2,الخلاط والحنفية والسيفون والشطاف,32,35,,https://towering.sa/plumbing-services/,
+sitelink_desc2,2,القطع بموافقتك المكتوبة,23,35,,https://towering.sa/plumbing-services/,
+sitelink,3,الأبواب والتشطيب الخفيف,23,25,,https://towering.sa/light-finishing/,
+sitelink_desc1,3,مفصلات وأبواب ولمسات دهان,25,35,,https://towering.sa/light-finishing/,
+sitelink_desc2,3,نشوف الشغل ونتفق عليه أول,25,35,,https://towering.sa/light-finishing/,
+sitelink,4,للمجمعات والمباني,17,25,,https://towering.sa/facility-maintenance/,
+sitelink_desc1,4,ممرات ومداخل وقزاز الواجهات,27,35,,https://towering.sa/facility-maintenance/,
+sitelink_desc2,4,اطلب عرض سعر لشركتك,19,35,,https://towering.sa/facility-maintenance/,
+sitelink,5,تواصل معنا,10,25,,https://towering.sa/contact-us/,
+sitelink_desc1,5,نرد عربي وEnglish,17,35,,https://towering.sa/contact-us/,
+sitelink_desc2,5,أرسل صورة الأرضية واسم حيك,26,35,,https://towering.sa/contact-us/,
+callout,1,الطريقة حسب نوع السطح,21,25,,,
+callout,2,نتفق على السعر قبل نبدأ,23,25,,,
+callout,3,رخام وبورسلان وقزاز,19,25,,,
+callout,4,للبيوت والمنشآت,15,25,,,
+callout,5,داخل مدينة الرياض,17,25,,,
+callout,6,نرد عربي وEnglish,17,25,,,
+callout,7,أرسل صورة الأرضية واتساب,24,25,,,
+callout,8,الواجهات حسب الوصول الآمن,25,25,,,
+path,1,تلميع-رخام,10,15,,,
+path,2,الرياض,6,15,,,
+keyword,1,[جلي رخام الرياض],,,,,
+keyword,2,[تلميع رخام الرياض],,,,,
+keyword,3,[جلي رخام بالرياض],,,,,
+keyword,4,"""جلي وتلميع رخام""",,,,,
+keyword,5,"""جلي رخام""",,,,,
+keyword,6,"""تلميع رخام""",,,,,
+keyword,7,"""جلي بلاط""",,,,,
+keyword,8,"""تلميع بورسلان""",,,,,
+keyword,9,"""جلي بورسلان""",,,,,
+keyword,10,"""تلميع ارضيات""",,,,,
+keyword,11,"""جلي ارضيات""",,,,,
+keyword,12,"""تنظيف رخام""",,,,,
+keyword,13,"""تنظيف بلاط""",,,,,
+keyword,14,"""تنظيف ارضيات الرياض""",,,,,
+keyword,15,"""تنظيف زجاج الرياض""",,,,,
+keyword,16,"""تنظيف واجهات زجاج""",,,,,
+keyword,17,"""تنظيف واجهات زجاجية""",,,,,
+keyword,18,"""شركة تنظيف واجهات""",,,,,
+keyword,19,"""تنظيف قزاز""",,,,,
+keyword,20,"""تنظيف نوافذ""",,,,,
+keyword,21,"""تنظيف شبابيك""",,,,,
+keyword,22,"""تنظيف رخام قبل رمضان""",,,,,
+keyword,23,"""تجهيز البيت لرمضان""",,,,,
+keyword,24,"""marble polishing riyadh""",,,,,
+keyword,25,"""glass cleaning riyadh""",,,,,
+negative_phrase,1,كهرباء,,,,,electrical (R5)
+negative_phrase,2,كهربائي,,,,,electrical (R5)
+negative_phrase,3,electrician,,,,,electrical (R5)
+negative_phrase,4,تنظيف منازل,,,,,general house cleaning (not this service)
+negative_phrase,5,تنظيف شقق,,,,,general house cleaning (not this service)
+negative_phrase,6,تنظيف فلل بالساعة,,,,,general house cleaning (not this service)
+negative_phrase,7,بالساعة,,,,,general house cleaning (not this service)
+negative_phrase,8,عاملات,,,,,general house cleaning (not this service)
+negative_phrase,9,عاملة,,,,,general house cleaning (not this service)
+negative_phrase,10,شغالة,,,,,general house cleaning (not this service)
+negative_phrase,11,خادمات,,,,,general house cleaning (not this service)
+negative_phrase,12,تنظيف كنب,,,,,general house cleaning (not this service)
+negative_phrase,13,تنظيف سجاد,,,,,general house cleaning (not this service)
+negative_phrase,14,تنظيف موكيت,,,,,general house cleaning (not this service)
+negative_phrase,15,تنظيف مجالس,,,,,general house cleaning (not this service)
+negative_phrase,16,تنظيف مطابخ,,,,,general house cleaning (not this service)
+negative_phrase,17,تنظيف خزانات,,,,,general house cleaning (not this service)
+negative_phrase,18,مكافحة حشرات,,,,,general house cleaning (not this service)
+negative_phrase,19,رش مبيد,,,,,general house cleaning (not this service)
+negative_phrase,20,تعقيم,,,,,general house cleaning (not this service)
+negative_phrase,21,نقل عفش,,,,,general house cleaning (not this service)
+negative_phrase,22,مخلفات بناء,,,,,out of scope: construction waste / after-build (package exclusions)
+negative_phrase,23,تنظيف بعد البناء,,,,,out of scope: construction waste / after-build (package exclusions)
+negative_phrase,24,ابراج,,,,,out of scope: unsafe high glass
+negative_phrase,25,ناطحات,,,,,out of scope: unsafe high glass
+negative_phrase,26,حبال,,,,,out of scope: unsafe high glass
+negative_phrase,27,رخام للبيع,,,,,marble/tile supply and install
+negative_phrase,28,محل رخام,,,,,marble/tile supply and install
+negative_phrase,29,مصنع رخام,,,,,marble/tile supply and install
+negative_phrase,30,تركيب رخام,,,,,marble/tile supply and install
+negative_phrase,31,تركيب بلاط,,,,,marble/tile supply and install
+negative_phrase,32,تركيب سيراميك,,,,,marble/tile supply and install
+negative_phrase,33,قص رخام,,,,,marble/tile supply and install
+negative_phrase,34,انواع الرخام,,,,,marble/tile supply and install
+negative_phrase,35,اسعار الرخام,,,,,marble/tile supply and install
+negative_phrase,36,رخام مطابخ,,,,,marble/tile supply and install
+negative_phrase,37,تركيب زجاج,,,,,glass supply and install
+negative_phrase,38,تفصيل زجاج,,,,,glass supply and install
+negative_phrase,39,زجاج سيكوريت,,,,,glass supply and install
+negative_phrase,40,مرايا,,,,,glass supply and install
+negative_phrase,41,تظليل,,,,,glass supply and install
+negative_phrase,42,زجاج سيارات,,,,,cars
+negative_phrase,43,سيارة,,,,,cars
+negative_phrase,44,سيارات,,,,,cars
+negative_phrase,45,تلميع سيارات,,,,,cars
+negative_phrase,46,ماكينة جلي,,,,,shopping / tools
+negative_phrase,47,مكينة جلي,,,,,shopping / tools
+negative_phrase,48,مكينة تلميع,,,,,shopping / tools
+negative_phrase,49,مواد تلميع,,,,,shopping / tools
+negative_phrase,50,ملمع رخام,,,,,shopping / tools
+negative_phrase,51,بيع,,,,,shopping / tools
+negative_phrase,52,شراء,,,,,shopping / tools
+negative_phrase,53,امازون,,,,,shopping / tools
+negative_phrase,54,حراج,,,,,shopping / tools
+negative_phrase,55,وظائف,,,,,jobs
+negative_phrase,56,وظيفة,,,,,jobs
+negative_phrase,57,توظيف,,,,,jobs
+negative_phrase,58,راتب,,,,,jobs
+negative_phrase,59,مطلوب عمال,,,,,jobs
+negative_phrase,60,jobs,,,,,jobs
+negative_phrase,61,دورة,,,,,training
+negative_phrase,62,دورات,,,,,training
+negative_phrase,63,تدريب,,,,,training
+negative_phrase,64,course,,,,,training
+negative_phrase,65,كيف,,,,,DIY
+negative_phrase,66,طريقة,,,,,DIY
+negative_phrase,67,طريقه,,,,,DIY
+negative_phrase,68,بنفسك,,,,,DIY
+negative_phrase,69,بنفسي,,,,,DIY
+negative_phrase,70,شرح,,,,,DIY
+negative_phrase,71,يوتيوب,,,,,DIY
+negative_phrase,72,خلطة,,,,,DIY
+negative_phrase,73,how to,,,,,DIY
+negative_phrase,74,زينة,,,,,Ramadan decor (from «تجهيز البيت لرمضان»)
+negative_phrase,75,فوانيس,,,,,Ramadan decor (from «تجهيز البيت لرمضان»)
+negative_phrase,76,ديكور,,,,,Ramadan decor (from «تجهيز البيت لرمضان»)
+negative_phrase,77,اضاءة,,,,,Ramadan decor (from «تجهيز البيت لرمضان»)
+negative_phrase,78,مقاضي,,,,,Ramadan decor (from «تجهيز البيت لرمضان»)
+negative_phrase,79,مجاني,,,,,free
+negative_phrase,80,ببلاش,,,,,free
+negative_phrase,81,جدة,,,,,other cities
+negative_phrase,82,الدمام,,,,,other cities
+negative_phrase,83,الخبر,,,,,other cities
+negative_phrase,84,مكة,,,,,other cities
+negative_phrase,85,المدينة المنورة,,,,,other cities
+negative_phrase,86,الخرج,,,,,other cities

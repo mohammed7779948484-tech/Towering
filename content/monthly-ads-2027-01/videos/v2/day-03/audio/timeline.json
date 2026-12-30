@@ -1,0 +1,584 @@
+{
+ "film": "Towering Structure day-03 (Sat 2 Jan 2027) v2 «فلتر الدفا», 9:16",
+ "sample_rate": 48000,
+ "film_length_s": 22.9,
+ "film_length_rule": "VO end + 3.5 s, rounded to whole frames at 30 fps",
+ "vo_first_word_s": 0.3,
+ "vo_end_s": 19.39,
+ "end_card_from_s": 19.89,
+ "speech_seconds": 17.46,
+ "words_count": 34,
+ "words_per_second_of_speech": 1.95,
+ "voice": {
+  "name": "Ziyad - Natural Saudi Arabic",
+  "voice_id": "pNGUEZc2WLum9bjP611g",
+  "model": "eleven_v4"
+ },
+ "timing_source": "word times from an independent ElevenLabs Scribe v1 transcription of each chosen take (attached as a fresh asset), offset onto the final timeline; text = script spelling, asr = what Scribe heard",
+ "lines": [
+  {
+   "line": 1,
+   "text": "بتشغّل المكيف دفا الليلة؟ تذكر متى غسلت فلتره؟",
+   "tts_prompt": "[warmly] بتشغّل المكيف دفا الليلة؟ [curious] تذكر متى غسلت فلتره؟",
+   "take": "a",
+   "take_generation_id": "fwwpne1LjEgoaZGcXDps",
+   "source_file": "raw/L1_a_fwwpne1L.mp3",
+   "file_offset_s": 0.2,
+   "speech_start": 0.28,
+   "speech_end": 3.88,
+   "first_word_start": 0.3,
+   "last_word_end": 3.74,
+   "scribe_language_probability": 0.948,
+   "line_gain_db": 0.0
+  },
+  {
+   "line": 2,
+   "text": "تراه شايل غبرة الصيف كلها.",
+   "tts_prompt": "[warmly] تراه شايل غبرة الصيف كلها.",
+   "take": "b",
+   "take_generation_id": "qC8pcGiQj1O5P1yI32ly",
+   "source_file": "raw/L2_b_qC8pcGiQ.mp3",
+   "file_offset_s": 4.26,
+   "speech_start": 4.28,
+   "speech_end": 6.96,
+   "first_word_start": 4.32,
+   "last_word_end": 6.88,
+   "scribe_language_probability": 0.966,
+   "line_gain_db": 0.0
+  },
+  {
+   "line": 3,
+   "text": "بزيارة الشتاء نغسل لين أربع مكيفات جدارية،",
+   "tts_prompt": "[warmly] بزيارة الشتاء نغسل لين أربع مكيفات جدارية،",
+   "take": "a",
+   "take_generation_id": "QM92BAbvVJ8vWUp0Rzjk",
+   "source_file": "raw/L3_a_QM92BAbv.mp3",
+   "file_offset_s": 7.37,
+   "speech_start": 7.41,
+   "speech_end": 11.21,
+   "first_word_start": 7.47,
+   "last_word_end": 11.19,
+   "scribe_language_probability": 0.995,
+   "line_gain_db": 0.0
+  },
+  {
+   "line": 4,
+   "text": "ومعها ثلاث تصليحات صغيرة، وفحص للسباكة والسخان.",
+   "tts_prompt": "[warmly] ومعها ثلاث تصليحات صغيرة، وفحص للسباكة والسخان.",
+   "take": "b",
+   "take_generation_id": "4zAwhuqQ0uMglGJaLEjf",
+   "source_file": "raw/L4_b_4zAwhuqQ.mp3",
+   "file_offset_s": 11.47,
+   "speech_start": 11.51,
+   "speech_end": 15.67,
+   "first_word_start": 11.55,
+   "last_word_end": 15.69,
+   "scribe_language_probability": 0.989,
+   "line_gain_db": 0.0
+  },
+  {
+   "line": 5,
+   "text": "صوّر المكيفات اللي عندك، وأرسلها لنا واتساب.",
+   "tts_prompt": "[warmly] صوّر المكيفات اللي عندك، وأرسلها لنا واتساب.",
+   "take": "b",
+   "take_generation_id": "ZiJ2ZNj8rtmJDfFRrgvu",
+   "source_file": "raw/L5_b_ZiJ2ZNj8.mp3",
+   "file_offset_s": 16.15,
+   "speech_start": 16.17,
+   "speech_end": 19.39,
+   "first_word_start": 16.25,
+   "last_word_end": 19.39,
+   "scribe_language_probability": 0.968,
+   "line_gain_db": 0.0
+  }
+ ],
+ "words": [
+  {
+   "text": "بتشغّل",
+   "asr": "بتشغل",
+   "start": 0.3,
+   "end": 0.7,
+   "line": 1
+  },
+  {
+   "text": "المكيف",
+   "asr": "المكيف",
+   "start": 0.76,
+   "end": 1.24,
+   "line": 1
+  },
+  {
+   "text": "دفا",
+   "asr": "دفة",
+   "start": 1.28,
+   "end": 1.5,
+   "line": 1
+  },
+  {
+   "text": "الليلة؟",
+   "asr": "الليلة؟",
+   "start": 1.52,
+   "end": 1.84,
+   "line": 1
+  },
+  {
+   "text": "تذكر",
+   "asr": "تذكر",
+   "start": 2.32,
+   "end": 2.72,
+   "line": 1
+  },
+  {
+   "text": "متى",
+   "asr": "متى",
+   "start": 2.8,
+   "end": 3.0,
+   "line": 1
+  },
+  {
+   "text": "غسلت",
+   "asr": "غسلت",
+   "start": 3.04,
+   "end": 3.34,
+   "line": 1
+  },
+  {
+   "text": "فلتره؟",
+   "asr": "فلتره؟",
+   "start": 3.38,
+   "end": 3.74,
+   "line": 1
+  },
+  {
+   "text": "تراه",
+   "asr": "تراه",
+   "start": 4.32,
+   "end": 4.72,
+   "line": 2
+  },
+  {
+   "text": "شايل",
+   "asr": "شايل",
+   "start": 4.82,
+   "end": 5.22,
+   "line": 2
+  },
+  {
+   "text": "غبرة",
+   "asr": "غبرة",
+   "start": 5.28,
+   "end": 5.68,
+   "line": 2
+  },
+  {
+   "text": "الصيف",
+   "asr": "الصيف",
+   "start": 5.72,
+   "end": 6.2,
+   "line": 2
+  },
+  {
+   "text": "كلها.",
+   "asr": "كلها",
+   "start": 6.32,
+   "end": 6.88,
+   "line": 2
+  },
+  {
+   "text": "بزيارة",
+   "asr": "بزيارة",
+   "start": 7.47,
+   "end": 7.95,
+   "line": 3
+  },
+  {
+   "text": "الشتاء",
+   "asr": "الشتاء",
+   "start": 7.99,
+   "end": 8.51,
+   "line": 3
+  },
+  {
+   "text": "نغسل",
+   "asr": "نغسل",
+   "start": 8.75,
+   "end": 9.21,
+   "line": 3
+  },
+  {
+   "text": "لين",
+   "asr": "لين",
+   "start": 9.27,
+   "end": 9.61,
+   "line": 3
+  },
+  {
+   "text": "أربع",
+   "asr": "أربع",
+   "start": 9.67,
+   "end": 9.97,
+   "line": 3
+  },
+  {
+   "text": "مكيفات",
+   "asr": "مكيفات",
+   "start": 10.03,
+   "end": 10.57,
+   "line": 3
+  },
+  {
+   "text": "جدارية،",
+   "asr": "جدارية",
+   "start": 10.63,
+   "end": 11.19,
+   "line": 3
+  },
+  {
+   "text": "ومعها",
+   "asr": "ومعها",
+   "start": 11.55,
+   "end": 12.07,
+   "line": 4
+  },
+  {
+   "text": "ثلاث",
+   "asr": "ثلاث",
+   "start": 12.15,
+   "end": 12.45,
+   "line": 4
+  },
+  {
+   "text": "تصليحات",
+   "asr": "تصليحات",
+   "start": 12.53,
+   "end": 13.09,
+   "line": 4
+  },
+  {
+   "text": "صغيرة،",
+   "asr": "صغيرة",
+   "start": 13.13,
+   "end": 13.53,
+   "line": 4
+  },
+  {
+   "text": "وفحص",
+   "asr": "وفحص",
+   "start": 13.85,
+   "end": 14.25,
+   "line": 4
+  },
+  {
+   "text": "للسباكة",
+   "asr": "للسباكة",
+   "start": 14.29,
+   "end": 15.01,
+   "line": 4
+  },
+  {
+   "text": "والسخان.",
+   "asr": "والسخان",
+   "start": 15.05,
+   "end": 15.69,
+   "line": 4
+  },
+  {
+   "text": "صوّر",
+   "asr": "صور",
+   "start": 16.25,
+   "end": 16.51,
+   "line": 5
+  },
+  {
+   "text": "المكيفات",
+   "asr": "المكيفات",
+   "start": 16.57,
+   "end": 17.21,
+   "line": 5
+  },
+  {
+   "text": "اللي",
+   "asr": "اللي",
+   "start": 17.27,
+   "end": 17.41,
+   "line": 5
+  },
+  {
+   "text": "عندك،",
+   "asr": "عندك",
+   "start": 17.45,
+   "end": 17.89,
+   "line": 5
+  },
+  {
+   "text": "وأرسلها",
+   "asr": "وأرسلها",
+   "start": 18.13,
+   "end": 18.59,
+   "line": 5
+  },
+  {
+   "text": "لنا",
+   "asr": "لنا",
+   "start": 18.63,
+   "end": 18.83,
+   "line": 5
+  },
+  {
+   "text": "واتساب.",
+   "asr": "WhatsApp",
+   "start": 18.87,
+   "end": 19.39,
+   "line": 5
+  }
+ ],
+ "sfx": {
+  "remote-beep": {
+   "file": "sfx/remote-beep.wav",
+   "source": "raw/sfx_remote-beep_a.mp3",
+   "why_this_take": "take a: clean ~1.5 kHz beep, 60 ms; b-d are thinner or noisy",
+   "duration_s": 0.161,
+   "transient_at_s": 0.028
+  },
+  "ac-airflow": {
+   "file": "sfx/ac-airflow.wav",
+   "source": "raw/sfx_airflow_a.mp3",
+   "why_this_take": "take a: louvre whirr in the first second then steady air, decays cleanly (others end loud or noisy)",
+   "duration_s": 3.978,
+   "transient_at_s": 2.679
+  },
+  "panel-open": {
+   "file": "sfx/panel-open.wav",
+   "source": "raw/sfx_panel-open_c.mp3",
+   "why_this_take": "take c: click plus short creak (0.25 s event); a/b/d are a bare 60 ms click",
+   "duration_s": 1.013,
+   "transient_at_s": 0.818
+  },
+  "filter-slide": {
+   "file": "sfx/filter-slide.wav",
+   "source": "raw/sfx_filter-slide_d.mp3",
+   "why_this_take": "take d: lowest centroid (most plastic body), steady slide",
+   "duration_s": 1.408,
+   "transient_at_s": 0.584
+  },
+  "dust-tap": {
+   "file": "sfx/dust-tap.wav",
+   "source": "raw/sfx_dust-tap_c.mp3",
+   "why_this_take": "take c: two clear taps about 1 s apart, crisp onset",
+   "duration_s": 0.6,
+   "transient_at_s": 0.015
+  },
+  "spray-hiss": {
+   "file": "sfx/spray-hiss.wav",
+   "source": "raw/sfx_spray_a.mp3",
+   "why_this_take": "take a: one continuous hiss 0.1-2.7 s with no bursts or clicks",
+   "duration_s": 2.895,
+   "transient_at_s": 0.391
+  },
+  "panel-close": {
+   "file": "sfx/panel-close.wav",
+   "source": "raw/sfx_panel-close_a.mp3",
+   "why_this_take": "take a: one snap, onset at 48 ms, clean tail",
+   "duration_s": 0.443,
+   "transient_at_s": 0.054
+  },
+  "tick": {
+   "file": "sfx/tick.wav",
+   "source": "raw/shared_d01_sfx_tick_b.mp3",
+   "why_this_take": "reused from day 01 (same checklist tick), pitched up per row",
+   "duration_s": 0.485,
+   "transient_at_s": 0.148
+  },
+  "shutter": {
+   "file": "sfx/shutter.wav",
+   "source": "raw/shared_d09_sfx_shutter_b.mp3",
+   "why_this_take": "shared with day 09 (generated there): classic phone shutter, 86 ms",
+   "duration_s": 0.183,
+   "transient_at_s": 0.039
+  },
+  "msg-sent": {
+   "file": "sfx/msg-sent.wav",
+   "source": "raw/shared_d01_sfx_sent_b.mp3",
+   "why_this_take": "reused from day 01",
+   "duration_s": 0.233,
+   "transient_at_s": 0.034
+  },
+  "msg-received": {
+   "file": "sfx/msg-received.wav",
+   "source": "raw/shared_d01_sfx_recv_a.mp3",
+   "why_this_take": "reused from day 01",
+   "duration_s": 0.31,
+   "transient_at_s": 0.015
+  },
+  "logo-sting": {
+   "file": "sfx/logo-sting.wav",
+   "source": "raw/shared_d01_sfx_sting_a.mp3",
+   "why_this_take": "reused from day 01 (one brand sting for the month)",
+   "duration_s": 1.917,
+   "transient_at_s": 0.438
+  }
+ },
+ "sfx_cues": [
+  {
+   "t": 0.05,
+   "align": "peak",
+   "file_start_s": 0.022,
+   "sfx": "remote-beep",
+   "gain_db": -13,
+   "why": "f0: thumb on the remote, the unit beeps into heat mode"
+  },
+  {
+   "t": 0.15,
+   "align": "onset",
+   "file_start_s": 0.15,
+   "sfx": "ac-airflow",
+   "gain_db": -20,
+   "dur_s": 3.6,
+   "why": "louvres swing open, warm air and dust puff under L1"
+  },
+  {
+   "t": 3.33,
+   "align": "peak",
+   "file_start_s": 2.512,
+   "sfx": "panel-open",
+   "gain_db": -13,
+   "tied_to": "L1 «فلتره» start-0.05 s",
+   "why": "front panel lifts on «فلتره»"
+  },
+  {
+   "t": 3.79,
+   "align": "peak",
+   "file_start_s": 3.206,
+   "sfx": "filter-slide",
+   "gain_db": -14,
+   "tied_to": "L1 «فلتره» end+0.05 s",
+   "why": "dusty filter slides up out of the unit"
+  },
+  {
+   "t": 5.28,
+   "align": "peak",
+   "file_start_s": 5.265,
+   "sfx": "dust-tap",
+   "gain_db": -14,
+   "tied_to": "L2 «غبرة» start+0.0 s",
+   "why": "filter tapped, summer dust, on «غبرة» (inside the dive)"
+  },
+  {
+   "t": 8.7,
+   "align": "onset",
+   "file_start_s": 8.7,
+   "sfx": "spray-hiss",
+   "gain_db": -17,
+   "dur_s": 2.6,
+   "tied_to": "L3 «نغسل» start-0.05 s",
+   "why": "water mist sweeps the mesh clean on «نغسل»"
+  },
+  {
+   "t": 11.41,
+   "align": "peak",
+   "file_start_s": 11.356,
+   "sfx": "panel-close",
+   "gain_db": -13,
+   "why": "camera flies out; clean filter slides home and the panel shuts after «جدارية»"
+  },
+  {
+   "t": 12.2,
+   "align": "peak",
+   "file_start_s": 12.052,
+   "sfx": "tick",
+   "gain_db": -16,
+   "pitch_semitones": 0,
+   "tied_to": "L4 «ثلاث» start+0.05 s",
+   "why": "list row 2 «٣ إصلاحات صغيرة» check"
+  },
+  {
+   "t": 14.34,
+   "align": "peak",
+   "file_start_s": 14.227,
+   "sfx": "tick",
+   "gain_db": -16,
+   "pitch_semitones": 2,
+   "tied_to": "L4 «للسباكة» start+0.05 s",
+   "why": "list row 3 «فحص السباكة» check"
+  },
+  {
+   "t": 15.1,
+   "align": "peak",
+   "file_start_s": 14.999,
+   "sfx": "tick",
+   "gain_db": -16,
+   "pitch_semitones": 4,
+   "tied_to": "L4 «والسخان» start+0.05 s",
+   "why": "list row 4 «فحص السخان» check"
+  },
+  {
+   "t": 16.25,
+   "align": "peak",
+   "file_start_s": 16.211,
+   "sfx": "shutter",
+   "gain_db": -12,
+   "tied_to": "L5 «صوّر» start+0.0 s",
+   "why": "phone viewfinder on the AC, shutter flash on «صوّر»"
+  },
+  {
+   "t": 18.23,
+   "align": "peak",
+   "file_start_s": 18.196,
+   "sfx": "msg-sent",
+   "gain_db": -13,
+   "tied_to": "L5 «وأرسلها» start+0.1 s",
+   "why": "photo drops into the chat on «وأرسلها»"
+  },
+  {
+   "t": 19.69,
+   "align": "peak",
+   "file_start_s": 19.675,
+   "sfx": "msg-received",
+   "gain_db": -14,
+   "why": "reply bubble «وصلت الصور» pops (phone on screen)"
+  },
+  {
+   "t": 20.19,
+   "align": "peak",
+   "file_start_s": 19.752,
+   "sfx": "logo-sting",
+   "gain_db": -7,
+   "why": "end card / logo in"
+  }
+ ],
+ "music": {
+  "file": "music.wav",
+  "ducked_file": "music-ducked.wav",
+  "source": "raw/music_a.mp3",
+  "why_this_take": "take a: LRA 2.6 LU vs 3.7 for b, flatter per-second level (-14 to -16 dB), so a steadier bed under the voice",
+  "enters_at_s": 0.3,
+  "content_start_in_take_s": 0.0,
+  "take_natural_end_s": 22.2,
+  "gain_under_vo_db": -12.2,
+  "gain_between_lines_db": -8.2,
+  "gain_end_card_db": -7.2,
+  "target_voice_over_music_db": 15,
+  "measured_voice_over_music_db": {
+   "L1": 15.0,
+   "L2": 13.5,
+   "L3": 16.5,
+   "L4": 14.6,
+   "L5": 15.0
+  }
+ },
+ "room_tone": null,
+ "loudness": {
+  "mix_integrated_lufs": -14.0,
+  "mix_true_peak_dbtp": -2.3,
+  "mix_lra_lu": 4.4,
+  "recipe": "mix-preview = (vo.wav + music-ducked.wav + sfx-bus.wav) * mix_gain_db, then limiter at -1.6 dBFS",
+  "mix_gain_db": -0.6,
+  "vo_stem_lufs": -16.0
+ },
+ "notes": [
+  "VO reworded from the storyboard so it no longer reads the on-screen text (voice.md, critic day-01 #2). Anchor map for the cut: «المكيف دفا» -> L1 «دفا»; «متى», «فلتره» (L1), «الصيف» (L2) unchanged; «زيارة» -> L3 «بزيارة»; «غسيل» -> L3 «نغسل»; «لين أربع», «مكيفات جدارية» unchanged (L3); «ثلاث», «للسباكة», «والسخان» unchanged (L4); «صوّر», «وأرسلها», «واتساب» unchanged (L5).",
+  "VO ends 19.39 s (storyboard estimate 16.6 s); film 22.9 s, end card from 19.89 s.",
+  "No whooshes: whoosh-dive / whoosh-out / dust-puff were not made. The dive is carried by the music, the dust tap and the spray hiss.",
+  "No price is spoken (offer day: price only in the caption)."
+ ]
+}
