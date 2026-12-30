@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- Template: square 1:1 tip card. Fill with tip-1x1.json.
+     One tip per card, short body, logo small in the corner. -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="render-size" content="1080x1080">
+<link rel="stylesheet" href="brand.css">
+<style>
+  .tw-canvas { background: var(--mist); color: var(--ink); padding: 60px; }
+  .card { position: relative; height: 100%; border-radius: 40px; background: var(--white); overflow: hidden;
+          display: flex; flex-direction: column; padding: 70px 72px 56px; box-shadow: 0 20px 60px rgba(20,56,92,.12); }
+  .side { position: absolute; top: 0; bottom: 0; right: 0; width: 22px; background: var(--orange); }
+  .top { display: flex; align-items: center; justify-content: space-between; }
+  .badge { font-weight: 700; font-size: 34px; color: var(--white); background: var(--navy); padding: 12px 28px; border-radius: 999px; }
+  .num { font-weight: 700; font-size: 120px; line-height: 1; color: var(--orange); opacity: .9; }
+  .body { margin-top: auto; margin-bottom: auto; display: flex; flex-direction: column; gap: 26px; }
+  .tip { font-weight: 700; font-size: 70px; line-height: 1.4; color: var(--navy); margin: 0; max-height: 400px; }
+  .why { font-weight: 400; font-size: 36px; line-height: 1.6; color: var(--muted); margin: 0; }
+  .foot { display: flex; align-items: center; justify-content: space-between; }
+  .site { font-weight: 600; font-size: 28px; color: var(--navy); }
+  .logo { height: 84px; width: auto; }
+</style>
+</head>
+<body>
+<div class="tw-canvas ar">
+  <div class="card">
+    <div class="side"></div>
+    <div class="top"><span class="badge">{{badge}}</span><span class="num">{{number}}</span></div>
+    <div class="body">
+      <h1 class="tip" data-fit>{{tip}}</h1>
+      <p class="why">{{why}}</p>
+    </div>
+    <div class="foot"><span class="site en">{{site}}</span><img class="logo" src="{{BRAND}}/towering-monogram-color.png" alt=""></div>
+  </div>
+</div>
+</body>
+</html>

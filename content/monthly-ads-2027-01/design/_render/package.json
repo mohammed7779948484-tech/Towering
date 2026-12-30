@@ -1,0 +1,12 @@
+{
+  "name": "towering-render",
+  "private": true,
+  "type": "module",
+  "description": "HTML/CSS (Arabic RTL) to PNG renderer for Towering ad visuals, using Playwright Chromium",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}
