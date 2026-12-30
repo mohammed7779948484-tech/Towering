@@ -1,0 +1,9 @@
+group,keyword,match,intent,source,observed_on,location,monthly_volume,low_bid_sar,high_bid_sar,decision,reason
+brand,تاورينج ستراكشر,exact,بحث باسم الشركة,seed,2026-12-30,الرياض,,,,keep,نية عالية محددة بالمدينة أو الحي
+brand,تاورينج,phrase,بحث باسم الشركة,seed,2026-12-30,الرياض,,,,keep,صيغة عميل حقيقية أو قريبة منها
+brand,تاورنج,phrase,بحث باسم الشركة,seed,2026-12-30,الرياض,,,,keep,صيغة عميل حقيقية أو قريبة منها
+brand,تاورنق,phrase,بحث باسم الشركة,seed,2026-12-30,الرياض,,,,keep,صيغة عميل حقيقية أو قريبة منها
+brand,تاورينق,phrase,بحث باسم الشركة,seed,2026-12-30,الرياض,,,,keep,صيغة عميل حقيقية أو قريبة منها
+brand,towering structure,phrase,بحث باسم الشركة,seed,2026-12-30,الرياض,,,,keep,صيغة عميل حقيقية أو قريبة منها
+brand,towering.sa,phrase,بحث باسم الشركة,seed,2026-12-30,الرياض,,,,keep,صيغة عميل حقيقية أو قريبة منها
+brand,towering sa,phrase,بحث باسم الشركة,seed,2026-12-30,الرياض,,,,keep,صيغة عميل حقيقية أو قريبة منها

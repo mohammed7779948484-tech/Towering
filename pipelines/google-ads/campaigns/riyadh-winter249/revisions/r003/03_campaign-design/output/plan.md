@@ -1,0 +1,3 @@
+# As-built design, not write plan
+
+The configuration snapshot records the three enabled RSAs, full asset copy, pin positions and per-ad suffix; the old paused RSA is historical only. The current three share /winter249/ and the city-level Riyadh setting. A SAR350 campaign-total budget across seven calendar days is not a SAR50/day setting. Pricing/CPA assumptions carried from prior planning are not measured results. No new editor paste package or deployment export produced. The old schema cannot represent total budget, paused keywords or RSA pins natively; they are explicitly preserved in `observed_only` and are not consumed by existing export tools. Asset association flags that were not confirmed are deliberately incomplete. See [campaign.yaml](../../campaign.yaml).
