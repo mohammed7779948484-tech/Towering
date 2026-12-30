@@ -2,6 +2,8 @@
 
 ## Pipeline history
 
+- 2026-12-30: Added a [sanitized reconciliation and monitoring checkpoint](../pipelines/google-ads/campaigns/riyadh-winter249/reconciliation.md) for the winter offer. Previous drafts remain as evidence; no approval, release or private account/audit exports were committed.
+
 - 2026-12-30: Added draft records `riyadh-winter249` and `riyadh-winter249-brand` (Search, winter 249 SAR visit) and campaign group `riyadh-winter249` in `pipelines/google-ads/`. Stages 01 to 04 drafted, no checks signed, no approval, nothing staged in Google Ads.
 - 2026-12-15: Added Google Search preparation, local Chrome handoff and monitoring in `pipelines/google-ads/`, with project skills and a specialist agent. The workflow reads the existing knowledge cards.
 
