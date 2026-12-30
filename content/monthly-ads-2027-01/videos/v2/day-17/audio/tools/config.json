@@ -1,0 +1,379 @@
+{
+ "film": "Towering Structure day-17 (Sat 16 Jan 2027) v2 «لمعة الرخام», 9:16 (no offer)",
+ "end_card_tail_s": 3.5,
+ "end_card_gap_s": 0.5,
+ "lines": [
+  {
+   "line": 1,
+   "text": "تمشي بالمجلس… والرخام ولا كأنه رخام؟",
+   "prompt": "[softly] تمشي بالمجلس… والرخام ولا كأنه رخام؟",
+   "take": "raw/L1_b_l5uWF1G1.mp3",
+   "take_label": "b",
+   "gen_id": "l5uWF1G1ZWj0gSFYlRKM",
+   "lang_p": 0.724,
+   "scribe_heard": "تمشي بالمجلس والرخام ولا كأنه رخام",
+   "asr": [
+    [
+     "تمشي",
+     0.08,
+     0.44
+    ],
+    [
+     "بالمجلس",
+     0.46,
+     1.24
+    ],
+    [
+     "والرخام",
+     1.78,
+     2.46
+    ],
+    [
+     "ولا",
+     2.76,
+     3.0
+    ],
+    [
+     "كأنه",
+     3.06,
+     3.38
+    ],
+    [
+     "رخام",
+     3.44,
+     3.9
+    ]
+   ],
+   "first_word_at": 0.35,
+   "gain_db": 8.0
+  },
+  {
+   "line": 2,
+   "text": "مو كل رخام يتحمّل الجلي، نشوفه أول.",
+   "prompt": "[warmly] مو كل رخام يتحمّل الجلي، نشوفه أول.",
+   "take": "raw/L2v2_a_Rveefx78.mp3",
+   "take_label": "v2 a",
+   "gen_id": "Rveefx78OeoR0VxK4qBg",
+   "lang_p": 0.955,
+   "scribe_heard": "مو كل رخام يتحمل الجلي. نشوفه أول",
+   "asr": [
+    [
+     "مو",
+     0.1,
+     0.22
+    ],
+    [
+     "كل",
+     0.3,
+     0.46
+    ],
+    [
+     "رخام",
+     0.54,
+     0.9
+    ],
+    [
+     "يتحمل",
+     0.94,
+     1.4
+    ],
+    [
+     "الجلي.",
+     1.44,
+     1.9
+    ],
+    [
+     "نشوفه",
+     2.28,
+     2.74
+    ],
+    [
+     "أول",
+     2.76,
+     3.14
+    ]
+   ],
+   "gap_before": 0.5
+  },
+  {
+   "line": 3,
+   "text": "نجليه ونلمّعه، رخام كان أو بورسلان.",
+   "prompt": "[warmly] نجليه ونلمّعه، رخام كان أو بورسلان.",
+   "take": "raw/L3_b_nYN6ShhZ.mp3",
+   "take_label": "b",
+   "gen_id": "nYN6ShhZ42ZsRAszjwkx",
+   "lang_p": 0.666,
+   "scribe_heard": "نجليه ونلمعه رخام كان أو بورسلان",
+   "asr": [
+    [
+     "نجليه",
+     0.1,
+     0.84
+    ],
+    [
+     "ونلمعه",
+     0.9,
+     1.58
+    ],
+    [
+     "رخام",
+     2.02,
+     2.4
+    ],
+    [
+     "كان",
+     2.46,
+     2.78
+    ],
+    [
+     "أو",
+     2.96,
+     3.12
+    ],
+    [
+     "بورسلان",
+     3.14,
+     3.78
+    ]
+   ],
+   "gap_before": 0.6
+  },
+  {
+   "line": 4,
+   "text": "وبعض البقع يمكن ما تروح كلها… نصارحك فيها قبل ما نبدأ.",
+   "prompt": "[warmly] وبعض البقع يمكن ما تروح كلها… نصارحك فيها قبل نبدأ.",
+   "take": "raw/L4_a_42kNL1ZU.mp3",
+   "take_label": "a",
+   "gen_id": "42kNL1ZURSXe3zTRIODV",
+   "lang_p": 0.958,
+   "scribe_heard": "وبعض البقع يمكن ما تروح كلها. نصاححك فيها قبل ما نبدأ",
+   "asr": [
+    [
+     "وبعض",
+     0.06,
+     0.4
+    ],
+    [
+     "البقع",
+     0.44,
+     0.82
+    ],
+    [
+     "يمكن",
+     1.14,
+     1.48
+    ],
+    [
+     "ما",
+     1.52,
+     1.64
+    ],
+    [
+     "تروح",
+     1.68,
+     1.94
+    ],
+    [
+     "كلها.",
+     1.98,
+     2.44
+    ],
+    [
+     "نصاححك",
+     2.92,
+     3.4
+    ],
+    [
+     "فيها",
+     3.46,
+     3.7
+    ],
+    [
+     "قبل",
+     3.74,
+     3.92
+    ],
+    [
+     "ما",
+     3.96,
+     4.1
+    ],
+    [
+     "نبدأ",
+     4.1,
+     4.32
+    ]
+   ],
+   "gap_before": 0.6
+  },
+  {
+   "line": 5,
+   "text": "صوّرها من قريب، وأرسلها لنا واتساب.",
+   "prompt": "[warmly] صوّرها من قريب، وأرسلها لنا واتساب.",
+   "take": "raw/L5_a_8UZcrkMO.mp3",
+   "take_label": "a",
+   "gen_id": "8UZcrkMO5MJsPVmBvN0C",
+   "lang_p": 0.948,
+   "scribe_heard": "صورها من قريب وأرسلها لنا WhatsApp",
+   "asr": [
+    [
+     "صورها",
+     0.1,
+     0.54
+    ],
+    [
+     "من",
+     0.58,
+     0.7
+    ],
+    [
+     "قريب",
+     0.74,
+     1.14
+    ],
+    [
+     "وأرسلها",
+     1.38,
+     1.92
+    ],
+    [
+     "لنا",
+     1.96,
+     2.18
+    ],
+    [
+     "WhatsApp",
+     2.22,
+     2.74
+    ]
+   ],
+   "gap_before": 0.55
+  }
+ ],
+ "music": {
+  "src": "raw/music_a_cfXtVqfZ.mp3",
+  "why": "one take (budget): slow solo oud with a glassy bell pad and a soft frame-drum pulse; it starts almost silent and opens up (-51 dB in second 0, -16 to -24 dB from second 4), which suits «opens up at S3»; because its level drifts, the ducking sets one gain per line (per_line) so each line sits about 15 dB over it",
+  "enter": 0.0,
+  "fade_in_s": 0.5,
+  "voice_over_music_db": 15,
+  "gap_lift_db": 4,
+  "intro_lift_db": 4,
+  "end_card_lift_db": 5,
+  "per_line": true
+ },
+ "sfx": {
+  "footstep": {
+   "src": "raw/sfx_footstep_b_jHhUZEzR.mp3",
+   "why": "take b: one crisp slipper slap on stone (53 ms) with a short room tail; a is soft and late"
+  },
+  "tick": {
+   "src": "raw/shared_d01_sfx_tick_b.mp3",
+   "why": "reused from day 01 (one soft check, the «؟» turning into a check)"
+  },
+  "polisher": {
+   "src": "raw/sfx_polisher_b_j0vdoavC.mp3",
+   "why": "take b: steady motor hum with pad swishes all the way through (a ends on a clunk at 2.7 s)",
+   "fade_out_s": 0.6
+  },
+  "cloth-buff": {
+   "src": "raw/shared_d09_sfx_cloth-wipe_b.mp3",
+   "why": "shared with day 09: soft cloth swishes, used for the buff over the stain"
+  },
+  "shutter": {
+   "src": "raw/shared_d09_sfx_shutter_b.mp3",
+   "why": "shared with day 09"
+  },
+  "msg-sent": {
+   "src": "raw/shared_d01_sfx_sent_b.mp3",
+   "why": "reused from day 01"
+  },
+  "logo-sting": {
+   "src": "raw/shared_d01_sfx_sting_a.mp3",
+   "why": "reused from day 01"
+  }
+ },
+ "cues": [
+  {
+   "t": 0.08,
+   "sfx": "footstep",
+   "gain_db": -10,
+   "why": "f2: a slipper lands on the dull marble (real object inside 0.3 s); the finger stripe starts"
+  },
+  {
+   "t": 0.74,
+   "sfx": "footstep",
+   "gain_db": -13,
+   "why": "the second step, under «تمشي بالمجلس» (the true-to-life moment: walking across your own majlis)"
+  },
+  {
+   "word": "نشوفه",
+   "line": 2,
+   "offset": 0.05,
+   "sfx": "tick",
+   "gain_db": -20,
+   "why": "inside the magnifier the «؟» turns into a check on «نشوفه»"
+  },
+  {
+   "word": "نجليه",
+   "line": 3,
+   "offset": -0.2,
+   "sfx": "polisher",
+   "gain_db": -22,
+   "dur_s": 3.6,
+   "fade_s": 1.0,
+   "why": "the polisher pad sweeps the floor and the reflection resolves (kept low under the voice)"
+  },
+  {
+   "word": "البقع",
+   "line": 4,
+   "offset": 0.0,
+   "sfx": "cloth-buff",
+   "gain_db": -15,
+   "dur_s": 0.9,
+   "fade_s": 0.3,
+   "align": "onset",
+   "why": "first pass over the tea stain"
+  },
+  {
+   "word": "تروح",
+   "line": 4,
+   "offset": 0.0,
+   "sfx": "cloth-buff",
+   "gain_db": -17,
+   "dur_s": 0.8,
+   "fade_s": 0.3,
+   "align": "onset",
+   "why": "second pass: the stain fades but a ghost stays"
+  },
+  {
+   "word": "صوّرها",
+   "line": 5,
+   "offset": 0.0,
+   "sfx": "shutter",
+   "gain_db": -12,
+   "why": "the specular band becomes the phone's shutter flash"
+  },
+  {
+   "word": "وأرسلها",
+   "line": 5,
+   "offset": 0.1,
+   "sfx": "msg-sent",
+   "gain_db": -13,
+   "why": "photo flies into the chat"
+  },
+  {
+   "rel": "end_card",
+   "offset": 0.3,
+   "sfx": "logo-sting",
+   "gain_db": -7,
+   "why": "end card / logo in"
+  }
+ ],
+ "notes": [
+  "VO rewritten so it does not read the on-screen text. Anchor map: «رخام المجلس» -> L1 «بالمجلس… والرخام»; «طفى» -> L1 «ولا كأنه رخام» (the dull-floor beat); «قبل أي شي» dropped (the screen still shows it); «مو كل» unchanged (L2); «نشوفها» -> L2 «نشوفه»; «ونقول لك» (L2) dropped; «جلي» -> L3 «نجليه»; «للرخام والبورسلان» -> L3 «رخام كان أو بورسلان»; «البقع» unchanged; «ممكن ما تطلع» -> L4 «يمكن ما تروح»; «ونقول لك» (L4) -> «نصارحك»; «صوّر» -> L5 «صوّرها»; «وأرسلها», «واتساب» unchanged.",
+  "L2 first wording «بس مو كل رخام يتحمّل الجلي، فنشوفه أول ونعلّمك.» put speech at 18.9 s, over the 18 s cap; replaced by the shorter L2v2 (both first takes kept in raw/).",
+  "L4's take says «قبل ما نبدأ» (the model added «ما», natural Najdi); the text above follows what was spoken. Scribe wrote «نصارحك» as «نصاححك»: check by ear that the ر is clear.",
+  "No offer, no price; honest limits spoken (not every marble suits polishing, we look first; some stains may not all come out); no before/after claim; nothing electrical (the polisher is heard, its cord is never mentioned).",
+  "L1 trimmed +8 dB: the [softly] take measured 11 dB under the other lines, too quiet for the hook; it now sits about 3 dB under them, so it still reads as softer."
+ ]
+}

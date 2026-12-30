@@ -1,0 +1,372 @@
+{
+ "film": "Towering Structure day-15 (Thu 14 Jan 2027) v2 «الباب اللي يبي دفّة», 9:16 (no offer)",
+ "end_card_tail_s": 3.5,
+ "end_card_gap_s": 0.5,
+ "lines": [
+  {
+   "line": 1,
+   "text": "كل مرة لازم تدفّه بكتفك؟",
+   "prompt": "[curious] كل مرة لازم تدفّه بكتفك؟",
+   "take": "raw/L1_a_M7huNzmy.mp3",
+   "take_label": "a",
+   "gen_id": "M7huNzmyJBaAvvBaOVW7",
+   "lang_p": 0.972,
+   "scribe_heard": "كل مرة لازم تدفعها بكتفك؟",
+   "asr": [
+    [
+     "كل",
+     0.08,
+     0.28
+    ],
+    [
+     "مرة",
+     0.34,
+     0.62
+    ],
+    [
+     "لازم",
+     0.66,
+     0.96
+    ],
+    [
+     "تدفعها",
+     1.0,
+     1.4
+    ],
+    [
+     "بكتفك؟",
+     1.44,
+     2.02
+    ]
+   ],
+   "first_word_at": 0.75
+  },
+  {
+   "line": 2,
+   "text": "غالبًا برغي بالمفصلة مرخي، أو لسان القفل نازل شوي.",
+   "prompt": "[warmly] غالبًا برغي بالمفصلة مرخي، أو لسان القفل نازل شوي.",
+   "take": "raw/L2_a_Ge4Kz8M6.mp3",
+   "take_label": "a",
+   "gen_id": "Ge4Kz8M633LwBG9u9gWa",
+   "lang_p": 0.985,
+   "scribe_heard": "غالباً برغي بالمفصلة مرخي أو لسان القفل نازل شوي",
+   "asr": [
+    [
+     "غالباً",
+     0.2,
+     0.84
+    ],
+    [
+     "برغي",
+     1.06,
+     1.4
+    ],
+    [
+     "بالمفصلة",
+     1.44,
+     2.08
+    ],
+    [
+     "مرخي",
+     2.14,
+     2.56
+    ],
+    [
+     "أو",
+     2.96,
+     3.24
+    ],
+    [
+     "لسان",
+     3.36,
+     3.74
+    ],
+    [
+     "القفل",
+     3.76,
+     4.22
+    ],
+    [
+     "نازل",
+     4.28,
+     4.62
+    ],
+    [
+     "شوي",
+     4.66,
+     5.04
+    ]
+   ],
+   "gap_before": 0.8
+  },
+  {
+   "line": 3,
+   "text": "نشدّه، ونعدّل المقبض واللسان، لين يتسكّر لحاله.",
+   "prompt": "[warmly] نشدّه، ونعدّل المقبض واللسان، لين يتسكّر لحاله.",
+   "take": "raw/L3_a_GftHkSU7.mp3",
+   "take_label": "a",
+   "gen_id": "GftHkSU7TRwdxfObKuVV",
+   "lang_p": 0.883,
+   "scribe_heard": "نشده ونعدل المقبض واللسان لين يتسكر لحاله",
+   "asr": [
+    [
+     "نشده",
+     0.08,
+     0.64
+    ],
+    [
+     "ونعدل",
+     1.04,
+     1.52
+    ],
+    [
+     "المقبض",
+     1.6,
+     2.08
+    ],
+    [
+     "واللسان",
+     2.12,
+     2.78
+    ],
+    [
+     "لين",
+     3.08,
+     3.46
+    ],
+    [
+     "يتسكر",
+     3.52,
+     4.04
+    ],
+    [
+     "لحاله",
+     4.059,
+     4.52
+    ]
+   ],
+   "gap_before": 0.5
+  },
+  {
+   "line": 4,
+   "text": "نشوف صورته، ونتفق على الشغل وسعره قبل نبدأ.",
+   "prompt": "[warmly] نشوف صورته، ونتفق على الشغل وسعره قبل نبدأ.",
+   "take": "raw/L4_b_RgX3JMKn.mp3",
+   "take_label": "b",
+   "gen_id": "RgX3JMKnobXkhO84GJt3",
+   "lang_p": 0.823,
+   "scribe_heard": "نشوف صورته ونتفق على الشغل وسعره قبل نبدأ.",
+   "asr": [
+    [
+     "نشوف",
+     0.08,
+     0.4
+    ],
+    [
+     "صورته",
+     0.44,
+     0.9
+    ],
+    [
+     "ونتفق",
+     1.28,
+     1.78
+    ],
+    [
+     "على",
+     1.86,
+     2.0
+    ],
+    [
+     "الشغل",
+     2.02,
+     2.4
+    ],
+    [
+     "وسعره",
+     2.46,
+     3.0
+    ],
+    [
+     "قبل",
+     3.06,
+     3.3
+    ],
+    [
+     "نبدأ.",
+     3.34,
+     3.7
+    ]
+   ],
+   "gap_before": 0.55
+  },
+  {
+   "line": 5,
+   "text": "صوّره، وأرسله لنا واتساب.",
+   "prompt": "[warmly] صوّره، وأرسله لنا واتساب.",
+   "take": "raw/L5_a_1In5Nve7.mp3",
+   "take_label": "a",
+   "gen_id": "1In5Nve7TPcpC1mpkd6D",
+   "lang_p": 0.669,
+   "scribe_heard": "صوره وأرسله لنا WhatsApp",
+   "asr": [
+    [
+     "صوره",
+     0.12,
+     0.54
+    ],
+    [
+     "وأرسله",
+     0.92,
+     1.42
+    ],
+    [
+     "لنا",
+     1.46,
+     1.72
+    ],
+    [
+     "WhatsApp",
+     1.76,
+     2.28
+    ]
+   ],
+   "gap_before": 0.5
+  }
+ ],
+ "music": {
+  "src": "raw/music_a_EzusUGXB.mp3",
+  "why": "one take (budget): plucked oud and muted nylon guitar, fingertip darbuka, shaker; steady (LRA 3.7 LU, -13 to -17 dB per second)",
+  "enter": 0.0,
+  "fade_in_s": 0.8,
+  "voice_over_music_db": 15,
+  "gap_lift_db": 4,
+  "intro_lift_db": 4,
+  "end_card_lift_db": 5
+ },
+ "sfx": {
+  "door-bump": {
+   "src": "raw/sfx_door-bump_a_Bho3wQgS.mp3",
+   "why": "take a: hollow knock at 0.21 s with a short bounce tail (b is 70 ms later and thinner)"
+  },
+  "door-shove": {
+   "src": "raw/sfx_door-shove_a_po9wPYvo.mp3",
+   "why": "take a: scrape then one solid latch slam, lowest centroid (1.4 kHz, most wood body)"
+  },
+  "screwdriver": {
+   "src": "raw/sfx_screwdriver_a_a5Q7oEXn.mp3",
+   "why": "take a: six small turn transients (0.34-0.92 s), as prompted; b is one event"
+  },
+  "metal-adjust": {
+   "src": "raw/shared_d06_sfx_mixer-handle_b.mp3",
+   "why": "shared with day 06: one clean metal turn-click, used for the brass lever being tightened"
+  },
+  "smooth-close": {
+   "src": "raw/sfx_smooth-close_a_U2tru9On.mp3",
+   "why": "take a: soft close with one quiet latch click (-9.6 dB peak vs -5.6 for b)"
+  },
+  "shutter": {
+   "src": "raw/shared_d09_sfx_shutter_b.mp3",
+   "why": "shared with day 09"
+  },
+  "msg-sent": {
+   "src": "raw/shared_d01_sfx_sent_b.mp3",
+   "why": "reused from day 01"
+  },
+  "msg-received": {
+   "src": "raw/shared_d01_sfx_recv_a.mp3",
+   "why": "reused from day 01"
+  },
+  "door-close": {
+   "src": "raw/shared_d09_sfx_door-close_a.mp3",
+   "why": "shared with day 09: soft door close with one latch, for the door-swing wipe into the end card"
+  },
+  "logo-sting": {
+   "src": "raw/shared_d01_sfx_sting_a.mp3",
+   "why": "reused from day 01"
+  }
+ },
+ "cues": [
+  {
+   "t": 0.2,
+   "sfx": "door-bump",
+   "gain_db": -9,
+   "why": "f6: the door swings shut, hits the frame and bounces back ajar (real object inside 0.3 s)"
+  },
+  {
+   "line_end": 1,
+   "offset": 0.25,
+   "sfx": "door-shove",
+   "gain_db": -9,
+   "why": "the true-to-life moment: right after «بكتفك؟» a shoulder shoves it and the latch slams home (frame shake)"
+  },
+  {
+   "word": "نشدّه",
+   "line": 3,
+   "offset": -0.05,
+   "sfx": "screwdriver",
+   "gain_db": -14,
+   "align": "onset",
+   "why": "x-ray hinge: the screwdriver turns the screw home"
+  },
+  {
+   "word": "ونعدّل",
+   "line": 3,
+   "offset": 0.1,
+   "sfx": "metal-adjust",
+   "gain_db": -16,
+   "why": "the brass lever is tightened"
+  },
+  {
+   "word": "لحاله",
+   "line": 3,
+   "offset": 0.0,
+   "sfx": "smooth-close",
+   "gain_db": -11,
+   "why": "the door swings shut by itself and the latch clicks clean, exactly on «لحاله»"
+  },
+  {
+   "word": "صوّره",
+   "line": 5,
+   "offset": 0.0,
+   "sfx": "shutter",
+   "gain_db": -12,
+   "why": "viewfinder on the door, shutter on «صوّره»"
+  },
+  {
+   "word": "وأرسله",
+   "line": 5,
+   "offset": 0.1,
+   "sfx": "msg-sent",
+   "gain_db": -13,
+   "why": "photo flies into the chat"
+  },
+  {
+   "rel": "vo_end",
+   "offset": 0.15,
+   "sfx": "msg-received",
+   "gain_db": -15,
+   "why": "reply bubble (phone on screen)"
+  },
+  {
+   "rel": "end_card",
+   "offset": 0.05,
+   "sfx": "door-close",
+   "gain_db": -15,
+   "why": "the door swings shut across frame: its dark side becomes the end card"
+  },
+  {
+   "rel": "end_card",
+   "offset": 0.5,
+   "sfx": "logo-sting",
+   "gain_db": -7,
+   "why": "logo in"
+  }
+ ],
+ "notes": [
+  "VO rewritten so it does not read the on-screen text. Anchor map: «ما يتسكّر/بدفّة» -> L1 «تدفّه بكتفك» (the shove lands after the question, not on a word); «غالبًا» unchanged; «مفصلة» -> L2 «بالمفصلة»; «أو لسان» unchanged; «نشد» -> L3 «نشدّه»; «ونضبط» -> L3 «ونعدّل»; «لين يتسكّر» unchanged; «بدون» -> L3 «لحاله» (latch click); «ونتفق», «قبل» in L4; «صوّر» -> L5 «صوّره»; «وأرسله», «واتساب» unchanged.",
+  "L4 says the required scope line «نتفق على الشغل وسعره قبل نبدأ» and adds «نشوف صورته» first (single services are quoted after seeing photos). The storyboard's S4 on-screen text is the same phrase, so the motion team should change S4's type (for example «السعر قبل الشغل» or «من الصورة نعرف الشغل») to keep the voice from reading the screen.",
+  "Scribe wrote L1's «تدفّه» as «تدفعها». In Arabic دفع also means push, so the meaning holds, but the owner should hear it once.",
+  "No offer, no price; hinge, handle and latch only; no locksmithing, no smart locks, nothing electrical."
+ ]
+}

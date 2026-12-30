@@ -1,0 +1,427 @@
+{
+ "film": "Towering Structure day-20 (Tue 19 Jan 2027) v2 «قبل، أثناء، بعد», 9:16 (no offer)",
+ "end_card_tail_s": 3.5,
+ "end_card_gap_s": 0.5,
+ "lines": [
+  {
+   "line": 1,
+   "text": "لحظة… خلني أصوّره قبل لا أفكه.",
+   "prompt": "[warmly] لحظة… خلني أصوّره قبل لا أفكه.",
+   "take": "raw/L1_b_KWe7fjkt.mp3",
+   "take_label": "b",
+   "gen_id": "KWe7fjkth3YF6uPuXcTt",
+   "lang_p": 0.988,
+   "scribe_heard": "لحظة خلني أصوره قبل لا أفكه",
+   "asr": [
+    [
+     "لحظة",
+     0.1,
+     0.54
+    ],
+    [
+     "خلني",
+     0.96,
+     1.22
+    ],
+    [
+     "أصوره",
+     1.26,
+     1.88
+    ],
+    [
+     "قبل",
+     1.94,
+     2.16
+    ],
+    [
+     "لا",
+     2.2,
+     2.28
+    ],
+    [
+     "أفكه",
+     2.3,
+     2.8
+    ]
+   ],
+   "first_word_at": 0.35
+  },
+  {
+   "line": 2,
+   "text": "أول صورة: مثل ما لقيناه.",
+   "prompt": "[warmly] أول صورة: مثل ما لقيناه.",
+   "take": "raw/L2_b_L2iX4wK4.mp3",
+   "take_label": "b",
+   "gen_id": "L2iX4wK4u5Z5gJJnsXvg",
+   "lang_p": 0.947,
+   "scribe_heard": "أول صورة مثل ما لقيناه",
+   "asr": [
+    [
+     "أول",
+     0.06,
+     0.4
+    ],
+    [
+     "صورة",
+     0.44,
+     0.76
+    ],
+    [
+     "مثل",
+     1.24,
+     1.5
+    ],
+    [
+     "ما",
+     1.54,
+     1.66
+    ],
+    [
+     "لقيناه",
+     1.68,
+     2.14
+    ]
+   ],
+   "gap_before": 0.6
+  },
+  {
+   "line": 3,
+   "text": "والثانية وهو مفكوك: وش لقينا فيه.",
+   "prompt": "[warmly] والثانية وهو مفكوك: وش لقينا فيه.",
+   "take": "raw/L3v2_a_O8pw98LZ.mp3",
+   "take_label": "v2 a",
+   "gen_id": "O8pw98LZfrHIZNOMgrVp",
+   "lang_p": 0.984,
+   "scribe_heard": "والثانية وهو مفكوك. وش لقينا فيه؟",
+   "asr": [
+    [
+     "والثانية",
+     0.08,
+     0.74
+    ],
+    [
+     "وهو",
+     1.0,
+     1.22
+    ],
+    [
+     "مفكوك.",
+     1.28,
+     1.84
+    ],
+    [
+     "وش",
+     2.34,
+     2.5
+    ],
+    [
+     "لقينا",
+     2.54,
+     2.94
+    ],
+    [
+     "فيه؟",
+     3.0,
+     3.2
+    ]
+   ],
+   "gap_before": 0.9
+  },
+  {
+   "line": 4,
+   "text": "والثالثة بعد ما خلّصنا.",
+   "prompt": "[warmly] والثالثة بعد ما خلّصنا.",
+   "take": "raw/L4_a_KGa1WR9j.mp3",
+   "take_label": "a",
+   "gen_id": "KGa1WR9jFPus6EeMvpr8",
+   "lang_p": 0.813,
+   "scribe_heard": "والثالثة بعد ما خلصنا",
+   "asr": [
+    [
+     "والثالثة",
+     0.08,
+     0.78
+    ],
+    [
+     "بعد",
+     1.08,
+     1.34
+    ],
+    [
+     "ما",
+     1.38,
+     1.48
+    ],
+    [
+     "خلصنا",
+     1.52,
+     2.06
+    ]
+   ],
+   "gap_before": 0.8
+  },
+  {
+   "line": 5,
+   "text": "ونوريك الصور… كل خطوة قدامك.",
+   "prompt": "[warmly] ونوريك الصور… كل خطوة قدامك.",
+   "take": "raw/L5_a_qUnDGSmO.mp3",
+   "take_label": "a",
+   "gen_id": "qUnDGSmO29985LMAQu3D",
+   "lang_p": 0.968,
+   "scribe_heard": "ونوريك الصور كل خطوة قدامك",
+   "asr": [
+    [
+     "ونوريك",
+     0.06,
+     0.54
+    ],
+    [
+     "الصور",
+     0.58,
+     1.14
+    ],
+    [
+     "كل",
+     1.56,
+     1.88
+    ],
+    [
+     "خطوة",
+     1.96,
+     2.32
+    ],
+    [
+     "قدامك",
+     2.36,
+     3.0
+    ]
+   ],
+   "gap_before": 0.7
+  },
+  {
+   "line": 6,
+   "text": "وعندك شي يبيله تصليح؟ صوّره، وأرسله لنا واتساب.",
+   "prompt": "[warmly] وعندك شي يبي له تصليح؟ صوّره، وأرسله لنا واتساب.",
+   "take": "raw/L6_b_BYWLvT5n.mp3",
+   "take_label": "b",
+   "gen_id": "BYWLvT5nzGYVe8P5NPiv",
+   "lang_p": 0.853,
+   "scribe_heard": "وعندك شي يبيله تصليح؟ صوره وارسله لنا WhatsApp.",
+   "asr": [
+    [
+     "وعندك",
+     0.06,
+     0.44
+    ],
+    [
+     "شي",
+     0.48,
+     0.6
+    ],
+    [
+     "يبيله",
+     0.66,
+     0.96
+    ],
+    [
+     "تصليح؟",
+     1.02,
+     1.5
+    ],
+    [
+     "صوره",
+     1.94,
+     2.36
+    ],
+    [
+     "وارسله",
+     2.7,
+     3.08
+    ],
+    [
+     "لنا",
+     3.14,
+     3.32
+    ],
+    [
+     "WhatsApp.",
+     3.36,
+     3.88
+    ]
+   ],
+   "gap_before": 0.6
+  }
+ ],
+ "music": {
+  "src": "raw/music_a_KcYsXklx.mp3",
+  "why": "one take (budget): soft wooden-click pulse, muted marimba, electric-piano chords, warm bass; very steady (LRA 5.8 LU, -11 to -15 dB per second)",
+  "enter": 0.0,
+  "fade_in_s": 1.0,
+  "voice_over_music_db": 15,
+  "gap_lift_db": 4,
+  "intro_lift_db": 4,
+  "end_card_lift_db": 5
+ },
+ "sfx": {
+  "drip": {
+   "src": "raw/shared_d06_sfx_drip-night_a.mp3",
+   "why": "shared with day 06: single plink with a short bathroom tail"
+  },
+  "shutter": {
+   "src": "raw/shared_d09_sfx_shutter_b.mp3",
+   "why": "shared with days 03/09/11/15/17: the phone shutter"
+  },
+  "toolbox-latch": {
+   "src": "raw/shared_d01_sfx_latch_b.mp3",
+   "why": "reused from day 01: the toolbox latch"
+  },
+  "screwdriver": {
+   "src": "raw/shared_d15_sfx_screwdriver_a.mp3",
+   "why": "shared with day 15: small screw turns (the lever's cap screw)"
+  },
+  "cloth": {
+   "src": "raw/shared_d09_sfx_cloth-wipe_b.mp3",
+   "why": "shared with day 09: soft cloth, the cartridge set down on it"
+  },
+  "mixer-handle": {
+   "src": "raw/shared_d06_sfx_mixer-handle_b.mp3",
+   "why": "shared with day 06: the lever goes back on with one metal click"
+  },
+  "tick": {
+   "src": "raw/shared_d01_sfx_tick_b.mp3",
+   "why": "reused from day 01: one soft check over print 3"
+  },
+  "msg-sent": {
+   "src": "raw/shared_d01_sfx_sent_b.mp3",
+   "why": "reused from day 01"
+  },
+  "msg-received": {
+   "src": "raw/shared_d01_sfx_recv_a.mp3",
+   "why": "reused from day 01"
+  },
+  "logo-sting": {
+   "src": "raw/shared_d01_sfx_sting_a.mp3",
+   "why": "reused from day 01"
+  }
+ },
+ "cues": [
+  {
+   "t": 0.05,
+   "sfx": "drip",
+   "gain_db": -10,
+   "why": "f0: the drop falls from the spout in the viewfinder (real object inside 0.3 s)"
+  },
+  {
+   "word": "أصوّره",
+   "line": 1,
+   "offset": 0.0,
+   "sfx": "shutter",
+   "gain_db": -10,
+   "why": "shutter 1 on «أصوّره»: the film's loudest frame, print 1 drops into «قبل»"
+  },
+  {
+   "line_end": 1,
+   "offset": 0.3,
+   "sfx": "toolbox-latch",
+   "gain_db": -17,
+   "why": "the small true-to-life moment: photo taken, now he opens the toolbox"
+  },
+  {
+   "word": "صورة",
+   "line": 2,
+   "offset": 0.1,
+   "sfx": "drip",
+   "gain_db": -19,
+   "why": "print 1 is still a live photo: its drop falls once more"
+  },
+  {
+   "line_end": 2,
+   "offset": 0.12,
+   "sfx": "screwdriver",
+   "gain_db": -16,
+   "dur_s": 0.6,
+   "fade_s": 0.2,
+   "align": "onset",
+   "why": "between the photos: the lever's cap screw comes out"
+  },
+  {
+   "line_end": 2,
+   "offset": 0.75,
+   "sfx": "cloth",
+   "gain_db": -19,
+   "dur_s": 0.45,
+   "fade_s": 0.2,
+   "align": "onset",
+   "why": "the cartridge is set down on a cloth"
+  },
+  {
+   "word": "والثانية",
+   "line": 3,
+   "offset": 0.0,
+   "sfx": "shutter",
+   "gain_db": -12,
+   "why": "shutter 2: print 2 «أثناء»"
+  },
+  {
+   "line_end": 3,
+   "offset": 0.25,
+   "sfx": "mixer-handle",
+   "gain_db": -15,
+   "why": "reassembly: the lever goes back on"
+  },
+  {
+   "word": "والثالثة",
+   "line": 4,
+   "offset": 0.0,
+   "sfx": "shutter",
+   "gain_db": -12,
+   "why": "shutter 3: print 3 «بعد»"
+  },
+  {
+   "word": "خلّصنا",
+   "line": 4,
+   "edge": "end",
+   "offset": 0.05,
+   "sfx": "tick",
+   "gain_db": -19,
+   "why": "check pops over print 3; the strip is complete"
+  },
+  {
+   "line_start": 5,
+   "offset": -0.05,
+   "sfx": "msg-received",
+   "gain_db": -15,
+   "why": "the customer's phone: «صور الشغل اليوم» arrives with the three prints"
+  },
+  {
+   "word": "صوّره",
+   "line": 6,
+   "offset": 0.0,
+   "sfx": "shutter",
+   "gain_db": -11,
+   "why": "shutter 4: now the viewer's phone, their own problem"
+  },
+  {
+   "word": "وأرسله",
+   "line": 6,
+   "offset": 0.1,
+   "sfx": "msg-sent",
+   "gain_db": -13,
+   "why": "photo flies into the chat"
+  },
+  {
+   "rel": "end_card",
+   "offset": 0.3,
+   "sfx": "logo-sting",
+   "gain_db": -7,
+   "why": "iris closes onto the end card"
+  }
+ ],
+ "notes": [
+  "VO rewritten: the storyboard VO read the screen text almost line for line. The voice is now the technician talking while he works. Anchor map: «قبل يفك» -> L1 «قبل لا أفكه»; «يصوّر» -> L1 «أصوّره» (shutter 1); «قبل» (print 1) -> L2 «أول صورة»; «الوضع» -> L2 «لقيناه»; «أثناء» -> L3 «والثانية» (shutter 2); «وش انفك» -> L3 «مفكوك»; «ووش لقى» -> L3 «وش لقينا»; «بعد» -> L4 «والثالثة» (shutter 3); «انسوّى» -> L4 «خلّصنا» (check); «نصوّر» -> L5 «ونوريك الصور»; «بعينك» -> L5 «قدامك»; L6 «صوّره» (shutter 4), «وأرسله», «واتساب».",
+  "Wording stays at «نوريك الصور» (no report promise). «وش انسوّى» was avoided because on day 09 Scribe heard it as «وش نسوي».",
+  "L3 first wording «الثانية وهو مفكوك، تبيّن وش لقينا.» was heard by Scribe as «…ضفكوك. تبين وش لقينا؟» («تبين» = do you want), so it was rewritten to L3v2 and generated once more (first takes kept in raw/).",
+  "L6 text uses «يبيله» (one word, as spoken and as Scribe wrote it); the prompt had «يبي له».",
+  "No offer, no price; gloved hand only; nothing electrical."
+ ]
+}
