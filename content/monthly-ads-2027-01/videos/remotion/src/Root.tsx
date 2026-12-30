@@ -13,8 +13,10 @@ import {Day22, DAY22_FRAMES} from './days/Day22';
 import {Day24, DAY24_FRAMES} from './days/Day24';
 import {Day27, DAY27_FRAMES} from './days/Day27';
 import {Day29, DAY29_FRAMES} from './days/Day29';
+import {Day01v2, DAY01V2_FRAMES} from './v2/day01/Day01v2';
 
 export const RemotionRoot: React.FC = () => (
+  <>
   <Folder name="Towering-2027-01">
     <Composition id="Day01-LaterList" component={Day01} durationInFrames={DAY01_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Day03-ACFilterHeat" component={Day03} durationInFrames={DAY03_FRAMES} fps={30} width={1080} height={1920} />
@@ -29,4 +31,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Day27-KitchenMixer" component={Day27} durationInFrames={DAY27_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Day29-WallTouchUp" component={Day29} durationInFrames={DAY29_FRAMES} fps={30} width={1080} height={1920} />
   </Folder>
+  <Folder name="Towering-2027-01-v2">
+    <Composition id="Day01v2" component={Day01v2} durationInFrames={DAY01V2_FRAMES} fps={30} width={1080} height={1920} />
+  </Folder>
+  </>
 );
