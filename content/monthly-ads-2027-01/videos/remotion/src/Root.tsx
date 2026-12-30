@@ -1,0 +1,16 @@
+import React from 'react';
+import {Composition, Folder} from 'remotion';
+import './lib/brand';
+import {Day01, DAY01_FRAMES} from './days/Day01';
+import {Day03, DAY03_FRAMES} from './days/Day03';
+import {Day06, DAY06_FRAMES} from './days/Day06';
+import {Day09, DAY09_FRAMES} from './days/Day09';
+
+export const RemotionRoot: React.FC = () => (
+  <Folder name="Towering-2027-01">
+    <Composition id="Day01-LaterList" component={Day01} durationInFrames={DAY01_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Day03-ACFilterHeat" component={Day03} durationInFrames={DAY03_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Day06-NightDrip" component={Day06} durationInFrames={DAY06_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Day09-PhotoReport" component={Day09} durationInFrames={DAY09_FRAMES} fps={30} width={1080} height={1920} />
+  </Folder>
+);
