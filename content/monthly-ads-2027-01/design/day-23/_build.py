@@ -151,7 +151,7 @@ def cover():
             '    <div class="big">\n'
             '      <h1 data-fit>قائمة تجهيز البيت<br><em>قبل رمضان</em></h1>\n'
             '      <p class="lead">٦ أشياء تشيّكها بنفسك قبل العزايم،<br>وتعرف وش منها يبي له فني.</p>\n'
-            f'      <div class="chips"><span class="chip">{BOOKMARK}احفظها</span><span class="chip">{SHARE}وارسلها لأهلك</span></div>\n'
+            f'      <div class="chips"><span class="chip">{BOOKMARK}احفظها</span><span class="chip">{SHARE}وأرسلها لأهلك</span></div>\n'
             '    </div>\n  </div>\n' + foot(0, dark=True).replace('<span class="save">' + BOOKMARK + 'احفظها</span>', '<span class="save">اسحب</span>') + '</div>\n' + TAIL)
 
 

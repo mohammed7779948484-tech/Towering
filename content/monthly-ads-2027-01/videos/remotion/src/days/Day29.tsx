@@ -18,7 +18,8 @@ const Hook: React.FC = () => {
     <AbsoluteFill>
       <Bg tone="navy" />
       <Safe style={{paddingBottom: 60}}>
-        <Words text="خدش الجدار *اللي جنب الكنب…*" start={-40} size={84} />
+        <Words text="خدش الجدار" start={-40} size={84} />
+        <Words text="*اللي جنب الكنب…*" start={-34} size={84} />
         <Words text="له حل… *بدون ما تصبغ الغرفة كلها*" start={-24} stagger={3} size={64} />
         <div style={{flex: 1}} />
         <div style={{display: 'flex', justifyContent: 'center', translate: `0px ${lerp(frame, [0, 120], [10, -6])}px`}}>
@@ -57,7 +58,8 @@ const Match: React.FC = () => {
     <AbsoluteFill>
       <Bg tone="navy" />
       <Safe>
-        <Words text="نطابق لونك *قدر الإمكان*" start={-4} size={96} />
+        <Words text="نطابق لونك" start={-4} size={96} />
+        <Words text="*قدر الإمكان*" start={2} size={96} />
         <div style={{height: 50}} />
         <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16}}>
           <ColorChips size={340} p={p} />

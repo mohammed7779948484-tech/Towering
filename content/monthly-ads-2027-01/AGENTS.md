@@ -21,6 +21,7 @@ One month of prepared ad content for Towering Structure, 2026-12-31 to 2027-01-3
 | If you need to | Go to | Stop at |
 |---|---|---|
 | know what was done and what's next | [routine-log.md](routine-log.md) | the last entry |
+| know what the owner must decide before anything goes out | [owner-decisions.md](owner-decisions.md) | the row |
 | know what an ad may say | [_shared/ad-rules.md](_shared/ad-rules.md) | the rule row |
 | see the month at a glance | [calendar/_index.md](calendar/_index.md) | the day row |
 | write or finish a day | [ads/CONTEXT.md](ads/CONTEXT.md) | `python -I _tools/days.py check` passes |

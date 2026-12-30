@@ -63,7 +63,7 @@ BI = '<span class="small">نرد عربي و<span class="en">English</span></spa
 FRAMES = [
     ("1-photo", I.phone_photo(210, ink="#FFFFFF", screen="#DCE4ED"), "نرد عربي و<span class=\"en\">English</span>",
      "شي يسرّب بالبيت؟<br><em>صوّره وأرسله لنا</em>",
-     "خلاط، حنفية، شطاف أو باب… صورة وحدة واسم حيّك تكفي نبدأ.",
+     "خلاط، حنفية، شطاف أو باب…<br>صورة وحدة واسم حيّك تكفي عشان نبدأ.",
      "Send us a photo on WhatsApp.", True),
     ("2-agree", I.house_check(210, ink="#FFFFFF", fill="#1E4A75"), "قبل ما نلمس شي",
      "نتفق معك على الشغل<br><em>قبل نبدأ</em>",

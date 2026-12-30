@@ -43,7 +43,7 @@ const Surface: React.FC = () => {
       <Bg tone="navy" />
       <Safe>
         <Words text="قبل أي شي:" start={-4} size={64} weight={600} color={C.orangeSoft} />
-        <Words text="الطريقة *على حسب السطح*" start={2} size={84} />
+        <Words text="الطريقة *على حسب السطح*" start={2} size={76} />
         <div style={{height: 50}} />
         <div style={{display: 'flex', justifyContent: 'center', gap: 40}}>
           {surfaces.map((s, i) => {

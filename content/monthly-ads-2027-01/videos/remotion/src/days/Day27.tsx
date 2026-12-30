@@ -19,7 +19,8 @@ const Hook: React.FC = () => {
     <AbsoluteFill>
       <Bg tone="navy" />
       <Safe style={{paddingBottom: 60}}>
-        <Words text="مطبخ رمضان *بيشتغل ضعف…*" start={-40} size={84} />
+        <Words text="مطبخ رمضان" start={-40} size={84} />
+        <Words text="*بيشتغل ضعف…*" start={-34} size={84} />
         <Words text="الخلاط *مستعد؟*" start={-22} stagger={4} size={122} />
         <div style={{flex: 1}} />
         <div style={{display: 'flex', justifyContent: 'center', translate: `0px ${lerp(frame, [0, 120], [12, -8])}px`}}>
@@ -108,7 +109,7 @@ const Process: React.FC = () => {
         <div style={{display: 'flex', justifyContent: 'center'}}>
           <Phone width={680} height={850} label="محادثة توضيحية">
             <Bubble side="me" start={8} maxWidth={540}>
-              <MiniFrame w={480} h={270} shift={170}>
+              <MiniFrame w={480} h={270} shift={60}>
                 <KitchenSink t={frame} drip={1} width={480} />
               </MiniFrame>
               <div style={{marginTop: 8, fontSize: 40}}>الخلاط ينقّط، وتحت المغسلة نقط موية. حيّنا الياسمين</div>
