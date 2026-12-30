@@ -1,0 +1,3 @@
+# Release review — NOT PASSED
+
+Reconciliation conducted after account writes on 2026-12-30; formal pre-write checks/signature did not precede the live changes. Do not backdate or manufacture an approval. This snapshot is not an import candidate. Exact keyword and copy rows, landing path, and test evidence are retained privately; ad asset association completeness, primary qualified enquiries, privacy/capacity evidence, actual conversion outcomes and a new human fingerprint remain unresolved. No command-mediated release/export gate was run for this revision. Monitor only; proposed changes require explicit approval.

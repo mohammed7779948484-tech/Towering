@@ -9,3 +9,5 @@ Service evidence in [the service card](../../../../services/maintenance/plumbing
 ## استئناف مسار العمل — 30 ديسمبر
 
 ابدأ من [التسوية وحدود الاعتماد والمراقبة](reconciliation.md) قبل استخدام أي ملف قديم. r002 نسخة تخطيطية لا تُرفع مجددًا. التفعيل الفعلي والتقارير في السجل الخاص وفق قواعد السجل، لا في الفهرس العام.
+
+- [r003](revisions/r003/campaign.yaml): observed-only configuration, not a signed release. [05 gate](revisions/r003/05_review/output/review.md) and [06 export](revisions/r003/06_export/output/campaign-preview.md) remain blocked. No retroactive approval or live state inferred from public revision.

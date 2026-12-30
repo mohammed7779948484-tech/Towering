@@ -1,0 +1,3 @@
+# Observed landing path
+
+Relative destination `/winter249/`; offer-focused CTA plus distinct single-service quote CTA. Offer scope/price/exclusions and mobile handoff to WhatsApp are documented in the private QA ledger, including prefilled text and no message sent. Both routes are tracked as intent rather than actual paid enquiries. Combined WhatsApp event is secondary in Ads; distinct route events are non-key with processing not yet verified. Native message asset review was pending at last check. Full site privacy policy and operational staffing/capacity still need confirmation. No site edits proposed during monitoring.
