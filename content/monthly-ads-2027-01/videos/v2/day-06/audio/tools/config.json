@@ -1,0 +1,441 @@
+{
+ "film": "Towering Structure day-06 (Tue 5 Jan 2027) v2 «تِك… تِك», 9:16",
+ "end_card_tail_s": 3.5,
+ "end_card_gap_s": 0.5,
+ "lines": [
+  {
+   "line": 1,
+   "first_word_at": 2.2,
+   "gain_db": 8,
+   "text": "تِك… تِك… وطار النوم؟",
+   "prompt": "[whispers] تِك… تِك… [softly] وطار النوم؟",
+   "take": "raw/L1_a_HgSjCsxu.mp3",
+   "take_label": "a",
+   "gen_id": "HgSjCsxuCccnxG8WpCJg",
+   "lang_p": 0.806,
+   "asr": [
+    [
+     "تك",
+     0.12,
+     0.5
+    ],
+    [
+     "تك",
+     0.94,
+     1.3
+    ],
+    [
+     "وطار",
+     1.96,
+     2.32
+    ],
+    [
+     "النوم",
+     2.36,
+     2.9
+    ]
+   ]
+  },
+  {
+   "line": 2,
+   "gap_before": 0.5,
+   "text": "نصلّح لك الخلاط، وهو من ثلاث تصليحات صغيرة بزيارة الشتاء.",
+   "prompt": "[warmly] نصلّح لك الخلاط، وهو من ثلاث تصليحات صغيرة بزيارة الشتاء.",
+   "take": "raw/L2_a_BCvLa1vc.mp3",
+   "take_label": "a",
+   "gen_id": "BCvLa1vcZZm4PO0pH2tX",
+   "lang_p": 0.992,
+   "asr": [
+    [
+     "نصلح",
+     0.1,
+     0.5
+    ],
+    [
+     "لك",
+     0.54,
+     0.7
+    ],
+    [
+     "الخلاط",
+     0.72,
+     1.34
+    ],
+    [
+     "وهو",
+     1.66,
+     1.94
+    ],
+    [
+     "من",
+     2.0,
+     2.14
+    ],
+    [
+     "ثلاث",
+     2.18,
+     2.42
+    ],
+    [
+     "تصليحات",
+     2.5,
+     3.1
+    ],
+    [
+     "صغيرة",
+     3.16,
+     3.64
+    ],
+    [
+     "بزيارة",
+     3.7,
+     4.18
+    ],
+    [
+     "الشتاء",
+     4.22,
+     4.72
+    ]
+   ]
+  },
+  {
+   "line": 3,
+   "gap_before": 0.45,
+   "text": "ولو يبي قطعة؟ نرسل لك صورتها،",
+   "prompt": "[warmly] ولو يبي قطعة؟ نرسل لك صورتها،",
+   "take": "raw/L3_a_Ryhyeggm.mp3",
+   "take_label": "a",
+   "gen_id": "RyhyeggmElFkaEnh7I3T",
+   "lang_p": 0.979,
+   "asr": [
+    [
+     "ولو",
+     0.1,
+     0.3
+    ],
+    [
+     "يبي",
+     0.34,
+     0.58
+    ],
+    [
+     "قطعة",
+     0.62,
+     0.98
+    ],
+    [
+     "نرسل",
+     1.38,
+     1.66
+    ],
+    [
+     "لك",
+     1.7,
+     1.84
+    ],
+    [
+     "صورتها",
+     1.86,
+     2.34
+    ]
+   ]
+  },
+  {
+   "line": 4,
+   "gap_before": 0.25,
+   "text": "وما نركّبها إلا إذا وافقت كتابة.",
+   "prompt": "[warmly] وما نركّبها إلا إذا وافقت كتابة.",
+   "take": "raw/L4_b_pJ4TUkBd.mp3",
+   "take_label": "b",
+   "gen_id": "pJ4TUkBdJX0xnM8BWbzr",
+   "lang_p": 0.983,
+   "asr": [
+    [
+     "وما",
+     0.08,
+     0.32
+    ],
+    [
+     "نركبها",
+     0.36,
+     1.06
+    ],
+    [
+     "إلا",
+     1.26,
+     1.68
+    ],
+    [
+     "إذا",
+     1.74,
+     1.98
+    ],
+    [
+     "وافقت",
+     2.04,
+     2.52
+    ],
+    [
+     "كتابة",
+     2.58,
+     3.02
+    ]
+   ]
+  },
+  {
+   "line": 5,
+   "gap_before": 0.5,
+   "text": "خذ تسجيل للصوت بجوالك، وأرسله لنا واتساب.",
+   "prompt": "[warmly] خذ تسجيل للصوت بجوالك، وأرسله لنا واتساب.",
+   "take": "raw/L5_b_C8qulsj4.mp3",
+   "take_label": "b",
+   "gen_id": "C8qulsj4JuKGZiOdCgCV",
+   "lang_p": 0.933,
+   "asr": [
+    [
+     "خذ",
+     0.14,
+     0.28
+    ],
+    [
+     "تسجيل",
+     0.36,
+     0.76
+    ],
+    [
+     "للصوت",
+     0.8,
+     1.24
+    ],
+    [
+     "بجوالك",
+     1.28,
+     1.94
+    ],
+    [
+     "وأرسله",
+     2.24,
+     2.66
+    ],
+    [
+     "لنا",
+     2.7,
+     2.98
+    ],
+    [
+     "WhatsApp.",
+     3.02,
+     3.54
+    ]
+   ]
+  }
+ ],
+ "music": {
+  "src": "raw/music_a.mp3",
+  "why": "one take only (budget); very sparse felt piano and low pad with silences (LRA 13 LU), as asked: the film stays near-silent until the fix",
+  "enter": {
+   "line_start": 2,
+   "offset": -0.25
+  },
+  "fade_in_s": 1.5,
+  "voice_over_music_db": 15,
+  "gap_lift_db": 4,
+  "end_card_lift_db": 5
+ },
+ "room_tone": {
+  "src": "raw/sfx_room-tone_a.mp3",
+  "below_voice_db": 34
+ },
+ "sfx": {
+  "drip": {
+   "src": "raw/sfx_drip-night_a.mp3",
+   "why": "take a: single plink with ~0.2 s natural bathroom tail (b is a dry 70 ms tick)"
+  },
+  "drip-far": {
+   "src": "raw/sfx_drip-night_a.mp3",
+   "af": "lowpass=f=1800,lowpass=f=1800",
+   "why": "same drip, low-passed: heard from the bedroom down the corridor"
+  },
+  "duvet": {
+   "src": "raw/sfx_duvet_a.mp3",
+   "why": "take a: one turn-over 0.25-0.83 s, louder and shorter than b"
+  },
+  "wrench": {
+   "src": "raw/sfx_wrench_a.mp3",
+   "why": "take a: grip clink then two turns (3 events), as prompted"
+  },
+  "mixer-handle": {
+   "src": "raw/sfx_mixer-handle_b.mp3",
+   "why": "take b: one clean metal turn-click, quietest tail"
+  },
+  "tick": {
+   "src": "raw/shared_d01_sfx_tick_b.mp3",
+   "why": "reused from day 01"
+  },
+  "msg-sent": {
+   "src": "raw/shared_d01_sfx_sent_b.mp3",
+   "why": "reused from day 01"
+  },
+  "msg-received": {
+   "src": "raw/shared_d01_sfx_recv_a.mp3",
+   "why": "reused from day 01"
+  },
+  "logo-sting": {
+   "src": "raw/shared_d01_sfx_sting_a.mp3",
+   "why": "reused from day 01"
+  }
+ },
+ "cues": [
+  {
+   "t": 0.05,
+   "sfx": "drip",
+   "gain_db": -9,
+   "why": "hook drip 1 (f0), no words, room tone only"
+  },
+  {
+   "t": 0.78,
+   "sfx": "drip",
+   "gain_db": -9,
+   "why": "hook drip 2 (interval 0.73 s)"
+  },
+  {
+   "t": 1.51,
+   "sfx": "drip",
+   "gain_db": -9,
+   "why": "hook drip 3"
+  },
+  {
+   "idx": 0,
+   "line": 1,
+   "offset": -0.02,
+   "sfx": "drip",
+   "gain_db": -10,
+   "why": "drip 4 lands with the whispered first «تِك»; camera starts riding the ring"
+  },
+  {
+   "idx": 1,
+   "line": 1,
+   "offset": -0.02,
+   "sfx": "drip",
+   "gain_db": -11,
+   "why": "drip 5 with the second «تِك»"
+  },
+  {
+   "word": "وطار",
+   "line": 1,
+   "offset": 0.0,
+   "sfx": "duvet",
+   "gain_db": -16,
+   "why": "bedroom: the duvet turns over, nobody sleeps"
+  },
+  {
+   "idx": 1,
+   "line": 1,
+   "offset": 0.71,
+   "sfx": "drip-far",
+   "gain_db": -20,
+   "why": "drips keep time from the bathroom, heard down the corridor"
+  },
+  {
+   "idx": 1,
+   "line": 1,
+   "offset": 1.44,
+   "sfx": "drip-far",
+   "gain_db": -21,
+   "why": "distant drip"
+  },
+  {
+   "idx": 1,
+   "line": 1,
+   "offset": 2.17,
+   "sfx": "drip-far",
+   "gain_db": -22,
+   "why": "distant drip (last one before the fix)"
+  },
+  {
+   "word": "نصلّح",
+   "line": 2,
+   "offset": 0.05,
+   "sfx": "wrench",
+   "gain_db": -14,
+   "why": "whip back to the bathroom, spanner on the mixer on «نصلّح»"
+  },
+  {
+   "word": "الخلاط",
+   "line": 2,
+   "edge": "end",
+   "offset": 0.1,
+   "sfx": "mixer-handle",
+   "gain_db": -14,
+   "why": "lever back on; from here no more drips (the silence is the fix)"
+  },
+  {
+   "line_end": 2,
+   "offset": 0.15,
+   "sfx": "tick",
+   "gain_db": -18,
+   "why": "check pop on the dry spout after «الشتاء»"
+  },
+  {
+   "word": "قطعة",
+   "line": 3,
+   "offset": 0.05,
+   "sfx": "msg-received",
+   "gain_db": -15,
+   "why": "incoming bubble with the cartridge photo (phone on screen)"
+  },
+  {
+   "word": "كتابة",
+   "line": 4,
+   "offset": 0.05,
+   "sfx": "msg-sent",
+   "gain_db": -14,
+   "why": "outgoing «موافق» bubble on «كتابة»"
+  },
+  {
+   "word": "تسجيل",
+   "line": 5,
+   "offset": 0.1,
+   "sfx": "drip-far",
+   "gain_db": -24,
+   "why": "the voice-note recorder picks up a faint drip (waveform spike)"
+  },
+  {
+   "word": "تسجيل",
+   "line": 5,
+   "offset": 0.83,
+   "sfx": "drip-far",
+   "gain_db": -24,
+   "why": "second faint drip under the recorder"
+  },
+  {
+   "word": "وأرسله",
+   "line": 5,
+   "offset": 0.1,
+   "sfx": "msg-sent",
+   "gain_db": -13,
+   "why": "voice-note bubble flies up on «وأرسله»"
+  },
+  {
+   "rel": "vo_end",
+   "offset": 0.45,
+   "sfx": "msg-received",
+   "gain_db": -15,
+   "why": "reply «وصل 👍 وش حيّك؟» (phone on screen)"
+  },
+  {
+   "rel": "end_card",
+   "offset": 0.35,
+   "sfx": "logo-sting",
+   "gain_db": -8,
+   "why": "end card / logo in"
+  }
+ ],
+ "notes": [
+  "VO reworded so it does not read the on-screen text. Anchor map: L1 «الحنفية… الليل» (screen) is no longer spoken, L1 is «تِك… تِك… وطار النوم؟»; «تصليح» -> L2 «نصلّح»; «ينقّط» (drip stops) -> end of L2 «الخلاط»; «واحد من ثلاث» -> L2 «ثلاث»; «الشتاء» unchanged; «قطعة», «صورتها» unchanged (L3); «وما تنركّب» -> L4 «وما»; «المكتوبة» -> L4 «كتابة»; «سجّل» -> L5 «تسجيل»; «وأرسله», «واتساب» unchanged.",
+  "Hook: drips at 0.05 / 0.78 / 1.51 s with no words, then the whispered «تِك» at 2.18 and 3.00 s, each on a drip (interval 0.82 s, the voice's own pace, not 0.73).",
+  "The fix is heard as silence: no drip after the mixer handle (L2 «الخلاط» end). drip-reverse, whoosh-track, whoosh-whip and rec-start were not made.",
+  "Music enters with the fix (5.35 s); before that only night room tone and drips.",
+  "No price is spoken (offer day: price only in the caption)."
+ ]
+}
