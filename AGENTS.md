@@ -10,6 +10,7 @@ Reference knowledge about Towering Structure (تاورينج ستراكشر), a 
 | `services/` | one record per offered service, grouped by service line; catalog in `services/_index.md` |
 | `registration/` | commercial-registration (CR) activities, verbatim codes and names, coverage map |
 | `sources/` | source register, citation keys, website inventory, conflicts and gaps |
+| `campaigns/` | advertising productions, one self-contained project per campaign |
 | `_templates/` | `service.md`: the one template every service record is copied from |
 | `_meta/` | schema (fields, IDs, statuses, citations) and the change log |
 | `_tools/` | `services.py` (check + rebuild indexes), `links.py` (link check) |
@@ -25,6 +26,7 @@ Reference knowledge about Towering Structure (تاورينج ستراكشر), a 
 | see registered vs offered | [registration/_activity-coverage.md](registration/_activity-coverage.md) | the code row |
 | cite or verify a fact | [sources/register.md](sources/register.md) | the source key |
 | know what is uncertain | [sources/conflicts-and-gaps.md](sources/conflicts-and-gaps.md) | the item |
+| render, edit or check a commercial | [campaigns/CONTEXT.md](campaigns/CONTEXT.md) | that campaign's own `CLAUDE.md` |
 | add a skill, workflow or pipeline | [CONTEXT.md](CONTEXT.md), "Extending" | the new folder's own `CONTEXT.md` |
 
 ## The rules

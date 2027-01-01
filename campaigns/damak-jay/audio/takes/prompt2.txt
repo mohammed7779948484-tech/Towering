@@ -1,0 +1,4 @@
+You are a strict Riyadh voice director. LISTEN to 4 takes of the price line (b1_d..b1_g) and 4 takes of the services line (b2_f..b2_i), same actor.
+Price line intended: «أبشر. كل هذا في زيارة وحدة… بميتين وتسعة وأربعين ريال. شامل الضريبة. … لا… الزيارة كلّها.» The number must sound colloquial Saudi /b-mītēn w-tisʿa w-arbaʿīn/ and must NOT sound like «ميّتين» (dead) or formal «بمئتين».
+Services line intended: «إلى ثلاث تصليحات صغيرة، وننظّف إلى أربع مكيّفات، ونشيّك على السباكة والسخّان… ويوصلك تقرير مصوّر.»
+For each file: write phonetically how the number (or the verbs) is pronounced, defects with timestamps, warmth 0-10, clarity 0-10. Then choose ONE winner per line and one runner-up, with audible evidence. Max 250 words.

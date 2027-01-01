@@ -1,0 +1,2 @@
+# Keep every file byte for byte: the .bat files need CRLF, and the media must never be touched.
+* -text
